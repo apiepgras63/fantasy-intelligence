@@ -1,6 +1,6 @@
 {
   "season": "2026",
-  "updated_at_utc": "2026-11-30T03:45:20.972451+00:00",
+  "updated_at_utc": "2026-11-30T15:44:20.814939+00:00",
   "player_count": 781,
   "methodology": {
     "sample": "Weeks with recorded fantasy points",
@@ -1492,10 +1492,10 @@
       "position_id": 1,
       "team_id": 5,
       "weeks_with_records": 11,
-      "total_points": 153.64,
-      "average": 13.97,
+      "total_points": 156.72,
+      "average": 14.25,
       "median": 14.0,
-      "standard_deviation": 5.83,
+      "standard_deviation": 5.91,
       "lowest_recorded_week": 0.0,
       "highest_recorded_week": 21.38,
       "lower_quartile_score": 11.16,
@@ -1514,7 +1514,7 @@
         "8": 11.16,
         "9": 0.0,
         "10": 21.38,
-        "12": 14.32
+        "12": 17.4
       }
     },
     {
@@ -1770,6 +1770,39 @@
         "9": 15.6,
         "10": 6.5,
         "11": 19.1
+      }
+    },
+    {
+      "player_id": 4890973,
+      "name": "Ashton Jeanty",
+      "position": "RB",
+      "position_id": 2,
+      "team_id": 13,
+      "weeks_with_records": 12,
+      "total_points": 191.4,
+      "average": 15.95,
+      "median": 13.05,
+      "standard_deviation": 7.54,
+      "lowest_recorded_week": 7.0,
+      "highest_recorded_week": 32.7,
+      "lower_quartile_score": 10.3,
+      "upper_quartile_score": 18.6,
+      "position_threshold": 15,
+      "weeks_meeting_threshold": 5,
+      "threshold_hit_rate_pct": 41.7,
+      "weekly_points": {
+        "1": 32.7,
+        "2": 10.3,
+        "3": 12.3,
+        "4": 18.6,
+        "5": 10.7,
+        "6": 15.8,
+        "7": 21.6,
+        "8": 10.3,
+        "9": 7.0,
+        "10": 10.4,
+        "11": 27.9,
+        "12": 13.8
       }
     },
     {
@@ -2135,17 +2168,17 @@
       "position_id": 4,
       "team_id": 5,
       "weeks_with_records": 11,
-      "total_points": 125.3,
-      "average": 11.39,
+      "total_points": 129.3,
+      "average": 11.75,
       "median": 11.7,
-      "standard_deviation": 7.36,
+      "standard_deviation": 7.23,
       "lowest_recorded_week": 1.4,
       "highest_recorded_week": 24.1,
       "lower_quartile_score": 4.1,
       "upper_quartile_score": 13.1,
       "position_threshold": 10,
-      "weeks_meeting_threshold": 7,
-      "threshold_hit_rate_pct": 63.6,
+      "weeks_meeting_threshold": 8,
+      "threshold_hit_rate_pct": 72.7,
       "weekly_points": {
         "1": 4.1,
         "2": 10.4,
@@ -2157,7 +2190,7 @@
         "8": 23.4,
         "9": 12.2,
         "10": 16.1,
-        "12": 6.9
+        "12": 10.9
       }
     },
     {
@@ -2190,39 +2223,6 @@
         "10": 20.3,
         "11": 8.3,
         "12": 0.0
-      }
-    },
-    {
-      "player_id": 4890973,
-      "name": "Ashton Jeanty",
-      "position": "RB",
-      "position_id": 2,
-      "team_id": 13,
-      "weeks_with_records": 12,
-      "total_points": 186.5,
-      "average": 15.54,
-      "median": 11.5,
-      "standard_deviation": 7.78,
-      "lowest_recorded_week": 7.0,
-      "highest_recorded_week": 32.7,
-      "lower_quartile_score": 10.3,
-      "upper_quartile_score": 18.6,
-      "position_threshold": 15,
-      "weeks_meeting_threshold": 5,
-      "threshold_hit_rate_pct": 41.7,
-      "weekly_points": {
-        "1": 32.7,
-        "2": 10.3,
-        "3": 12.3,
-        "4": 18.6,
-        "5": 10.7,
-        "6": 15.8,
-        "7": 21.6,
-        "8": 10.3,
-        "9": 7.0,
-        "10": 10.4,
-        "11": 27.9,
-        "12": 8.9
       }
     },
     {
@@ -3138,6 +3138,39 @@
       }
     },
     {
+      "player_id": 4249087,
+      "name": "Matt Gay",
+      "position": "K",
+      "position_id": 5,
+      "team_id": 13,
+      "weeks_with_records": 12,
+      "total_points": 115.0,
+      "average": 9.58,
+      "median": 9.0,
+      "standard_deviation": 3.07,
+      "lowest_recorded_week": 5.0,
+      "highest_recorded_week": 16.0,
+      "lower_quartile_score": 7.0,
+      "upper_quartile_score": 12.0,
+      "position_threshold": 10,
+      "weeks_meeting_threshold": 6,
+      "threshold_hit_rate_pct": 50.0,
+      "weekly_points": {
+        "1": 10.0,
+        "2": 8.0,
+        "3": 12.0,
+        "4": 16.0,
+        "5": 5.0,
+        "6": 12.0,
+        "7": 8.0,
+        "8": 10.0,
+        "9": 7.0,
+        "10": 8.0,
+        "11": 6.0,
+        "12": 13.0
+      }
+    },
+    {
       "player_id": 4360234,
       "name": "Evan McPherson",
       "position": "K",
@@ -3712,39 +3745,6 @@
         "9": 16.0,
         "11": 8.5,
         "12": 26.7
-      }
-    },
-    {
-      "player_id": 4249087,
-      "name": "Matt Gay",
-      "position": "K",
-      "position_id": 5,
-      "team_id": 13,
-      "weeks_with_records": 12,
-      "total_points": 111.0,
-      "average": 9.25,
-      "median": 8.5,
-      "standard_deviation": 2.89,
-      "lowest_recorded_week": 5.0,
-      "highest_recorded_week": 16.0,
-      "lower_quartile_score": 7.0,
-      "upper_quartile_score": 10.0,
-      "position_threshold": 10,
-      "weeks_meeting_threshold": 5,
-      "threshold_hit_rate_pct": 41.7,
-      "weekly_points": {
-        "1": 10.0,
-        "2": 8.0,
-        "3": 12.0,
-        "4": 16.0,
-        "5": 5.0,
-        "6": 12.0,
-        "7": 8.0,
-        "8": 10.0,
-        "9": 7.0,
-        "10": 8.0,
-        "11": 6.0,
-        "12": 9.0
       }
     },
     {
@@ -4478,13 +4478,13 @@
       "position_id": 3,
       "team_id": 13,
       "weeks_with_records": 12,
-      "total_points": 118.2,
-      "average": 9.85,
+      "total_points": 121.6,
+      "average": 10.13,
       "median": 7.9,
-      "standard_deviation": 8.6,
+      "standard_deviation": 8.32,
       "lowest_recorded_week": 0.0,
       "highest_recorded_week": 26.7,
-      "lower_quartile_score": 1.9,
+      "lower_quartile_score": 3.4,
       "upper_quartile_score": 9.5,
       "position_threshold": 15,
       "weeks_meeting_threshold": 3,
@@ -4501,7 +4501,7 @@
         "9": 9.5,
         "10": 1.9,
         "11": 7.0,
-        "12": 0.0
+        "12": 3.4
       }
     },
     {
@@ -6839,38 +6839,6 @@
       }
     },
     {
-      "player_id": -16005,
-      "name": "Browns D/ST",
-      "position": "D/ST",
-      "position_id": 16,
-      "team_id": 5,
-      "weeks_with_records": 11,
-      "total_points": 67.0,
-      "average": 6.09,
-      "median": 5.0,
-      "standard_deviation": 3.53,
-      "lowest_recorded_week": -1.0,
-      "highest_recorded_week": 11.0,
-      "lower_quartile_score": 4.0,
-      "upper_quartile_score": 8.0,
-      "position_threshold": 10,
-      "weeks_meeting_threshold": 3,
-      "threshold_hit_rate_pct": 27.3,
-      "weekly_points": {
-        "1": -1.0,
-        "2": 5.0,
-        "3": 4.0,
-        "4": 8.0,
-        "5": 11.0,
-        "6": 10.0,
-        "7": 5.0,
-        "8": 2.0,
-        "9": 8.0,
-        "10": 5.0,
-        "12": 10.0
-      }
-    },
-    {
       "player_id": -16002,
       "name": "Bills D/ST",
       "position": "D/ST",
@@ -6900,6 +6868,38 @@
         "10": 10.0,
         "11": 10.0,
         "12": 6.0
+      }
+    },
+    {
+      "player_id": -16005,
+      "name": "Browns D/ST",
+      "position": "D/ST",
+      "position_id": 16,
+      "team_id": 5,
+      "weeks_with_records": 11,
+      "total_points": 66.0,
+      "average": 6.0,
+      "median": 5.0,
+      "standard_deviation": 3.44,
+      "lowest_recorded_week": -1.0,
+      "highest_recorded_week": 11.0,
+      "lower_quartile_score": 4.0,
+      "upper_quartile_score": 8.0,
+      "position_threshold": 10,
+      "weeks_meeting_threshold": 2,
+      "threshold_hit_rate_pct": 18.2,
+      "weekly_points": {
+        "1": -1.0,
+        "2": 5.0,
+        "3": 4.0,
+        "4": 8.0,
+        "5": 11.0,
+        "6": 10.0,
+        "7": 5.0,
+        "8": 2.0,
+        "9": 8.0,
+        "10": 5.0,
+        "12": 9.0
       }
     },
     {
@@ -8271,6 +8271,39 @@
       }
     },
     {
+      "player_id": -16013,
+      "name": "Raiders D/ST",
+      "position": "D/ST",
+      "position_id": 16,
+      "team_id": 13,
+      "weeks_with_records": 12,
+      "total_points": 53.0,
+      "average": 4.42,
+      "median": 3.5,
+      "standard_deviation": 5.79,
+      "lowest_recorded_week": -6.0,
+      "highest_recorded_week": 14.0,
+      "lower_quartile_score": 0.0,
+      "upper_quartile_score": 8.0,
+      "position_threshold": 10,
+      "weeks_meeting_threshold": 3,
+      "threshold_hit_rate_pct": 25.0,
+      "weekly_points": {
+        "1": 14.0,
+        "2": 12.0,
+        "3": 11.0,
+        "4": 0.0,
+        "5": -6.0,
+        "6": 1.0,
+        "7": 1.0,
+        "8": 6.0,
+        "9": -1.0,
+        "10": 6.0,
+        "11": 1.0,
+        "12": 8.0
+      }
+    },
+    {
       "player_id": 3045523,
       "name": "Kendrick Bourne",
       "position": "WR",
@@ -8301,39 +8334,6 @@
         "10": 0.0,
         "11": 0.0,
         "12": 0.0
-      }
-    },
-    {
-      "player_id": -16013,
-      "name": "Raiders D/ST",
-      "position": "D/ST",
-      "position_id": 16,
-      "team_id": 13,
-      "weeks_with_records": 12,
-      "total_points": 52.0,
-      "average": 4.33,
-      "median": 3.5,
-      "standard_deviation": 5.75,
-      "lowest_recorded_week": -6.0,
-      "highest_recorded_week": 14.0,
-      "lower_quartile_score": 0.0,
-      "upper_quartile_score": 7.0,
-      "position_threshold": 10,
-      "weeks_meeting_threshold": 3,
-      "threshold_hit_rate_pct": 25.0,
-      "weekly_points": {
-        "1": 14.0,
-        "2": 12.0,
-        "3": 11.0,
-        "4": 0.0,
-        "5": -6.0,
-        "6": 1.0,
-        "7": 1.0,
-        "8": 6.0,
-        "9": -1.0,
-        "10": 6.0,
-        "11": 1.0,
-        "12": 7.0
       }
     },
     {
@@ -11834,6 +11834,39 @@
       }
     },
     {
+      "player_id": 4837248,
+      "name": "Fernando Mendoza",
+      "position": "QB",
+      "position_id": 1,
+      "team_id": 13,
+      "weeks_with_records": 12,
+      "total_points": 50.98,
+      "average": 4.25,
+      "median": 0.0,
+      "standard_deviation": 7.35,
+      "lowest_recorded_week": 0.0,
+      "highest_recorded_week": 22.88,
+      "lower_quartile_score": 0.0,
+      "upper_quartile_score": 2.22,
+      "position_threshold": 20,
+      "weeks_meeting_threshold": 1,
+      "threshold_hit_rate_pct": 8.3,
+      "weekly_points": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 2.22,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 13.92,
+        "11": 22.88,
+        "12": 11.96
+      }
+    },
+    {
       "player_id": 3121422,
       "name": "Terry McLaurin",
       "position": "WR",
@@ -11927,39 +11960,6 @@
         "10": 0.0,
         "11": 0.0,
         "12": 0.0
-      }
-    },
-    {
-      "player_id": 4837248,
-      "name": "Fernando Mendoza",
-      "position": "QB",
-      "position_id": 1,
-      "team_id": 13,
-      "weeks_with_records": 12,
-      "total_points": 48.78,
-      "average": 4.06,
-      "median": 0.0,
-      "standard_deviation": 7.18,
-      "lowest_recorded_week": 0.0,
-      "highest_recorded_week": 22.88,
-      "lower_quartile_score": 0.0,
-      "upper_quartile_score": 2.22,
-      "position_threshold": 20,
-      "weeks_meeting_threshold": 1,
-      "threshold_hit_rate_pct": 8.3,
-      "weekly_points": {
-        "1": 0.0,
-        "2": 0.0,
-        "3": 0.0,
-        "4": 0.0,
-        "5": 2.22,
-        "6": 0.0,
-        "7": 0.0,
-        "8": 0.0,
-        "9": 0.0,
-        "10": 13.92,
-        "11": 22.88,
-        "12": 9.76
       }
     },
     {
@@ -14114,6 +14114,38 @@
       }
     },
     {
+      "player_id": 4241424,
+      "name": "Tylan Wallace",
+      "position": "WR",
+      "position_id": 3,
+      "team_id": 5,
+      "weeks_with_records": 11,
+      "total_points": 15.2,
+      "average": 1.38,
+      "median": 0.0,
+      "standard_deviation": 2.1,
+      "lowest_recorded_week": 0.0,
+      "highest_recorded_week": 7.2,
+      "lower_quartile_score": 0.0,
+      "upper_quartile_score": 1.6,
+      "position_threshold": 15,
+      "weeks_meeting_threshold": 0,
+      "threshold_hit_rate_pct": 0.0,
+      "weekly_points": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 2.2,
+        "7": 0.0,
+        "8": 1.3,
+        "9": 1.6,
+        "10": 2.9,
+        "12": 7.2
+      }
+    },
+    {
       "player_id": 4690070,
       "name": "Mitchell Tinsley",
       "position": "WR",
@@ -15107,38 +15139,6 @@
         "10": 0.6,
         "11": 0.0,
         "12": 0.0
-      }
-    },
-    {
-      "player_id": 4241424,
-      "name": "Tylan Wallace",
-      "position": "WR",
-      "position_id": 3,
-      "team_id": 5,
-      "weeks_with_records": 11,
-      "total_points": 10.0,
-      "average": 0.91,
-      "median": 0.0,
-      "standard_deviation": 1.06,
-      "lowest_recorded_week": 0.0,
-      "highest_recorded_week": 2.9,
-      "lower_quartile_score": 0.0,
-      "upper_quartile_score": 1.6,
-      "position_threshold": 15,
-      "weeks_meeting_threshold": 0,
-      "threshold_hit_rate_pct": 0.0,
-      "weekly_points": {
-        "1": 0.0,
-        "2": 0.0,
-        "3": 0.0,
-        "4": 0.0,
-        "5": 0.0,
-        "6": 2.2,
-        "7": 0.0,
-        "8": 1.3,
-        "9": 1.6,
-        "10": 2.9,
-        "12": 2.0
       }
     },
     {
