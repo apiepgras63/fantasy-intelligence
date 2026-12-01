@@ -1,7 +1,7 @@
 {
   "league_id": "924923029",
   "season": 2026,
-  "scoring_period": 12,
+  "scoring_period": 13,
   "teams": [
     {
       "team_id": 1,
@@ -39,7 +39,7 @@
           "name": "Parker Washington",
           "position_id": 3,
           "lineup_slot_id": 21,
-          "injury_status": "OUT",
+          "injury_status": "QUESTIONABLE",
           "pro_team_id": 30,
           "acquisition_type": "DRAFT"
         },
@@ -48,7 +48,7 @@
           "name": "Brock Purdy",
           "position_id": 1,
           "lineup_slot_id": 20,
-          "injury_status": "OUT",
+          "injury_status": "QUESTIONABLE",
           "pro_team_id": 25,
           "acquisition_type": "DRAFT"
         },
@@ -338,7 +338,7 @@
           "player_id": 12483,
           "name": "Matthew Stafford",
           "position_id": 1,
-          "lineup_slot_id": 20,
+          "lineup_slot_id": 0,
           "injury_status": "ACTIVE",
           "pro_team_id": 14,
           "acquisition_type": "DRAFT"
@@ -347,7 +347,7 @@
           "player_id": 4241416,
           "name": "Chuba Hubbard",
           "position_id": 2,
-          "lineup_slot_id": 23,
+          "lineup_slot_id": 2,
           "injury_status": "ACTIVE",
           "pro_team_id": 29,
           "acquisition_type": "DRAFT"
@@ -392,7 +392,7 @@
           "player_id": 4869645,
           "name": "Caleb Douglas",
           "position_id": 3,
-          "lineup_slot_id": 4,
+          "lineup_slot_id": 23,
           "injury_status": "ACTIVE",
           "pro_team_id": 15,
           "acquisition_type": "ADD"
@@ -410,7 +410,7 @@
           "player_id": 15864,
           "name": "Geno Smith",
           "position_id": 1,
-          "lineup_slot_id": 0,
+          "lineup_slot_id": 20,
           "injury_status": "ACTIVE",
           "pro_team_id": 20,
           "acquisition_type": "ADD"
@@ -446,37 +446,19 @@
           "player_id": 4431268,
           "name": "Chimere Dike",
           "position_id": 3,
-          "lineup_slot_id": 20,
+          "lineup_slot_id": 4,
           "injury_status": "ACTIVE",
           "pro_team_id": 10,
-          "acquisition_type": "ADD"
-        },
-        {
-          "player_id": 4694237,
-          "name": "Max Hurleman",
-          "position_id": 3,
-          "lineup_slot_id": 20,
-          "injury_status": "ACTIVE",
-          "pro_team_id": 23,
           "acquisition_type": "ADD"
         },
         {
           "player_id": 4362619,
           "name": "Chris Rodriguez Jr.",
           "position_id": 2,
-          "lineup_slot_id": 2,
+          "lineup_slot_id": 20,
           "injury_status": "ACTIVE",
           "pro_team_id": 30,
           "acquisition_type": "TRADE"
-        },
-        {
-          "player_id": 4603186,
-          "name": "Jack Bech",
-          "position_id": 3,
-          "lineup_slot_id": 20,
-          "injury_status": "ACTIVE",
-          "pro_team_id": 13,
-          "acquisition_type": "ADD"
         }
       ]
     },
@@ -543,7 +525,7 @@
           "name": "Jordan Addison",
           "position_id": 3,
           "lineup_slot_id": 20,
-          "injury_status": "OUT",
+          "injury_status": "QUESTIONABLE",
           "pro_team_id": 16,
           "acquisition_type": "DRAFT"
         },
@@ -588,7 +570,7 @@
           "name": "Roschon Johnson",
           "position_id": 2,
           "lineup_slot_id": 20,
-          "injury_status": "OUT",
+          "injury_status": "QUESTIONABLE",
           "pro_team_id": 3,
           "acquisition_type": "ADD"
         },
@@ -683,7 +665,7 @@
           "player_id": 4431299,
           "name": "Rome Odunze",
           "position_id": 3,
-          "lineup_slot_id": 20,
+          "lineup_slot_id": 23,
           "injury_status": "ACTIVE",
           "pro_team_id": 3,
           "acquisition_type": "DRAFT"
@@ -701,7 +683,7 @@
           "player_id": 4361050,
           "name": "Isaiah Likely",
           "position_id": 4,
-          "lineup_slot_id": 23,
+          "lineup_slot_id": 6,
           "injury_status": "ACTIVE",
           "pro_team_id": 19,
           "acquisition_type": "DRAFT"
@@ -737,7 +719,7 @@
           "player_id": 4723086,
           "name": "Colston Loveland",
           "position_id": 4,
-          "lineup_slot_id": 6,
+          "lineup_slot_id": 20,
           "injury_status": "OUT",
           "pro_team_id": 3,
           "acquisition_type": "ADD"
@@ -746,7 +728,7 @@
           "player_id": -16019,
           "name": "Giants D/ST",
           "position_id": 16,
-          "lineup_slot_id": 16,
+          "lineup_slot_id": 20,
           "injury_status": null,
           "pro_team_id": 19,
           "acquisition_type": "ADD"
@@ -755,7 +737,7 @@
           "player_id": 4688380,
           "name": "Cam Ward",
           "position_id": 1,
-          "lineup_slot_id": 20,
+          "lineup_slot_id": 0,
           "injury_status": "ACTIVE",
           "pro_team_id": 10,
           "acquisition_type": "ADD"
@@ -773,7 +755,7 @@
           "player_id": -16021,
           "name": "Eagles D/ST",
           "position_id": 16,
-          "lineup_slot_id": 20,
+          "lineup_slot_id": 16,
           "injury_status": null,
           "pro_team_id": 21,
           "acquisition_type": "ADD"
@@ -782,7 +764,7 @@
           "player_id": 4433970,
           "name": "J.J. McCarthy",
           "position_id": 1,
-          "lineup_slot_id": 0,
+          "lineup_slot_id": 20,
           "injury_status": "ACTIVE",
           "pro_team_id": 19,
           "acquisition_type": "ADD"
@@ -816,7 +798,7 @@
           "name": "Josh Jacobs",
           "position_id": 2,
           "lineup_slot_id": 21,
-          "injury_status": "OUT",
+          "injury_status": "QUESTIONABLE",
           "pro_team_id": 9,
           "acquisition_type": "DRAFT"
         },
@@ -825,7 +807,7 @@
           "name": "Bhayshul Tuten",
           "position_id": 2,
           "lineup_slot_id": 20,
-          "injury_status": "OUT",
+          "injury_status": "QUESTIONABLE",
           "pro_team_id": 30,
           "acquisition_type": "DRAFT"
         },
@@ -915,7 +897,7 @@
           "name": "Treylon Burks",
           "position_id": 3,
           "lineup_slot_id": 20,
-          "injury_status": "ACTIVE",
+          "injury_status": "QUESTIONABLE",
           "pro_team_id": 28,
           "acquisition_type": "ADD"
         },
@@ -965,7 +947,7 @@
           "player_id": 4567048,
           "name": "Kenneth Walker III",
           "position_id": 2,
-          "lineup_slot_id": 21,
+          "lineup_slot_id": 2,
           "injury_status": "ACTIVE",
           "pro_team_id": 12,
           "acquisition_type": "DRAFT"
@@ -1007,19 +989,10 @@
           "acquisition_type": "DRAFT"
         },
         {
-          "player_id": 4569603,
-          "name": "Malik Washington",
-          "position_id": 3,
-          "lineup_slot_id": 20,
-          "injury_status": "OUT",
-          "pro_team_id": 15,
-          "acquisition_type": "DRAFT"
-        },
-        {
           "player_id": 4832955,
           "name": "Emmett Johnson",
           "position_id": 2,
-          "lineup_slot_id": 2,
+          "lineup_slot_id": 20,
           "injury_status": "ACTIVE",
           "pro_team_id": 12,
           "acquisition_type": "ADD"
@@ -1134,7 +1107,7 @@
           "name": "Tee Higgins",
           "position_id": 3,
           "lineup_slot_id": 20,
-          "injury_status": "OUT",
+          "injury_status": "QUESTIONABLE",
           "pro_team_id": 4,
           "acquisition_type": "DRAFT"
         },
@@ -1356,7 +1329,7 @@
           "name": "Denzel Boston",
           "position_id": 3,
           "lineup_slot_id": 20,
-          "injury_status": "OUT",
+          "injury_status": "QUESTIONABLE",
           "pro_team_id": 5,
           "acquisition_type": "DRAFT"
         },
@@ -2115,7 +2088,7 @@
           "name": "Juwan Johnson",
           "position_id": 4,
           "lineup_slot_id": 20,
-          "injury_status": "OUT",
+          "injury_status": "QUESTIONABLE",
           "pro_team_id": 18,
           "acquisition_type": "DRAFT"
         },

@@ -1,6 +1,6 @@
 {
   "season": "2026",
-  "updated_at_utc": "2026-12-01T04:39:03.300557+00:00",
+  "updated_at_utc": "2026-12-01T16:35:34.011316+00:00",
   "weeks_examined": [
     1,
     2,
@@ -24838,7 +24838,7 @@
       "name": "Easton Stick",
       "position_id": 1,
       "team_id": 27,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "ACTIVE",
       "weeks_with_scoring_records": [
         4,
         5,
@@ -37982,7 +37982,7 @@
       "name": "Juwan Johnson",
       "position_id": 4,
       "team_id": 18,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -45163,7 +45163,7 @@
       "name": "Justin Herbert",
       "position_id": 1,
       "team_id": 24,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -48278,7 +48278,7 @@
       "name": "Josh Jacobs",
       "position_id": 2,
       "team_id": 9,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -50310,7 +50310,7 @@
       "name": "Tee Higgins",
       "position_id": 3,
       "team_id": 4,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -55328,7 +55328,7 @@
       "player_id": 4241983,
       "name": "Cody White",
       "position_id": 3,
-      "team_id": 13,
+      "team_id": 16,
       "latest_injury_status": "ACTIVE",
       "weeks_with_scoring_records": [
         1,
@@ -55395,12 +55395,12 @@
         },
         "6": {
           "scoring_record": true,
-          "team_game_status": "historical_team_unverified",
+          "team_game_status": "scoring_team_conflict",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
+          "classification_reason": "Player scored, but their current team has no scheduled game. Historical team needs verification."
         },
         "7": {
           "scoring_record": true,
@@ -55870,7 +55870,7 @@
       "name": "Jake Ferguson",
       "position_id": 4,
       "team_id": 6,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -67389,7 +67389,7 @@
     },
     {
       "player_id": 4360698,
-      "name": "Joe Milton",
+      "name": "Joe Milton III",
       "position_id": 1,
       "team_id": 21,
       "latest_injury_status": "ACTIVE",
@@ -70102,7 +70102,7 @@
       "name": "Jahan Dotson",
       "position_id": 3,
       "team_id": 1,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -72001,7 +72001,7 @@
       "name": "Brock Purdy",
       "position_id": 1,
       "team_id": 25,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -74440,7 +74440,7 @@
       "name": "Brevin Jordan",
       "position_id": 4,
       "team_id": 34,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -85425,7 +85425,7 @@
       "name": "Roschon Johnson",
       "position_id": 2,
       "team_id": 3,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -86372,7 +86372,7 @@
       "name": "Jonathan Mingo",
       "position_id": 3,
       "team_id": 6,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -91657,7 +91657,7 @@
       "name": "Haynes King",
       "position_id": 1,
       "team_id": 29,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "ACTIVE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -92470,7 +92470,7 @@
       "name": "Kayshon Boutte",
       "position_id": 3,
       "team_id": 34,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -94369,7 +94369,7 @@
       "name": "Jordan Addison",
       "position_id": 3,
       "team_id": 16,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -97899,7 +97899,7 @@
       "name": "Jared Wayne",
       "position_id": 3,
       "team_id": 15,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -98851,7 +98851,7 @@
       "name": "Carson Beck",
       "position_id": 1,
       "team_id": 22,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -101568,7 +101568,7 @@
       "name": "Jordan Watkins",
       "position_id": 3,
       "team_id": 25,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -103875,7 +103875,7 @@
       "name": "Parker Washington",
       "position_id": 3,
       "team_id": 30,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -106999,7 +106999,7 @@
       "name": "Treylon Burks",
       "position_id": 3,
       "team_id": 28,
-      "latest_injury_status": "ACTIVE",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -113379,7 +113379,7 @@
       "name": "Keaton Mitchell",
       "position_id": 2,
       "team_id": 24,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -122610,7 +122610,7 @@
       "name": "Brenen Thompson",
       "position_id": 3,
       "team_id": 24,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -133194,7 +133194,7 @@
       "name": "Denzel Boston",
       "position_id": 3,
       "team_id": 5,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -134552,7 +134552,7 @@
       "name": "Zachariah Branch",
       "position_id": 3,
       "team_id": 1,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -137672,7 +137672,7 @@
       "name": "Bhayshul Tuten",
       "position_id": 2,
       "team_id": 30,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,

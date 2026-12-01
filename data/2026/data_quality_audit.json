@@ -1,6 +1,6 @@
 {
   "season": "2026",
-  "updated_at_utc": "2026-12-01T04:39:03.300557+00:00",
+  "updated_at_utc": "2026-12-01T16:35:34.011316+00:00",
   "total_players": 1065,
   "total_stored_stat_entries": 12055,
   "valid_weekly_scoring_entries": 7942,
@@ -1659,8 +1659,8 @@
     "nonfinal_game_score_count": 0,
     "unknown_team_id_count": 327,
     "other_stat_entry_count": 4113,
-    "original_bye_flags_before_correction": 252,
-    "scoring_team_conflicts_needing_review": 11
+    "original_bye_flags_before_correction": 253,
+    "scoring_team_conflicts_needing_review": 12
   },
   "limitations": [
     "Current player team IDs may not match historical teams.",
@@ -2551,6 +2551,13 @@
       "points": 0.0
     },
     {
+      "player_id": 4241983,
+      "name": "Cody White",
+      "team_id": "16",
+      "week": 6,
+      "points": 0.0
+    },
+    {
       "player_id": 4243322,
       "name": "Jake Haener",
       "team_id": "0",
@@ -3435,11 +3442,11 @@
   ],
   "bye_classification_correction": {
     "season": "2026",
-    "updated_at_utc": "2026-12-01T04:39:03.300557+00:00",
+    "updated_at_utc": "2026-12-01T16:35:34.011316+00:00",
     "method": "Confirmed team byes are assigned only to D/ST entries with verified NFL team IDs. Individual player byes remain unverified without historical team assignments.",
     "unknown_team_weeks": 3924,
     "historical_team_unverified_weeks": 8472,
     "confirmed_dst_byes": 26,
-    "scoring_team_conflicts": 11
+    "scoring_team_conflicts": 12
   }
 }
