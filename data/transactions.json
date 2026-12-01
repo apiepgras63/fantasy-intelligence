@@ -655,6 +655,64 @@
     },
     {
       "bidAmount": 0,
+      "executionType": "CANCEL",
+      "id": "b95fa415-1e74-49ce-84b8-92730df86f70",
+      "isActingAsTeamOwner": false,
+      "isLeagueManager": false,
+      "isPending": false,
+      "items": [
+        {
+          "fromLineupSlotId": 20,
+          "fromTeamId": 3,
+          "isKeeper": false,
+          "overallPickNumber": 0,
+          "playerId": 4431268,
+          "toLineupSlotId": -1,
+          "toTeamId": 2,
+          "type": "TRADE"
+        },
+        {
+          "fromLineupSlotId": 23,
+          "fromTeamId": 3,
+          "isKeeper": false,
+          "overallPickNumber": 0,
+          "playerId": 4241416,
+          "toLineupSlotId": -1,
+          "toTeamId": 2,
+          "type": "TRADE"
+        },
+        {
+          "fromLineupSlotId": 20,
+          "fromTeamId": 2,
+          "isKeeper": false,
+          "overallPickNumber": 0,
+          "playerId": 4360310,
+          "toLineupSlotId": -1,
+          "toTeamId": 3,
+          "type": "TRADE"
+        },
+        {
+          "fromLineupSlotId": 2,
+          "fromTeamId": 2,
+          "isKeeper": false,
+          "overallPickNumber": 0,
+          "playerId": 4702555,
+          "toLineupSlotId": -1,
+          "toTeamId": 3,
+          "type": "TRADE"
+        }
+      ],
+      "memberId": "{D0316441-74B7-4C4C-B164-4174B7FC4CB1}",
+      "proposedDate": 1796055162226,
+      "rating": 0,
+      "relatedTransactionId": "9d0c12d1-cb1f-4ed4-9237-c8edd768be8f",
+      "scoringPeriodId": 12,
+      "status": "CANCELED",
+      "teamId": 3,
+      "type": "TRADE_PROPOSAL"
+    },
+    {
+      "bidAmount": 0,
       "executionType": "EXECUTE",
       "id": "7506f3d3-ea84-4ef3-8254-2b317c398c40",
       "isActingAsTeamOwner": false,
@@ -2962,6 +3020,22 @@
       "status": "EXECUTED",
       "teamId": 5,
       "type": "TRADE_VETO"
+    },
+    {
+      "bidAmount": 0,
+      "executionType": "EXECUTE",
+      "id": "ed1ffe03-0494-43c6-b8c2-156700342def",
+      "isActingAsTeamOwner": false,
+      "isLeagueManager": false,
+      "isPending": false,
+      "memberId": "{D1E8724B-D83D-432F-A79B-F5E5C4C8C4E4}",
+      "proposedDate": 1796088577608,
+      "rating": 0,
+      "relatedTransactionId": "0a3f0846-66e2-4924-bfb6-af47514daee4",
+      "scoringPeriodId": 12,
+      "status": "EXECUTED",
+      "teamId": 6,
+      "type": "TRADE_DECLINE"
     },
     {
       "bidAmount": 0,
