@@ -116,15 +116,6 @@
           "acquisition_type": "TRADE"
         },
         {
-          "player_id": 4360689,
-          "name": "Tyler Shough",
-          "position_id": 1,
-          "lineup_slot_id": 20,
-          "injury_status": "OUT",
-          "pro_team_id": 18,
-          "acquisition_type": "TRADE"
-        },
-        {
           "player_id": 4870795,
           "name": "Makai Lemon",
           "position_id": 3,
@@ -149,6 +140,15 @@
           "lineup_slot_id": 17,
           "injury_status": "ACTIVE",
           "pro_team_id": 4,
+          "acquisition_type": "ADD"
+        },
+        {
+          "player_id": 4241464,
+          "name": "Mac Jones",
+          "position_id": 1,
+          "lineup_slot_id": 20,
+          "injury_status": "ACTIVE",
+          "pro_team_id": 25,
           "acquisition_type": "ADD"
         }
       ]
@@ -329,7 +329,7 @@
           "player_id": 12483,
           "name": "Matthew Stafford",
           "position_id": 1,
-          "lineup_slot_id": 0,
+          "lineup_slot_id": 20,
           "injury_status": "ACTIVE",
           "pro_team_id": 14,
           "acquisition_type": "DRAFT"
@@ -383,7 +383,7 @@
           "player_id": 4869645,
           "name": "Caleb Douglas",
           "position_id": 3,
-          "lineup_slot_id": 23,
+          "lineup_slot_id": 20,
           "injury_status": "ACTIVE",
           "pro_team_id": 15,
           "acquisition_type": "ADD"
@@ -395,15 +395,6 @@
           "lineup_slot_id": 6,
           "injury_status": "ACTIVE",
           "pro_team_id": 28,
-          "acquisition_type": "ADD"
-        },
-        {
-          "player_id": 15864,
-          "name": "Geno Smith",
-          "position_id": 1,
-          "lineup_slot_id": 20,
-          "injury_status": "ACTIVE",
-          "pro_team_id": 20,
           "acquisition_type": "ADD"
         },
         {
@@ -425,19 +416,10 @@
           "acquisition_type": "ADD"
         },
         {
-          "player_id": 3124679,
-          "name": "Jason Sanders",
-          "position_id": 5,
-          "lineup_slot_id": 17,
-          "injury_status": "ACTIVE",
-          "pro_team_id": 20,
-          "acquisition_type": "ADD"
-        },
-        {
           "player_id": 4431268,
           "name": "Chimere Dike",
           "position_id": 3,
-          "lineup_slot_id": 4,
+          "lineup_slot_id": 23,
           "injury_status": "ACTIVE",
           "pro_team_id": 10,
           "acquisition_type": "ADD"
@@ -450,6 +432,42 @@
           "injury_status": "ACTIVE",
           "pro_team_id": 30,
           "acquisition_type": "TRADE"
+        },
+        {
+          "player_id": 4360698,
+          "name": "Joe Milton III",
+          "position_id": 1,
+          "lineup_slot_id": 0,
+          "injury_status": "ACTIVE",
+          "pro_team_id": 21,
+          "acquisition_type": "ADD"
+        },
+        {
+          "player_id": 4879194,
+          "name": "Josh Cameron",
+          "position_id": 3,
+          "lineup_slot_id": 4,
+          "injury_status": "ACTIVE",
+          "pro_team_id": 30,
+          "acquisition_type": "ADD"
+        },
+        {
+          "player_id": 3124084,
+          "name": "Joey Slye",
+          "position_id": 5,
+          "lineup_slot_id": 17,
+          "injury_status": "ACTIVE",
+          "pro_team_id": 10,
+          "acquisition_type": "ADD"
+        },
+        {
+          "player_id": 4685504,
+          "name": "Sam Roush",
+          "position_id": 4,
+          "lineup_slot_id": 20,
+          "injury_status": "ACTIVE",
+          "pro_team_id": 3,
+          "acquisition_type": "ADD"
         }
       ]
     },
@@ -1001,7 +1019,7 @@
           "player_id": 4571557,
           "name": "Spencer Shrader",
           "position_id": 5,
-          "lineup_slot_id": 17,
+          "lineup_slot_id": 20,
           "injury_status": "ACTIVE",
           "pro_team_id": 11,
           "acquisition_type": "ADD"
@@ -1043,15 +1061,6 @@
           "acquisition_type": "ADD"
         },
         {
-          "player_id": -16003,
-          "name": "Bears D/ST",
-          "position_id": 16,
-          "lineup_slot_id": 20,
-          "injury_status": null,
-          "pro_team_id": 3,
-          "acquisition_type": "ADD"
-        },
-        {
           "player_id": 4036378,
           "name": "Jordan Love",
           "position_id": 1,
@@ -1067,6 +1076,15 @@
           "lineup_slot_id": 20,
           "injury_status": "ACTIVE",
           "pro_team_id": 0,
+          "acquisition_type": "ADD"
+        },
+        {
+          "player_id": 5081335,
+          "name": "Drew Stevens",
+          "position_id": 5,
+          "lineup_slot_id": 17,
+          "injury_status": "ACTIVE",
+          "pro_team_id": 28,
           "acquisition_type": "ADD"
         }
       ]
