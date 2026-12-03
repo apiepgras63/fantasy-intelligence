@@ -9539,7 +9539,7 @@
         "totalPointsLive": 0.0,
         "totalProjectedPoints": 104.62425989,
         "totalProjectedPointsLive": 104.62425989,
-        "winProbability": 0.46
+        "winProbability": 0.47
       },
       "home": {
         "adjustment": 0.0,
@@ -10865,75 +10865,6 @@
               }
             },
             {
-              "lineupSlotId": 17,
-              "playerPoolEntry": {
-                "player": {
-                  "stats": [
-                    {
-                      "appliedStats": {
-                        "80": 3.441708639,
-                        "85": -0.325510753,
-                        "86": 2.044727013,
-                        "198": 2.02757179,
-                        "77": 2.14538732
-                      },
-                      "appliedTotal": 9.33388401,
-                      "appliedTotalCeiling": 15.8676028153,
-                      "proTeamId": 0,
-                      "scoringPeriodId": 13,
-                      "seasonId": 2026,
-                      "statSourceId": 1,
-                      "statSplitTypeId": 1,
-                      "stats": {
-                        "74": 0.405514358,
-                        "75": 0.574676741,
-                        "76": 0.169162382,
-                        "77": 0.53634683,
-                        "78": 0.656773418,
-                        "79": 0.120426588,
-                        "80": 1.147236213,
-                        "81": 1.183157995,
-                        "82": 0.035921783,
-                        "83": 2.089097401,
-                        "84": 2.414608154,
-                        "85": 0.325510753,
-                        "86": 2.044727013,
-                        "87": 2.102246441,
-                        "88": 0.057519428,
-                        "198": 0.405514358,
-                        "199": 0.574676741,
-                        "200": 0.169162382,
-                        "210": 1.0,
-                        "214": 80.45046906,
-                        "215": 15.63161858,
-                        "216": 96.08208765
-                      },
-                      "variance": {
-                        "74": 0.627676565,
-                        "75": 0.696770295,
-                        "76": 0.335758155,
-                        "77": 0.553995431,
-                        "78": 0.682169053,
-                        "79": 0.45123126,
-                        "80": 0.894082365,
-                        "81": 0.919486919,
-                        "82": 0.256778236,
-                        "83": 1.245051879,
-                        "84": 1.279184962,
-                        "85": 0.642033885,
-                        "86": 1.376877542,
-                        "87": 1.395556681,
-                        "88": 0.301907594,
-                        "198": 0.627676565,
-                        "199": 0.696770295,
-                        "200": 0.335758155
-                      }
-                    }
-                  ]
-                }
-              }
-            },
-            {
               "lineupSlotId": 20,
               "playerPoolEntry": {
                 "player": {
@@ -11000,6 +10931,75 @@
                   ]
                 }
               }
+            },
+            {
+              "lineupSlotId": 17,
+              "playerPoolEntry": {
+                "player": {
+                  "stats": [
+                    {
+                      "appliedStats": {
+                        "80": 2.790232923,
+                        "85": -0.312470924,
+                        "86": 2.17617508,
+                        "198": 1.629958535,
+                        "77": 1.73196888
+                      },
+                      "appliedTotal": 8.01586449,
+                      "appliedTotalCeiling": 13.6269696398,
+                      "proTeamId": 0,
+                      "scoringPeriodId": 13,
+                      "seasonId": 2026,
+                      "statSourceId": 1,
+                      "statSplitTypeId": 1,
+                      "stats": {
+                        "74": 0.325991707,
+                        "75": 0.476364733,
+                        "76": 0.150373026,
+                        "77": 0.43299222,
+                        "78": 0.544416838,
+                        "79": 0.111424618,
+                        "80": 0.930077641,
+                        "81": 0.980750921,
+                        "82": 0.050673281,
+                        "83": 1.689061569,
+                        "84": 2.001532493,
+                        "85": 0.312470924,
+                        "86": 2.17617508,
+                        "87": 2.287502903,
+                        "88": 0.111327823,
+                        "198": 0.325991707,
+                        "199": 0.476364733,
+                        "200": 0.150373026,
+                        "210": 1.0,
+                        "214": 64.99053135,
+                        "215": 14.65444961,
+                        "216": 79.64498095
+                      },
+                      "variance": {
+                        "74": 0.479912552,
+                        "75": 0.62629533,
+                        "76": 0.35544823,
+                        "77": 0.620933551,
+                        "78": 0.745551785,
+                        "79": 0.403392982,
+                        "80": 0.887645749,
+                        "81": 0.899937636,
+                        "82": 0.231814063,
+                        "83": 1.148097355,
+                        "84": 1.268506033,
+                        "85": 0.541193767,
+                        "86": 1.444237236,
+                        "87": 1.474810388,
+                        "88": 0.351166922,
+                        "198": 0.479912552,
+                        "199": 0.62629533,
+                        "200": 0.35544823
+                      }
+                    }
+                  ]
+                }
+              }
             }
           ]
         },
@@ -11010,9 +11010,9 @@
         "tiebreak": 0.0,
         "totalPoints": 0.0,
         "totalPointsLive": 0.0,
-        "totalProjectedPoints": 111.50663585,
-        "totalProjectedPointsLive": 111.50663585,
-        "winProbability": 0.54
+        "totalProjectedPoints": 110.18861634,
+        "totalProjectedPointsLive": 110.18861634,
+        "winProbability": 0.53
       },
       "id": 87,
       "matchupPeriodId": 13,
@@ -15026,7 +15026,7 @@
         "totalPointsLive": 0.0,
         "totalProjectedPoints": 128.02096497,
         "totalProjectedPointsLive": 128.02096497,
-        "winProbability": 0.77
+        "winProbability": 0.73
       },
       "home": {
         "adjustment": 0.0,
@@ -15172,7 +15172,7 @@
               }
             },
             {
-              "lineupSlotId": 20,
+              "lineupSlotId": 4,
               "playerPoolEntry": {
                 "player": {
                   "stats": [
@@ -15496,7 +15496,7 @@
               }
             },
             {
-              "lineupSlotId": 2,
+              "lineupSlotId": 20,
               "playerPoolEntry": {
                 "player": {
                   "stats": [
@@ -15534,7 +15534,7 @@
               }
             },
             {
-              "lineupSlotId": 20,
+              "lineupSlotId": 2,
               "playerPoolEntry": {
                 "player": {
                   "stats": [
@@ -15867,7 +15867,7 @@
               }
             },
             {
-              "lineupSlotId": 4,
+              "lineupSlotId": 20,
               "playerPoolEntry": {
                 "player": {
                   "stats": [
@@ -16161,9 +16161,9 @@
         "tiebreak": 0.0,
         "totalPoints": 0.0,
         "totalPointsLive": 0.0,
-        "totalProjectedPoints": 78.12686526,
-        "totalProjectedPointsLive": 78.12686526,
-        "winProbability": 0.23
+        "totalProjectedPoints": 84.20518985,
+        "totalProjectedPointsLive": 84.20518985,
+        "winProbability": 0.27
       },
       "id": 89,
       "matchupPeriodId": 13,
@@ -21311,10 +21311,10 @@
       2024,
       2025
     ],
-    "standingsUpdateDate": 1796200616197,
+    "standingsUpdateDate": 1796289593051,
     "teamsJoined": 14,
     "transactionScoringPeriod": 13,
-    "waiverLastExecutionDate": 1796200616117,
+    "waiverLastExecutionDate": 1796289592569,
     "waiverProcessStatus": {
       "2026-08-23T07:03:06.755+00:00": 2,
       "2026-09-16T07:17:44.258+00:00": 4,
