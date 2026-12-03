@@ -1,6 +1,6 @@
 {
   "season": "2026",
-  "updated_at_utc": "2026-12-02T16:44:55.634188+00:00",
+  "updated_at_utc": "2026-12-03T04:52:34.695197+00:00",
   "total_players": 1065,
   "total_stored_stat_entries": 12055,
   "valid_weekly_scoring_entries": 7942,
@@ -835,6 +835,11 @@
       "team_id": "0"
     },
     {
+      "player_id": 4241985,
+      "name": "J.K. Dobbins",
+      "team_id": "0"
+    },
+    {
       "player_id": 4242214,
       "name": "Clyde Edwards-Helaire",
       "team_id": "0"
@@ -1662,9 +1667,9 @@
     "duplicate_player_week_count": 0,
     "scores_on_scheduled_byes_count": 0,
     "nonfinal_game_score_count": 0,
-    "unknown_team_id_count": 328,
+    "unknown_team_id_count": 329,
     "other_stat_entry_count": 4113,
-    "original_bye_flags_before_correction": 268,
+    "original_bye_flags_before_correction": 279,
     "scoring_team_conflicts_needing_review": 13
   },
   "limitations": [
@@ -2682,6 +2687,83 @@
       "points": 0.0
     },
     {
+      "player_id": 4241985,
+      "name": "J.K. Dobbins",
+      "team_id": "0",
+      "week": 1,
+      "points": 3.6
+    },
+    {
+      "player_id": 4241985,
+      "name": "J.K. Dobbins",
+      "team_id": "0",
+      "week": 2,
+      "points": 3.6
+    },
+    {
+      "player_id": 4241985,
+      "name": "J.K. Dobbins",
+      "team_id": "0",
+      "week": 3,
+      "points": 6.3
+    },
+    {
+      "player_id": 4241985,
+      "name": "J.K. Dobbins",
+      "team_id": "0",
+      "week": 4,
+      "points": 7.2
+    },
+    {
+      "player_id": 4241985,
+      "name": "J.K. Dobbins",
+      "team_id": "0",
+      "week": 5,
+      "points": 15.4
+    },
+    {
+      "player_id": 4241985,
+      "name": "J.K. Dobbins",
+      "team_id": "0",
+      "week": 6,
+      "points": 13.6
+    },
+    {
+      "player_id": 4241985,
+      "name": "J.K. Dobbins",
+      "team_id": "0",
+      "week": 7,
+      "points": 8.3
+    },
+    {
+      "player_id": 4241985,
+      "name": "J.K. Dobbins",
+      "team_id": "0",
+      "week": 8,
+      "points": 1.3
+    },
+    {
+      "player_id": 4241985,
+      "name": "J.K. Dobbins",
+      "team_id": "0",
+      "week": 9,
+      "points": 3.2
+    },
+    {
+      "player_id": 4241985,
+      "name": "J.K. Dobbins",
+      "team_id": "0",
+      "week": 11,
+      "points": 0.0
+    },
+    {
+      "player_id": 4241985,
+      "name": "J.K. Dobbins",
+      "team_id": "0",
+      "week": 12,
+      "points": 0.0
+    },
+    {
       "player_id": 4248557,
       "name": "E.J. Jenkins",
       "team_id": "0",
@@ -3552,10 +3634,10 @@
   ],
   "bye_classification_correction": {
     "season": "2026",
-    "updated_at_utc": "2026-12-02T16:44:55.634188+00:00",
+    "updated_at_utc": "2026-12-03T04:52:34.695197+00:00",
     "method": "Confirmed team byes are assigned only to D/ST entries with verified NFL team IDs. Individual player byes remain unverified without historical team assignments.",
-    "unknown_team_weeks": 3936,
-    "historical_team_unverified_weeks": 8460,
+    "unknown_team_weeks": 3948,
+    "historical_team_unverified_weeks": 8448,
     "confirmed_dst_byes": 26,
     "scoring_team_conflicts": 13
   }
