@@ -180,7 +180,7 @@
           "name": "Joe Burrow",
           "position_id": 1,
           "lineup_slot_id": 0,
-          "injury_status": "QUESTIONABLE",
+          "injury_status": "ACTIVE",
           "pro_team_id": 4,
           "acquisition_type": "DRAFT"
         },
@@ -242,7 +242,7 @@
           "player_id": -16008,
           "name": "Lions D/ST",
           "position_id": 16,
-          "lineup_slot_id": 20,
+          "lineup_slot_id": 16,
           "injury_status": null,
           "pro_team_id": 8,
           "acquisition_type": "DRAFT"
@@ -278,7 +278,7 @@
           "player_id": -16005,
           "name": "Browns D/ST",
           "position_id": 16,
-          "lineup_slot_id": 16,
+          "lineup_slot_id": 20,
           "injury_status": null,
           "pro_team_id": 5,
           "acquisition_type": "ADD"
@@ -357,7 +357,7 @@
           "name": "Ollie Gordon II",
           "position_id": 2,
           "lineup_slot_id": 2,
-          "injury_status": "QUESTIONABLE",
+          "injury_status": "ACTIVE",
           "pro_team_id": 15,
           "acquisition_type": "ADD"
         },
@@ -516,7 +516,7 @@
           "name": "DK Metcalf",
           "position_id": 3,
           "lineup_slot_id": 20,
-          "injury_status": "ACTIVE",
+          "injury_status": "QUESTIONABLE",
           "pro_team_id": 23,
           "acquisition_type": "DRAFT"
         },
@@ -957,7 +957,7 @@
           "name": "James Cook III",
           "position_id": 2,
           "lineup_slot_id": 2,
-          "injury_status": "ACTIVE",
+          "injury_status": "QUESTIONABLE",
           "pro_team_id": 2,
           "acquisition_type": "DRAFT"
         },
@@ -1124,7 +1124,7 @@
           "player_id": 4239993,
           "name": "Tee Higgins",
           "position_id": 3,
-          "lineup_slot_id": 4,
+          "lineup_slot_id": 20,
           "injury_status": "QUESTIONABLE",
           "pro_team_id": 4,
           "acquisition_type": "DRAFT"
@@ -1196,7 +1196,7 @@
           "player_id": 4686612,
           "name": "Tre' Harris",
           "position_id": 3,
-          "lineup_slot_id": 20,
+          "lineup_slot_id": 4,
           "injury_status": "QUESTIONABLE",
           "pro_team_id": 24,
           "acquisition_type": "ADD"
@@ -1283,7 +1283,7 @@
           "player_id": 3918298,
           "name": "Josh Allen",
           "position_id": 1,
-          "lineup_slot_id": 20,
+          "lineup_slot_id": 0,
           "injury_status": "ACTIVE",
           "pro_team_id": 2,
           "acquisition_type": "DRAFT"
@@ -1292,7 +1292,7 @@
           "player_id": -16034,
           "name": "Texans D/ST",
           "position_id": 16,
-          "lineup_slot_id": 16,
+          "lineup_slot_id": 20,
           "injury_status": null,
           "pro_team_id": 34,
           "acquisition_type": "DRAFT"
@@ -1364,7 +1364,7 @@
           "player_id": -16009,
           "name": "Packers D/ST",
           "position_id": 16,
-          "lineup_slot_id": 20,
+          "lineup_slot_id": 16,
           "injury_status": null,
           "pro_team_id": 9,
           "acquisition_type": "DRAFT"
@@ -1391,7 +1391,7 @@
           "player_id": 3122840,
           "name": "Deshaun Watson",
           "position_id": 1,
-          "lineup_slot_id": 0,
+          "lineup_slot_id": 21,
           "injury_status": "INJURY_RESERVE",
           "pro_team_id": 5,
           "acquisition_type": "TRADE"
@@ -1451,7 +1451,7 @@
           "player_id": 3116365,
           "name": "Mark Andrews",
           "position_id": 4,
-          "lineup_slot_id": 6,
+          "lineup_slot_id": 20,
           "injury_status": "ACTIVE",
           "pro_team_id": 33,
           "acquisition_type": "DRAFT"
@@ -1460,7 +1460,7 @@
           "player_id": -16023,
           "name": "Steelers D/ST",
           "position_id": 16,
-          "lineup_slot_id": 20,
+          "lineup_slot_id": 16,
           "injury_status": null,
           "pro_team_id": 23,
           "acquisition_type": "DRAFT"
@@ -1506,7 +1506,7 @@
           "name": "Harrison Butker",
           "position_id": 5,
           "lineup_slot_id": 20,
-          "injury_status": "ACTIVE",
+          "injury_status": "OUT",
           "pro_team_id": 12,
           "acquisition_type": "ADD"
         },
@@ -1547,21 +1547,21 @@
           "acquisition_type": "ADD"
         },
         {
-          "player_id": 4427728,
-          "name": "Bam Knight",
-          "position_id": 2,
-          "lineup_slot_id": 20,
-          "injury_status": "DOUBTFUL",
-          "pro_team_id": 22,
-          "acquisition_type": "ADD"
-        },
-        {
           "player_id": -16006,
           "name": "Cowboys D/ST",
           "position_id": 16,
-          "lineup_slot_id": 16,
+          "lineup_slot_id": 20,
           "injury_status": null,
           "pro_team_id": 6,
+          "acquisition_type": "ADD"
+        },
+        {
+          "player_id": 4686248,
+          "name": "Nate Boerkircher",
+          "position_id": 4,
+          "lineup_slot_id": 6,
+          "injury_status": "ACTIVE",
+          "pro_team_id": 30,
           "acquisition_type": "ADD"
         }
       ]
@@ -1719,7 +1719,7 @@
           "name": "Cooper Kupp",
           "position_id": 3,
           "lineup_slot_id": 23,
-          "injury_status": "ACTIVE",
+          "injury_status": "QUESTIONABLE",
           "pro_team_id": 26,
           "acquisition_type": "ADD"
         }
@@ -1814,7 +1814,7 @@
           "player_id": 3042519,
           "name": "Aaron Jones Sr.",
           "position_id": 2,
-          "lineup_slot_id": 20,
+          "lineup_slot_id": 2,
           "injury_status": "ACTIVE",
           "pro_team_id": 16,
           "acquisition_type": "TRADE"
@@ -1868,7 +1868,7 @@
           "player_id": 4035538,
           "name": "David Montgomery",
           "position_id": 2,
-          "lineup_slot_id": 2,
+          "lineup_slot_id": 20,
           "injury_status": "QUESTIONABLE",
           "pro_team_id": 34,
           "acquisition_type": "ADD"
@@ -1911,7 +1911,7 @@
           "name": "Jadarian Price",
           "position_id": 2,
           "lineup_slot_id": 2,
-          "injury_status": "ACTIVE",
+          "injury_status": "QUESTIONABLE",
           "pro_team_id": 26,
           "acquisition_type": "DRAFT"
         },
@@ -2115,7 +2115,7 @@
           "name": "Pat Freiermuth",
           "position_id": 4,
           "lineup_slot_id": 6,
-          "injury_status": "ACTIVE",
+          "injury_status": "QUESTIONABLE",
           "pro_team_id": 23,
           "acquisition_type": "DRAFT"
         },
