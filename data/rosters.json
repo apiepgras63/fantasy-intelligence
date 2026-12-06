@@ -48,7 +48,7 @@
           "name": "Brock Purdy",
           "position_id": 1,
           "lineup_slot_id": 0,
-          "injury_status": "QUESTIONABLE",
+          "injury_status": "ACTIVE",
           "pro_team_id": 25,
           "acquisition_type": "DRAFT"
         },
@@ -357,7 +357,7 @@
           "name": "RJ Harvey",
           "position_id": 2,
           "lineup_slot_id": 21,
-          "injury_status": "INJURY_RESERVE",
+          "injury_status": "QUESTIONABLE",
           "pro_team_id": 7,
           "acquisition_type": "DRAFT"
         },
@@ -470,12 +470,12 @@
           "acquisition_type": "ADD"
         },
         {
-          "player_id": 4241463,
-          "name": "Jerry Jeudy",
-          "position_id": 3,
+          "player_id": 4887558,
+          "name": "Emanuel Wilson",
+          "position_id": 2,
           "lineup_slot_id": 20,
           "injury_status": "ACTIVE",
-          "pro_team_id": 5,
+          "pro_team_id": 26,
           "acquisition_type": "ADD"
         }
       ]
@@ -534,7 +534,7 @@
           "name": "Harold Fannin Jr.",
           "position_id": 4,
           "lineup_slot_id": 6,
-          "injury_status": "QUESTIONABLE",
+          "injury_status": "ACTIVE",
           "pro_team_id": 5,
           "acquisition_type": "DRAFT"
         },
@@ -1550,7 +1550,7 @@
           "player_id": 3126486,
           "name": "Deebo Samuel Sr.",
           "position_id": 3,
-          "lineup_slot_id": 4,
+          "lineup_slot_id": 20,
           "injury_status": "OUT",
           "pro_team_id": 25,
           "acquisition_type": "ADD"
@@ -1559,7 +1559,7 @@
           "player_id": 4883647,
           "name": "Elic Ayomanor",
           "position_id": 3,
-          "lineup_slot_id": 20,
+          "lineup_slot_id": 4,
           "injury_status": "ACTIVE",
           "pro_team_id": 10,
           "acquisition_type": "ADD"
@@ -1746,7 +1746,7 @@
           "name": "Cooper Kupp",
           "position_id": 3,
           "lineup_slot_id": 23,
-          "injury_status": "QUESTIONABLE",
+          "injury_status": "ACTIVE",
           "pro_team_id": 26,
           "acquisition_type": "ADD"
         }
@@ -1955,7 +1955,7 @@
           "player_id": 4430539,
           "name": "Brenton Strange",
           "position_id": 4,
-          "lineup_slot_id": 23,
+          "lineup_slot_id": 20,
           "injury_status": "OUT",
           "pro_team_id": 30,
           "acquisition_type": "DRAFT"
@@ -2000,7 +2000,7 @@
           "player_id": 4837248,
           "name": "Fernando Mendoza",
           "position_id": 1,
-          "lineup_slot_id": 0,
+          "lineup_slot_id": 20,
           "injury_status": "ACTIVE",
           "pro_team_id": 13,
           "acquisition_type": "ADD"
@@ -2018,7 +2018,7 @@
           "player_id": -16013,
           "name": "Raiders D/ST",
           "position_id": 16,
-          "lineup_slot_id": 16,
+          "lineup_slot_id": 20,
           "injury_status": null,
           "pro_team_id": 13,
           "acquisition_type": "ADD"
@@ -2027,7 +2027,7 @@
           "player_id": 3912547,
           "name": "Sam Darnold",
           "position_id": 1,
-          "lineup_slot_id": 20,
+          "lineup_slot_id": 0,
           "injury_status": "ACTIVE",
           "pro_team_id": 26,
           "acquisition_type": "ADD"
@@ -2054,9 +2054,18 @@
           "player_id": 4831959,
           "name": "Eli Raridon",
           "position_id": 4,
-          "lineup_slot_id": 20,
+          "lineup_slot_id": 23,
           "injury_status": "ACTIVE",
           "pro_team_id": 17,
+          "acquisition_type": "ADD"
+        },
+        {
+          "player_id": -16022,
+          "name": "Cardinals D/ST",
+          "position_id": 16,
+          "lineup_slot_id": 16,
+          "injury_status": null,
+          "pro_team_id": 22,
           "acquisition_type": "ADD"
         }
       ]
