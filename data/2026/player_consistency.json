@@ -1,7 +1,7 @@
 {
   "season": "2026",
-  "updated_at_utc": "2026-12-07T03:43:36.864216+00:00",
-  "player_count": 787,
+  "updated_at_utc": "2026-12-07T15:45:56.968430+00:00",
+  "player_count": 788,
   "methodology": {
     "sample": "Weeks with recorded fantasy points",
     "missing_weeks": "Excluded, not counted as zero",
@@ -2416,6 +2416,39 @@
       }
     },
     {
+      "player_id": 4569987,
+      "name": "Jaylen Warren",
+      "position": "RB",
+      "position_id": 2,
+      "team_id": 23,
+      "weeks_with_records": 12,
+      "total_points": 172.1,
+      "average": 14.34,
+      "median": 11.0,
+      "standard_deviation": 8.45,
+      "lowest_recorded_week": 4.9,
+      "highest_recorded_week": 36.8,
+      "lower_quartile_score": 9.1,
+      "upper_quartile_score": 16.7,
+      "position_threshold": 15,
+      "weeks_meeting_threshold": 5,
+      "threshold_hit_rate_pct": 41.7,
+      "weekly_points": {
+        "1": 10.3,
+        "2": 9.7,
+        "3": 20.6,
+        "4": 15.6,
+        "5": 36.8,
+        "6": 9.8,
+        "7": 16.7,
+        "8": 21.3,
+        "10": 9.1,
+        "11": 4.9,
+        "12": 5.6,
+        "13": 11.7
+      }
+    },
+    {
       "player_id": 4686361,
       "name": "Cam Little",
       "position": "K",
@@ -2776,39 +2809,6 @@
         "11": 3.3,
         "12": 7.5,
         "13": 8.5
-      }
-    },
-    {
-      "player_id": 4569987,
-      "name": "Jaylen Warren",
-      "position": "RB",
-      "position_id": 2,
-      "team_id": 23,
-      "weeks_with_records": 12,
-      "total_points": 170.9,
-      "average": 14.24,
-      "median": 10.4,
-      "standard_deviation": 8.49,
-      "lowest_recorded_week": 4.9,
-      "highest_recorded_week": 36.8,
-      "lower_quartile_score": 9.1,
-      "upper_quartile_score": 16.7,
-      "position_threshold": 15,
-      "weeks_meeting_threshold": 5,
-      "threshold_hit_rate_pct": 41.7,
-      "weekly_points": {
-        "1": 10.3,
-        "2": 9.7,
-        "3": 20.6,
-        "4": 15.6,
-        "5": 36.8,
-        "6": 9.8,
-        "7": 16.7,
-        "8": 21.3,
-        "10": 9.1,
-        "11": 4.9,
-        "12": 5.6,
-        "13": 10.5
       }
     },
     {
@@ -3313,13 +3313,13 @@
       "position_id": 5,
       "team_id": 23,
       "weeks_with_records": 12,
-      "total_points": 109.0,
-      "average": 9.08,
+      "total_points": 112.0,
+      "average": 9.33,
       "median": 9.0,
-      "standard_deviation": 4.29,
+      "standard_deviation": 4.07,
       "lowest_recorded_week": 3.0,
       "highest_recorded_week": 17.0,
-      "lower_quartile_score": 4.0,
+      "lower_quartile_score": 5.0,
       "upper_quartile_score": 13.0,
       "position_threshold": 10,
       "weeks_meeting_threshold": 6,
@@ -3336,7 +3336,7 @@
         "10": 5.0,
         "11": 13.0,
         "12": 10.0,
-        "13": 4.0
+        "13": 7.0
       }
     },
     {
@@ -3942,7 +3942,7 @@
       "position_id": 2,
       "team_id": 34,
       "weeks_with_records": 12,
-      "total_points": 95.0,
+      "total_points": 95.1,
       "average": 7.92,
       "median": 8.45,
       "standard_deviation": 2.91,
@@ -3965,7 +3965,7 @@
         "10": 7.5,
         "11": 0.0,
         "12": 8.8,
-        "13": 7.8
+        "13": 7.9
       }
     },
     {
@@ -5790,13 +5790,13 @@
       "position_id": 3,
       "team_id": 23,
       "weeks_with_records": 12,
-      "total_points": 84.2,
-      "average": 7.02,
+      "total_points": 85.9,
+      "average": 7.16,
       "median": 6.25,
-      "standard_deviation": 7.03,
-      "lowest_recorded_week": -0.4,
+      "standard_deviation": 6.89,
+      "lowest_recorded_week": 0.0,
       "highest_recorded_week": 25.7,
-      "lower_quartile_score": 1.0,
+      "lower_quartile_score": 1.3,
       "upper_quartile_score": 8.0,
       "position_threshold": 15,
       "weeks_meeting_threshold": 1,
@@ -5813,7 +5813,7 @@
         "10": 1.0,
         "11": 10.0,
         "12": 6.8,
-        "13": -0.4
+        "13": 1.3
       }
     },
     {
@@ -7392,6 +7392,39 @@
       }
     },
     {
+      "player_id": -16034,
+      "name": "Texans D/ST",
+      "position": "D/ST",
+      "position_id": 16,
+      "team_id": 34,
+      "weeks_with_records": 12,
+      "total_points": 66.0,
+      "average": 5.5,
+      "median": 4.5,
+      "standard_deviation": 6.13,
+      "lowest_recorded_week": -4.0,
+      "highest_recorded_week": 15.0,
+      "lower_quartile_score": 0.0,
+      "upper_quartile_score": 10.0,
+      "position_threshold": 10,
+      "weeks_meeting_threshold": 4,
+      "threshold_hit_rate_pct": 33.3,
+      "weekly_points": {
+        "1": -4.0,
+        "2": 7.0,
+        "3": 10.0,
+        "4": 3.0,
+        "5": 15.0,
+        "6": -2.0,
+        "7": 0.0,
+        "9": 12.0,
+        "10": 5.0,
+        "11": 15.0,
+        "12": 1.0,
+        "13": 4.0
+      }
+    },
+    {
       "player_id": -16029,
       "name": "Panthers D/ST",
       "position": "D/ST",
@@ -7784,39 +7817,6 @@
         "10": 0.0,
         "11": 0.0,
         "12": 0.0
-      }
-    },
-    {
-      "player_id": -16034,
-      "name": "Texans D/ST",
-      "position": "D/ST",
-      "position_id": 16,
-      "team_id": 34,
-      "weeks_with_records": 12,
-      "total_points": 65.0,
-      "average": 5.42,
-      "median": 4.0,
-      "standard_deviation": 6.16,
-      "lowest_recorded_week": -4.0,
-      "highest_recorded_week": 15.0,
-      "lower_quartile_score": 0.0,
-      "upper_quartile_score": 10.0,
-      "position_threshold": 10,
-      "weeks_meeting_threshold": 4,
-      "threshold_hit_rate_pct": 33.3,
-      "weekly_points": {
-        "1": -4.0,
-        "2": 7.0,
-        "3": 10.0,
-        "4": 3.0,
-        "5": 15.0,
-        "6": -2.0,
-        "7": 0.0,
-        "9": 12.0,
-        "10": 5.0,
-        "11": 15.0,
-        "12": 1.0,
-        "13": 3.0
       }
     },
     {
@@ -10322,6 +10322,28 @@
         "10": 1.8,
         "12": 0.0,
         "13": 1.6
+      }
+    },
+    {
+      "player_id": 4575558,
+      "name": "Josh Kelly",
+      "position": "WR",
+      "position_id": 3,
+      "team_id": 34,
+      "weeks_with_records": 1,
+      "total_points": 1.7,
+      "average": 1.7,
+      "median": 1.7,
+      "standard_deviation": 0,
+      "lowest_recorded_week": 1.7,
+      "highest_recorded_week": 1.7,
+      "lower_quartile_score": 1.7,
+      "upper_quartile_score": 1.7,
+      "position_threshold": 15,
+      "weeks_meeting_threshold": 0,
+      "threshold_hit_rate_pct": 0.0,
+      "weekly_points": {
+        "13": 1.7
       }
     },
     {
@@ -13195,39 +13217,6 @@
       }
     },
     {
-      "player_id": 3116407,
-      "name": "Mason Rudolph",
-      "position": "QB",
-      "position_id": 1,
-      "team_id": 23,
-      "weeks_with_records": 12,
-      "total_points": 25.82,
-      "average": 2.15,
-      "median": 0.0,
-      "standard_deviation": 4.71,
-      "lowest_recorded_week": -0.2,
-      "highest_recorded_week": 15.06,
-      "lower_quartile_score": 0.0,
-      "upper_quartile_score": 0.3,
-      "position_threshold": 20,
-      "weeks_meeting_threshold": 0,
-      "threshold_hit_rate_pct": 0.0,
-      "weekly_points": {
-        "1": 0.0,
-        "2": 0.3,
-        "3": 0.0,
-        "4": 0.0,
-        "5": -0.2,
-        "6": 0.0,
-        "7": 0.0,
-        "8": 0.0,
-        "10": 0.98,
-        "11": 0.0,
-        "12": 9.68,
-        "13": 15.06
-      }
-    },
-    {
       "player_id": 3123076,
       "name": "David Njoku",
       "position": "TE",
@@ -13424,6 +13413,39 @@
         "11": 0.0,
         "12": 0.0,
         "13": 0.0
+      }
+    },
+    {
+      "player_id": 3116407,
+      "name": "Mason Rudolph",
+      "position": "QB",
+      "position_id": 1,
+      "team_id": 23,
+      "weeks_with_records": 12,
+      "total_points": 24.4,
+      "average": 2.03,
+      "median": 0.0,
+      "standard_deviation": 4.39,
+      "lowest_recorded_week": -0.2,
+      "highest_recorded_week": 13.64,
+      "lower_quartile_score": 0.0,
+      "upper_quartile_score": 0.3,
+      "position_threshold": 20,
+      "weeks_meeting_threshold": 0,
+      "threshold_hit_rate_pct": 0.0,
+      "weekly_points": {
+        "1": 0.0,
+        "2": 0.3,
+        "3": 0.0,
+        "4": 0.0,
+        "5": -0.2,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "10": 0.98,
+        "11": 0.0,
+        "12": 9.68,
+        "13": 13.64
       }
     },
     {
@@ -13645,6 +13667,39 @@
         "11": 2.7,
         "12": 0.0,
         "13": 2.2
+      }
+    },
+    {
+      "player_id": 4035687,
+      "name": "Michael Pittman Jr.",
+      "position": "WR",
+      "position_id": 3,
+      "team_id": 23,
+      "weeks_with_records": 12,
+      "total_points": 22.5,
+      "average": 1.88,
+      "median": 0.0,
+      "standard_deviation": 2.7,
+      "lowest_recorded_week": 0.0,
+      "highest_recorded_week": 8.8,
+      "lower_quartile_score": 0.0,
+      "upper_quartile_score": 3.5,
+      "position_threshold": 15,
+      "weeks_meeting_threshold": 0,
+      "threshold_hit_rate_pct": 0.0,
+      "weekly_points": {
+        "1": 8.8,
+        "2": 0.0,
+        "3": 3.6,
+        "4": 3.5,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 1.7,
+        "13": 4.9
       }
     },
     {
@@ -14060,39 +14115,6 @@
         "11": 7.4,
         "12": 7.1,
         "13": 3.3
-      }
-    },
-    {
-      "player_id": 4035687,
-      "name": "Michael Pittman Jr.",
-      "position": "WR",
-      "position_id": 3,
-      "team_id": 23,
-      "weeks_with_records": 12,
-      "total_points": 20.5,
-      "average": 1.71,
-      "median": 0.0,
-      "standard_deviation": 2.56,
-      "lowest_recorded_week": 0.0,
-      "highest_recorded_week": 8.8,
-      "lower_quartile_score": 0.0,
-      "upper_quartile_score": 2.9,
-      "position_threshold": 15,
-      "weeks_meeting_threshold": 0,
-      "threshold_hit_rate_pct": 0.0,
-      "weekly_points": {
-        "1": 8.8,
-        "2": 0.0,
-        "3": 3.6,
-        "4": 3.5,
-        "5": 0.0,
-        "6": 0.0,
-        "7": 0.0,
-        "8": 0.0,
-        "10": 0.0,
-        "11": 0.0,
-        "12": 1.7,
-        "13": 2.9
       }
     },
     {

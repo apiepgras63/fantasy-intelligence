@@ -1,7 +1,7 @@
 {
   "draft_year": 2027,
   "source_season": "2026",
-  "updated_at_utc": "2026-12-07T03:43:52.557995+00:00",
+  "updated_at_utc": "2026-12-07T15:46:13.798392+00:00",
   "status": "preliminary historical rankings",
   "methodology": "Historical fantasy scoring and consistency. Injuries are reported separately. Future performance is not guaranteed.",
   "players": [
@@ -5084,9 +5084,10 @@
         9,
         10,
         11,
-        12
+        12,
+        13
       ],
-      "boxscore_listed_games": 11,
+      "boxscore_listed_games": 12,
       "weekly_usage": [
         {
           "week": 1,
@@ -5353,6 +5354,38 @@
               "FUM": "1",
               "LOST": "0",
               "REC": "0"
+            }
+          }
+        },
+        {
+          "week": 13,
+          "event_id": "401873107",
+          "categories": {
+            "passing": {
+              "C/ATT": "25/39",
+              "YDS": "238",
+              "AVG": "6.1",
+              "TD": "1",
+              "INT": "1",
+              "SACKS": "1-9",
+              "QBR": "62.2",
+              "RTG": "78.8"
+            },
+            "rushing": {
+              "CAR": "2",
+              "YDS": "3",
+              "AVG": "1.5",
+              "TD": "0",
+              "LONG": "4"
+            },
+            "defensive": {
+              "TOT": "1",
+              "SOLO": "1",
+              "SACKS": "0",
+              "TFL": "0",
+              "PD": "0",
+              "QB HTS": "0",
+              "TD": "0"
             }
           }
         }
@@ -13230,6 +13263,333 @@
       "adp_value_gap": null
     },
     {
+      "player_id": "4569987",
+      "name": "Jaylen Warren",
+      "position": "RB",
+      "team_id": 23,
+      "draft_score": 7.869,
+      "sample_confidence": 1.0,
+      "recorded_weeks": 12,
+      "total_points": 172.1,
+      "average": 14.34,
+      "median": 11.0,
+      "floor": 9.1,
+      "ceiling": 16.7,
+      "standard_deviation": 8.45,
+      "weekly_points": {
+        "1": 10.3,
+        "2": 9.7,
+        "3": 20.6,
+        "4": 15.6,
+        "5": 36.8,
+        "6": 9.8,
+        "7": 16.7,
+        "8": 21.3,
+        "10": 9.1,
+        "11": 4.9,
+        "12": 5.6,
+        "13": 11.7
+      },
+      "boxscore_listed_weeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13
+      ],
+      "boxscore_listed_games": 12,
+      "weekly_usage": [
+        {
+          "week": 1,
+          "event_id": "401872658",
+          "categories": {
+            "rushing": {
+              "CAR": "10",
+              "YDS": "46",
+              "AVG": "4.6",
+              "TD": "0",
+              "LONG": "17"
+            },
+            "receiving": {
+              "REC": "5",
+              "YDS": "27",
+              "AVG": "5.4",
+              "TD": "0",
+              "LONG": "18",
+              "TGTS": "6"
+            },
+            "fumbles": {
+              "FUM": "1",
+              "LOST": "1",
+              "REC": "0"
+            }
+          }
+        },
+        {
+          "week": 2,
+          "event_id": "401872946",
+          "categories": {
+            "rushing": {
+              "CAR": "11",
+              "YDS": "43",
+              "AVG": "3.9",
+              "TD": "0",
+              "LONG": "10"
+            },
+            "receiving": {
+              "REC": "2",
+              "YDS": "34",
+              "AVG": "17.0",
+              "TD": "0",
+              "LONG": "26",
+              "TGTS": "4"
+            }
+          }
+        },
+        {
+          "week": 3,
+          "event_id": "401872950",
+          "categories": {
+            "rushing": {
+              "CAR": "17",
+              "YDS": "127",
+              "AVG": "7.5",
+              "TD": "0",
+              "LONG": "35"
+            },
+            "receiving": {
+              "REC": "3",
+              "YDS": "49",
+              "AVG": "16.3",
+              "TD": "0",
+              "LONG": "30",
+              "TGTS": "4"
+            }
+          }
+        },
+        {
+          "week": 4,
+          "event_id": "401872964",
+          "categories": {
+            "rushing": {
+              "CAR": "17",
+              "YDS": "93",
+              "AVG": "5.5",
+              "TD": "0",
+              "LONG": "24"
+            },
+            "receiving": {
+              "REC": "3",
+              "YDS": "33",
+              "AVG": "11.0",
+              "TD": "0",
+              "LONG": "13",
+              "TGTS": "6"
+            }
+          }
+        },
+        {
+          "week": 5,
+          "event_id": "401872985",
+          "categories": {
+            "rushing": {
+              "CAR": "15",
+              "YDS": "101",
+              "AVG": "6.7",
+              "TD": "1",
+              "LONG": "50"
+            },
+            "receiving": {
+              "REC": "6",
+              "YDS": "87",
+              "AVG": "14.5",
+              "TD": "1",
+              "LONG": "80",
+              "TGTS": "6"
+            }
+          }
+        },
+        {
+          "week": 6,
+          "event_id": "401873002",
+          "categories": {
+            "rushing": {
+              "CAR": "14",
+              "YDS": "50",
+              "AVG": "3.6",
+              "TD": "0",
+              "LONG": "16"
+            },
+            "receiving": {
+              "REC": "2",
+              "YDS": "28",
+              "AVG": "14.0",
+              "TD": "0",
+              "LONG": "16",
+              "TGTS": "4"
+            }
+          }
+        },
+        {
+          "week": 7,
+          "event_id": "401873011",
+          "categories": {
+            "rushing": {
+              "CAR": "18",
+              "YDS": "101",
+              "AVG": "5.6",
+              "TD": "0",
+              "LONG": "29"
+            },
+            "receiving": {
+              "REC": "3",
+              "YDS": "36",
+              "AVG": "12.0",
+              "TD": "0",
+              "LONG": "26",
+              "TGTS": "4"
+            }
+          }
+        },
+        {
+          "week": 8,
+          "event_id": "401873027",
+          "categories": {
+            "rushing": {
+              "CAR": "17",
+              "YDS": "143",
+              "AVG": "8.4",
+              "TD": "1",
+              "LONG": "51"
+            },
+            "receiving": {
+              "REC": "1",
+              "YDS": "0",
+              "AVG": "0.0",
+              "TD": "0",
+              "LONG": "0",
+              "TGTS": "2"
+            },
+            "fumbles": {
+              "FUM": "1",
+              "LOST": "0",
+              "REC": "1"
+            }
+          }
+        },
+        {
+          "week": 10,
+          "event_id": "401873064",
+          "categories": {
+            "rushing": {
+              "CAR": "7",
+              "YDS": "15",
+              "AVG": "2.1",
+              "TD": "0",
+              "LONG": "6"
+            },
+            "receiving": {
+              "REC": "5",
+              "YDS": "26",
+              "AVG": "5.2",
+              "TD": "0",
+              "LONG": "18",
+              "TGTS": "6"
+            },
+            "fumbles": {
+              "FUM": "1",
+              "LOST": "0",
+              "REC": "0"
+            }
+          }
+        },
+        {
+          "week": 11,
+          "event_id": "401873076",
+          "categories": {
+            "rushing": {
+              "CAR": "9",
+              "YDS": "28",
+              "AVG": "3.1",
+              "TD": "0",
+              "LONG": "11"
+            },
+            "receiving": {
+              "REC": "2",
+              "YDS": "1",
+              "AVG": "0.5",
+              "TD": "0",
+              "LONG": "1",
+              "TGTS": "3"
+            }
+          }
+        },
+        {
+          "week": 12,
+          "event_id": "401873083",
+          "categories": {
+            "rushing": {
+              "CAR": "20",
+              "YDS": "46",
+              "AVG": "2.3",
+              "TD": "0",
+              "LONG": "6"
+            },
+            "receiving": {
+              "REC": "1",
+              "YDS": "0",
+              "AVG": "0.0",
+              "TD": "0",
+              "LONG": "0",
+              "TGTS": "2"
+            }
+          }
+        },
+        {
+          "week": 13,
+          "event_id": "401873107",
+          "categories": {
+            "rushing": {
+              "CAR": "18",
+              "YDS": "63",
+              "AVG": "3.5",
+              "TD": "0",
+              "LONG": "13"
+            },
+            "receiving": {
+              "REC": "3",
+              "YDS": "24",
+              "AVG": "8.0",
+              "TD": "0",
+              "LONG": "10",
+              "TGTS": "3"
+            }
+          }
+        }
+      ],
+      "injury_records": [],
+      "missing_scoring_weeks": [
+        9
+      ],
+      "injury_absences_confirmed": null,
+      "games_missed_confirmed": null,
+      "2026_draft_pick": 66,
+      "expert_rankings": [],
+      "average_expert_rank": null,
+      "average_adp": null,
+      "2027_projection": null,
+      "overall_rank": 44,
+      "position_rank": 16,
+      "adp_value_gap": null
+    },
+    {
       "player_id": "4429096",
       "name": "Blake Corum",
       "position": "RB",
@@ -13535,311 +13895,6 @@
       "injury_absences_confirmed": null,
       "games_missed_confirmed": null,
       "2026_draft_pick": 133,
-      "expert_rankings": [],
-      "average_expert_rank": null,
-      "average_adp": null,
-      "2027_projection": null,
-      "overall_rank": 44,
-      "position_rank": 16,
-      "adp_value_gap": null
-    },
-    {
-      "player_id": "4569987",
-      "name": "Jaylen Warren",
-      "position": "RB",
-      "team_id": 23,
-      "draft_score": 7.594,
-      "sample_confidence": 1.0,
-      "recorded_weeks": 12,
-      "total_points": 170.9,
-      "average": 14.24,
-      "median": 10.4,
-      "floor": 9.1,
-      "ceiling": 16.7,
-      "standard_deviation": 8.49,
-      "weekly_points": {
-        "1": 10.3,
-        "2": 9.7,
-        "3": 20.6,
-        "4": 15.6,
-        "5": 36.8,
-        "6": 9.8,
-        "7": 16.7,
-        "8": 21.3,
-        "10": 9.1,
-        "11": 4.9,
-        "12": 5.6,
-        "13": 10.5
-      },
-      "boxscore_listed_weeks": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        10,
-        11,
-        12
-      ],
-      "boxscore_listed_games": 11,
-      "weekly_usage": [
-        {
-          "week": 1,
-          "event_id": "401872658",
-          "categories": {
-            "rushing": {
-              "CAR": "10",
-              "YDS": "46",
-              "AVG": "4.6",
-              "TD": "0",
-              "LONG": "17"
-            },
-            "receiving": {
-              "REC": "5",
-              "YDS": "27",
-              "AVG": "5.4",
-              "TD": "0",
-              "LONG": "18",
-              "TGTS": "6"
-            },
-            "fumbles": {
-              "FUM": "1",
-              "LOST": "1",
-              "REC": "0"
-            }
-          }
-        },
-        {
-          "week": 2,
-          "event_id": "401872946",
-          "categories": {
-            "rushing": {
-              "CAR": "11",
-              "YDS": "43",
-              "AVG": "3.9",
-              "TD": "0",
-              "LONG": "10"
-            },
-            "receiving": {
-              "REC": "2",
-              "YDS": "34",
-              "AVG": "17.0",
-              "TD": "0",
-              "LONG": "26",
-              "TGTS": "4"
-            }
-          }
-        },
-        {
-          "week": 3,
-          "event_id": "401872950",
-          "categories": {
-            "rushing": {
-              "CAR": "17",
-              "YDS": "127",
-              "AVG": "7.5",
-              "TD": "0",
-              "LONG": "35"
-            },
-            "receiving": {
-              "REC": "3",
-              "YDS": "49",
-              "AVG": "16.3",
-              "TD": "0",
-              "LONG": "30",
-              "TGTS": "4"
-            }
-          }
-        },
-        {
-          "week": 4,
-          "event_id": "401872964",
-          "categories": {
-            "rushing": {
-              "CAR": "17",
-              "YDS": "93",
-              "AVG": "5.5",
-              "TD": "0",
-              "LONG": "24"
-            },
-            "receiving": {
-              "REC": "3",
-              "YDS": "33",
-              "AVG": "11.0",
-              "TD": "0",
-              "LONG": "13",
-              "TGTS": "6"
-            }
-          }
-        },
-        {
-          "week": 5,
-          "event_id": "401872985",
-          "categories": {
-            "rushing": {
-              "CAR": "15",
-              "YDS": "101",
-              "AVG": "6.7",
-              "TD": "1",
-              "LONG": "50"
-            },
-            "receiving": {
-              "REC": "6",
-              "YDS": "87",
-              "AVG": "14.5",
-              "TD": "1",
-              "LONG": "80",
-              "TGTS": "6"
-            }
-          }
-        },
-        {
-          "week": 6,
-          "event_id": "401873002",
-          "categories": {
-            "rushing": {
-              "CAR": "14",
-              "YDS": "50",
-              "AVG": "3.6",
-              "TD": "0",
-              "LONG": "16"
-            },
-            "receiving": {
-              "REC": "2",
-              "YDS": "28",
-              "AVG": "14.0",
-              "TD": "0",
-              "LONG": "16",
-              "TGTS": "4"
-            }
-          }
-        },
-        {
-          "week": 7,
-          "event_id": "401873011",
-          "categories": {
-            "rushing": {
-              "CAR": "18",
-              "YDS": "101",
-              "AVG": "5.6",
-              "TD": "0",
-              "LONG": "29"
-            },
-            "receiving": {
-              "REC": "3",
-              "YDS": "36",
-              "AVG": "12.0",
-              "TD": "0",
-              "LONG": "26",
-              "TGTS": "4"
-            }
-          }
-        },
-        {
-          "week": 8,
-          "event_id": "401873027",
-          "categories": {
-            "rushing": {
-              "CAR": "17",
-              "YDS": "143",
-              "AVG": "8.4",
-              "TD": "1",
-              "LONG": "51"
-            },
-            "receiving": {
-              "REC": "1",
-              "YDS": "0",
-              "AVG": "0.0",
-              "TD": "0",
-              "LONG": "0",
-              "TGTS": "2"
-            },
-            "fumbles": {
-              "FUM": "1",
-              "LOST": "0",
-              "REC": "1"
-            }
-          }
-        },
-        {
-          "week": 10,
-          "event_id": "401873064",
-          "categories": {
-            "rushing": {
-              "CAR": "7",
-              "YDS": "15",
-              "AVG": "2.1",
-              "TD": "0",
-              "LONG": "6"
-            },
-            "receiving": {
-              "REC": "5",
-              "YDS": "26",
-              "AVG": "5.2",
-              "TD": "0",
-              "LONG": "18",
-              "TGTS": "6"
-            },
-            "fumbles": {
-              "FUM": "1",
-              "LOST": "0",
-              "REC": "0"
-            }
-          }
-        },
-        {
-          "week": 11,
-          "event_id": "401873076",
-          "categories": {
-            "rushing": {
-              "CAR": "9",
-              "YDS": "28",
-              "AVG": "3.1",
-              "TD": "0",
-              "LONG": "11"
-            },
-            "receiving": {
-              "REC": "2",
-              "YDS": "1",
-              "AVG": "0.5",
-              "TD": "0",
-              "LONG": "1",
-              "TGTS": "3"
-            }
-          }
-        },
-        {
-          "week": 12,
-          "event_id": "401873083",
-          "categories": {
-            "rushing": {
-              "CAR": "20",
-              "YDS": "46",
-              "AVG": "2.3",
-              "TD": "0",
-              "LONG": "6"
-            },
-            "receiving": {
-              "REC": "1",
-              "YDS": "0",
-              "AVG": "0.0",
-              "TD": "0",
-              "LONG": "0",
-              "TGTS": "2"
-            }
-          }
-        }
-      ],
-      "injury_records": [],
-      "missing_scoring_weeks": [
-        9
-      ],
-      "injury_absences_confirmed": null,
-      "games_missed_confirmed": null,
-      "2026_draft_pick": 66,
       "expert_rankings": [],
       "average_expert_rank": null,
       "average_adp": null,
@@ -17969,9 +18024,10 @@
         9,
         10,
         11,
-        12
+        12,
+        13
       ],
-      "boxscore_listed_games": 9,
+      "boxscore_listed_games": 10,
       "weekly_usage": [
         {
           "week": 1,
@@ -18110,6 +18166,20 @@
               "TD": "0",
               "LONG": "31",
               "TGTS": "8"
+            }
+          }
+        },
+        {
+          "week": 13,
+          "event_id": "401873107",
+          "categories": {
+            "receiving": {
+              "REC": "3",
+              "YDS": "15",
+              "AVG": "5.0",
+              "TD": "0",
+              "LONG": "10",
+              "TGTS": "7"
             }
           }
         }
@@ -23638,9 +23708,10 @@
         8,
         10,
         11,
-        12
+        12,
+        13
       ],
-      "boxscore_listed_games": 11,
+      "boxscore_listed_games": 12,
       "weekly_usage": [
         {
           "week": 1,
@@ -23828,6 +23899,20 @@
               "TD": "0",
               "LONG": "1",
               "TGTS": "1"
+            }
+          }
+        },
+        {
+          "week": 13,
+          "event_id": "401873107",
+          "categories": {
+            "receiving": {
+              "REC": "4",
+              "YDS": "28",
+              "AVG": "7.0",
+              "TD": "1",
+              "LONG": "13",
+              "TGTS": "6"
             }
           }
         }
@@ -25685,9 +25770,10 @@
         8,
         10,
         11,
-        12
+        12,
+        13
       ],
-      "boxscore_listed_games": 11,
+      "boxscore_listed_games": 12,
       "weekly_usage": [
         {
           "week": 1,
@@ -25861,6 +25947,29 @@
               "TD": "1",
               "LONG": "22",
               "TGTS": "4"
+            }
+          }
+        },
+        {
+          "week": 13,
+          "event_id": "401873107",
+          "categories": {
+            "receiving": {
+              "REC": "4",
+              "YDS": "59",
+              "AVG": "14.8",
+              "TD": "0",
+              "LONG": "21",
+              "TGTS": "7"
+            },
+            "defensive": {
+              "TOT": "1",
+              "SOLO": "1",
+              "SACKS": "0",
+              "TFL": "0",
+              "PD": "0",
+              "QB HTS": "0",
+              "TD": "0"
             }
           }
         }
@@ -28861,10 +28970,10 @@
       "name": "Woody Marks",
       "position": "RB",
       "team_id": 34,
-      "draft_score": 4.046,
+      "draft_score": 4.049,
       "sample_confidence": 1.0,
       "recorded_weeks": 12,
-      "total_points": 95.0,
+      "total_points": 95.1,
       "average": 7.92,
       "median": 8.45,
       "floor": 7.5,
@@ -28882,7 +28991,7 @@
         "10": 7.5,
         "11": 0.0,
         "12": 8.8,
-        "13": 7.8
+        "13": 7.9
       },
       "boxscore_listed_weeks": [
         1,
@@ -28894,9 +29003,10 @@
         7,
         9,
         10,
-        12
+        12,
+        13
       ],
-      "boxscore_listed_games": 10,
+      "boxscore_listed_games": 11,
       "weekly_usage": [
         {
           "week": 1,
@@ -29131,6 +29241,27 @@
               "TD": "0",
               "LONG": "17",
               "TGTS": "7"
+            }
+          }
+        },
+        {
+          "week": 13,
+          "event_id": "401873107",
+          "categories": {
+            "rushing": {
+              "CAR": "10",
+              "YDS": "45",
+              "AVG": "4.5",
+              "TD": "0",
+              "LONG": "14"
+            },
+            "receiving": {
+              "REC": "2",
+              "YDS": "14",
+              "AVG": "7.0",
+              "TD": "0",
+              "LONG": "8",
+              "TGTS": "3"
             }
           }
         }
@@ -31014,9 +31145,10 @@
         9,
         10,
         11,
-        12
+        12,
+        13
       ],
-      "boxscore_listed_games": 11,
+      "boxscore_listed_games": 12,
       "weekly_usage": [
         {
           "week": 1,
@@ -31185,6 +31317,19 @@
               "LONG": "57",
               "XP": "2/2",
               "PTS": "14"
+            }
+          }
+        },
+        {
+          "week": 13,
+          "event_id": "401873107",
+          "categories": {
+            "kicking": {
+              "FG": "1/2",
+              "PCT": "50.0",
+              "LONG": "37",
+              "XP": "1/1",
+              "PTS": "4"
             }
           }
         }
@@ -33758,9 +33903,10 @@
         9,
         10,
         11,
-        12
+        12,
+        13
       ],
-      "boxscore_listed_games": 11,
+      "boxscore_listed_games": 12,
       "weekly_usage": [
         {
           "week": 1,
@@ -33953,6 +34099,20 @@
               "TD": "0",
               "LONG": "11",
               "TGTS": "3"
+            }
+          }
+        },
+        {
+          "week": 13,
+          "event_id": "401873107",
+          "categories": {
+            "receiving": {
+              "REC": "4",
+              "YDS": "83",
+              "AVG": "20.8",
+              "TD": "0",
+              "LONG": "45",
+              "TGTS": "7"
             }
           }
         }
@@ -35500,6 +35660,240 @@
       "adp_value_gap": null
     },
     {
+      "player_id": "17372",
+      "name": "Chris Boswell",
+      "position": "K",
+      "team_id": 23,
+      "draft_score": 3.033,
+      "sample_confidence": 1.0,
+      "recorded_weeks": 12,
+      "total_points": 112.0,
+      "average": 9.33,
+      "median": 9.0,
+      "floor": 5.0,
+      "ceiling": 13.0,
+      "standard_deviation": 4.07,
+      "weekly_points": {
+        "1": 8.0,
+        "2": 4.0,
+        "3": 13.0,
+        "4": 3.0,
+        "5": 13.0,
+        "6": 17.0,
+        "7": 11.0,
+        "8": 8.0,
+        "10": 5.0,
+        "11": 13.0,
+        "12": 10.0,
+        "13": 7.0
+      },
+      "boxscore_listed_weeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13
+      ],
+      "boxscore_listed_games": 12,
+      "weekly_usage": [
+        {
+          "week": 1,
+          "event_id": "401872658",
+          "categories": {
+            "kicking": {
+              "FG": "2/3",
+              "PCT": "66.7",
+              "LONG": "43",
+              "XP": "2/2",
+              "PTS": "8"
+            }
+          }
+        },
+        {
+          "week": 2,
+          "event_id": "401872946",
+          "categories": {
+            "kicking": {
+              "FG": "1/2",
+              "PCT": "50.0",
+              "LONG": "56",
+              "XP": "0/0",
+              "PTS": "3"
+            }
+          }
+        },
+        {
+          "week": 3,
+          "event_id": "401872950",
+          "categories": {
+            "kicking": {
+              "FG": "3/3",
+              "PCT": "100.0",
+              "LONG": "44",
+              "XP": "3/3",
+              "PTS": "12"
+            }
+          }
+        },
+        {
+          "week": 4,
+          "event_id": "401872964",
+          "categories": {
+            "kicking": {
+              "FG": "1/2",
+              "PCT": "50.0",
+              "LONG": "31",
+              "XP": "1/1",
+              "PTS": "4"
+            }
+          }
+        },
+        {
+          "week": 5,
+          "event_id": "401872985",
+          "categories": {
+            "kicking": {
+              "FG": "2/2",
+              "PCT": "100.0",
+              "LONG": "54",
+              "XP": "4/4",
+              "PTS": "10"
+            }
+          }
+        },
+        {
+          "week": 6,
+          "event_id": "401873002",
+          "categories": {
+            "defensive": {
+              "TOT": "1",
+              "SOLO": "1",
+              "SACKS": "0",
+              "TFL": "0",
+              "PD": "0",
+              "QB HTS": "0",
+              "TD": "0"
+            },
+            "kicking": {
+              "FG": "4/5",
+              "PCT": "80.0",
+              "LONG": "58",
+              "XP": "2/2",
+              "PTS": "14"
+            }
+          }
+        },
+        {
+          "week": 7,
+          "event_id": "401873011",
+          "categories": {
+            "kicking": {
+              "FG": "3/3",
+              "PCT": "100.0",
+              "LONG": "47",
+              "XP": "1/1",
+              "PTS": "10"
+            }
+          }
+        },
+        {
+          "week": 8,
+          "event_id": "401873027",
+          "categories": {
+            "kicking": {
+              "FG": "2/3",
+              "PCT": "66.7",
+              "LONG": "37",
+              "XP": "3/3",
+              "PTS": "9"
+            }
+          }
+        },
+        {
+          "week": 10,
+          "event_id": "401873064",
+          "categories": {
+            "defensive": {
+              "TOT": "1",
+              "SOLO": "1",
+              "SACKS": "0",
+              "TFL": "0",
+              "PD": "0",
+              "QB HTS": "0",
+              "TD": "0"
+            },
+            "kicking": {
+              "FG": "1/1",
+              "PCT": "100.0",
+              "LONG": "45",
+              "XP": "1/1",
+              "PTS": "4"
+            }
+          }
+        },
+        {
+          "week": 11,
+          "event_id": "401873076",
+          "categories": {
+            "kicking": {
+              "FG": "3/3",
+              "PCT": "100.0",
+              "LONG": "52",
+              "XP": "1/1",
+              "PTS": "10"
+            }
+          }
+        },
+        {
+          "week": 12,
+          "event_id": "401873083",
+          "categories": {
+            "kicking": {
+              "FG": "2/2",
+              "PCT": "100.0",
+              "LONG": "47",
+              "XP": "3/3",
+              "PTS": "9"
+            }
+          }
+        },
+        {
+          "week": 13,
+          "event_id": "401873107",
+          "categories": {
+            "kicking": {
+              "FG": "2/2",
+              "PCT": "100.0",
+              "LONG": "32",
+              "XP": "1/1",
+              "PTS": "7"
+            }
+          }
+        }
+      ],
+      "injury_records": [],
+      "missing_scoring_weeks": [
+        9
+      ],
+      "injury_absences_confirmed": null,
+      "games_missed_confirmed": null,
+      "2026_draft_pick": 187,
+      "expert_rankings": [],
+      "average_expert_rank": null,
+      "average_adp": null,
+      "2027_projection": null,
+      "overall_rank": 121,
+      "position_rank": 10,
+      "adp_value_gap": null
+    },
+    {
       "player_id": "3150744",
       "name": "Chase McLaughlin",
       "position": "K",
@@ -35711,8 +36105,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 121,
-      "position_rank": 10,
+      "overall_rank": 122,
+      "position_rank": 11,
       "adp_value_gap": null
     },
     {
@@ -35927,8 +36321,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 122,
-      "position_rank": 11,
+      "overall_rank": 123,
+      "position_rank": 12,
       "adp_value_gap": null
     },
     {
@@ -36313,7 +36707,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 123,
+      "overall_rank": 124,
       "position_rank": 23,
       "adp_value_gap": null
     },
@@ -36595,7 +36989,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 124,
+      "overall_rank": 125,
       "position_rank": 43,
       "adp_value_gap": null
     },
@@ -36638,9 +37032,10 @@
         9,
         10,
         11,
-        12
+        12,
+        13
       ],
-      "boxscore_listed_games": 11,
+      "boxscore_listed_games": 12,
       "weekly_usage": [
         {
           "week": 1,
@@ -36813,6 +37208,20 @@
               "TGTS": "5"
             }
           }
+        },
+        {
+          "week": 13,
+          "event_id": "401873107",
+          "categories": {
+            "receiving": {
+              "REC": "1",
+              "YDS": "5",
+              "AVG": "5.0",
+              "TD": "0",
+              "LONG": "5",
+              "TGTS": "2"
+            }
+          }
         }
       ],
       "injury_records": [],
@@ -36826,7 +37235,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 125,
+      "overall_rank": 126,
       "position_rank": 19,
       "adp_value_gap": null
     },
@@ -37042,8 +37451,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 126,
-      "position_rank": 12,
+      "overall_rank": 127,
+      "position_rank": 13,
       "adp_value_gap": null
     },
     {
@@ -37281,228 +37690,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 127,
-      "position_rank": 44,
-      "adp_value_gap": null
-    },
-    {
-      "player_id": "17372",
-      "name": "Chris Boswell",
-      "position": "K",
-      "team_id": 23,
-      "draft_score": 2.875,
-      "sample_confidence": 1.0,
-      "recorded_weeks": 12,
-      "total_points": 109.0,
-      "average": 9.08,
-      "median": 9.0,
-      "floor": 4.0,
-      "ceiling": 13.0,
-      "standard_deviation": 4.29,
-      "weekly_points": {
-        "1": 8.0,
-        "2": 4.0,
-        "3": 13.0,
-        "4": 3.0,
-        "5": 13.0,
-        "6": 17.0,
-        "7": 11.0,
-        "8": 8.0,
-        "10": 5.0,
-        "11": 13.0,
-        "12": 10.0,
-        "13": 4.0
-      },
-      "boxscore_listed_weeks": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        10,
-        11,
-        12
-      ],
-      "boxscore_listed_games": 11,
-      "weekly_usage": [
-        {
-          "week": 1,
-          "event_id": "401872658",
-          "categories": {
-            "kicking": {
-              "FG": "2/3",
-              "PCT": "66.7",
-              "LONG": "43",
-              "XP": "2/2",
-              "PTS": "8"
-            }
-          }
-        },
-        {
-          "week": 2,
-          "event_id": "401872946",
-          "categories": {
-            "kicking": {
-              "FG": "1/2",
-              "PCT": "50.0",
-              "LONG": "56",
-              "XP": "0/0",
-              "PTS": "3"
-            }
-          }
-        },
-        {
-          "week": 3,
-          "event_id": "401872950",
-          "categories": {
-            "kicking": {
-              "FG": "3/3",
-              "PCT": "100.0",
-              "LONG": "44",
-              "XP": "3/3",
-              "PTS": "12"
-            }
-          }
-        },
-        {
-          "week": 4,
-          "event_id": "401872964",
-          "categories": {
-            "kicking": {
-              "FG": "1/2",
-              "PCT": "50.0",
-              "LONG": "31",
-              "XP": "1/1",
-              "PTS": "4"
-            }
-          }
-        },
-        {
-          "week": 5,
-          "event_id": "401872985",
-          "categories": {
-            "kicking": {
-              "FG": "2/2",
-              "PCT": "100.0",
-              "LONG": "54",
-              "XP": "4/4",
-              "PTS": "10"
-            }
-          }
-        },
-        {
-          "week": 6,
-          "event_id": "401873002",
-          "categories": {
-            "defensive": {
-              "TOT": "1",
-              "SOLO": "1",
-              "SACKS": "0",
-              "TFL": "0",
-              "PD": "0",
-              "QB HTS": "0",
-              "TD": "0"
-            },
-            "kicking": {
-              "FG": "4/5",
-              "PCT": "80.0",
-              "LONG": "58",
-              "XP": "2/2",
-              "PTS": "14"
-            }
-          }
-        },
-        {
-          "week": 7,
-          "event_id": "401873011",
-          "categories": {
-            "kicking": {
-              "FG": "3/3",
-              "PCT": "100.0",
-              "LONG": "47",
-              "XP": "1/1",
-              "PTS": "10"
-            }
-          }
-        },
-        {
-          "week": 8,
-          "event_id": "401873027",
-          "categories": {
-            "kicking": {
-              "FG": "2/3",
-              "PCT": "66.7",
-              "LONG": "37",
-              "XP": "3/3",
-              "PTS": "9"
-            }
-          }
-        },
-        {
-          "week": 10,
-          "event_id": "401873064",
-          "categories": {
-            "defensive": {
-              "TOT": "1",
-              "SOLO": "1",
-              "SACKS": "0",
-              "TFL": "0",
-              "PD": "0",
-              "QB HTS": "0",
-              "TD": "0"
-            },
-            "kicking": {
-              "FG": "1/1",
-              "PCT": "100.0",
-              "LONG": "45",
-              "XP": "1/1",
-              "PTS": "4"
-            }
-          }
-        },
-        {
-          "week": 11,
-          "event_id": "401873076",
-          "categories": {
-            "kicking": {
-              "FG": "3/3",
-              "PCT": "100.0",
-              "LONG": "52",
-              "XP": "1/1",
-              "PTS": "10"
-            }
-          }
-        },
-        {
-          "week": 12,
-          "event_id": "401873083",
-          "categories": {
-            "kicking": {
-              "FG": "2/2",
-              "PCT": "100.0",
-              "LONG": "47",
-              "XP": "3/3",
-              "PTS": "9"
-            }
-          }
-        }
-      ],
-      "injury_records": [],
-      "missing_scoring_weeks": [
-        9
-      ],
-      "injury_absences_confirmed": null,
-      "games_missed_confirmed": null,
-      "2026_draft_pick": 187,
-      "expert_rankings": [],
-      "average_expert_rank": null,
-      "average_adp": null,
-      "2027_projection": null,
       "overall_rank": 128,
-      "position_rank": 13,
+      "position_rank": 44,
       "adp_value_gap": null
     },
     {
@@ -43936,9 +44125,10 @@
         7,
         8,
         10,
-        11
+        11,
+        13
       ],
-      "boxscore_listed_games": 10,
+      "boxscore_listed_games": 11,
       "weekly_usage": [
         {
           "week": 1,
@@ -44077,6 +44267,20 @@
               "TD": "0",
               "LONG": "14",
               "TGTS": "3"
+            }
+          }
+        },
+        {
+          "week": 13,
+          "event_id": "401873107",
+          "categories": {
+            "receiving": {
+              "REC": "1",
+              "YDS": "54",
+              "AVG": "54.0",
+              "TD": "0",
+              "LONG": "54",
+              "TGTS": "2"
             }
           }
         }
@@ -44678,9 +44882,10 @@
       },
       "boxscore_listed_weeks": [
         11,
-        12
+        12,
+        13
       ],
-      "boxscore_listed_games": 2,
+      "boxscore_listed_games": 3,
       "weekly_usage": [
         {
           "week": 11,
@@ -44726,6 +44931,34 @@
               "YDS": "30",
               "AVG": "7.5",
               "LONG": "15",
+              "TD": "0"
+            }
+          }
+        },
+        {
+          "week": 13,
+          "event_id": "401873107",
+          "categories": {
+            "receiving": {
+              "REC": "2",
+              "YDS": "56",
+              "AVG": "28.0",
+              "TD": "0",
+              "LONG": "31",
+              "TGTS": "3"
+            },
+            "kickReturns": {
+              "NO": "2",
+              "YDS": "48",
+              "AVG": "24.0",
+              "LONG": "27",
+              "TD": "0"
+            },
+            "puntReturns": {
+              "NO": "2",
+              "YDS": "12",
+              "AVG": "6.0",
+              "LONG": "12",
               "TD": "0"
             }
           }
@@ -50749,6 +50982,240 @@
       "adp_value_gap": null
     },
     {
+      "player_id": "4685261",
+      "name": "Germie Bernard",
+      "position": "WR",
+      "team_id": 23,
+      "draft_score": 1.393,
+      "sample_confidence": 1.0,
+      "recorded_weeks": 12,
+      "total_points": 85.9,
+      "average": 7.16,
+      "median": 6.25,
+      "floor": 1.3,
+      "ceiling": 8.0,
+      "standard_deviation": 6.89,
+      "weekly_points": {
+        "1": 0.0,
+        "2": 7.5,
+        "3": 2.4,
+        "4": 3.1,
+        "5": 14.4,
+        "6": 25.7,
+        "7": 5.7,
+        "8": 8.0,
+        "10": 1.0,
+        "11": 10.0,
+        "12": 6.8,
+        "13": 1.3
+      },
+      "boxscore_listed_weeks": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13
+      ],
+      "boxscore_listed_games": 11,
+      "weekly_usage": [
+        {
+          "week": 2,
+          "event_id": "401872946",
+          "categories": {
+            "receiving": {
+              "REC": "4",
+              "YDS": "35",
+              "AVG": "8.8",
+              "TD": "0",
+              "LONG": "19",
+              "TGTS": "8"
+            }
+          }
+        },
+        {
+          "week": 3,
+          "event_id": "401872950",
+          "categories": {
+            "receiving": {
+              "REC": "1",
+              "YDS": "14",
+              "AVG": "14.0",
+              "TD": "0",
+              "LONG": "14",
+              "TGTS": "1"
+            }
+          }
+        },
+        {
+          "week": 4,
+          "event_id": "401872964",
+          "categories": {
+            "receiving": {
+              "REC": "2",
+              "YDS": "11",
+              "AVG": "5.5",
+              "TD": "0",
+              "LONG": "6",
+              "TGTS": "2"
+            }
+          }
+        },
+        {
+          "week": 5,
+          "event_id": "401872985",
+          "categories": {
+            "rushing": {
+              "CAR": "1",
+              "YDS": "4",
+              "AVG": "4.0",
+              "TD": "0",
+              "LONG": "4"
+            },
+            "receiving": {
+              "REC": "6",
+              "YDS": "80",
+              "AVG": "13.3",
+              "TD": "0",
+              "LONG": "25",
+              "TGTS": "9"
+            }
+          }
+        },
+        {
+          "week": 6,
+          "event_id": "401873002",
+          "categories": {
+            "receiving": {
+              "REC": "11",
+              "YDS": "87",
+              "AVG": "7.9",
+              "TD": "1",
+              "LONG": "19",
+              "TGTS": "12"
+            }
+          }
+        },
+        {
+          "week": 7,
+          "event_id": "401873011",
+          "categories": {
+            "receiving": {
+              "REC": "3",
+              "YDS": "27",
+              "AVG": "9.0",
+              "TD": "0",
+              "LONG": "20",
+              "TGTS": "5"
+            }
+          }
+        },
+        {
+          "week": 8,
+          "event_id": "401873027",
+          "categories": {
+            "receiving": {
+              "REC": "5",
+              "YDS": "30",
+              "AVG": "6.0",
+              "TD": "0",
+              "LONG": "15",
+              "TGTS": "5"
+            }
+          }
+        },
+        {
+          "week": 10,
+          "event_id": "401873064",
+          "categories": {
+            "rushing": {
+              "CAR": "1",
+              "YDS": "10",
+              "AVG": "10.0",
+              "TD": "0",
+              "LONG": "10"
+            },
+            "receiving": {
+              "REC": "0",
+              "YDS": "0",
+              "AVG": "0.0",
+              "TD": "0",
+              "LONG": "0",
+              "TGTS": "3"
+            }
+          }
+        },
+        {
+          "week": 11,
+          "event_id": "401873076",
+          "categories": {
+            "receiving": {
+              "REC": "6",
+              "YDS": "40",
+              "AVG": "6.7",
+              "TD": "0",
+              "LONG": "11",
+              "TGTS": "10"
+            }
+          }
+        },
+        {
+          "week": 12,
+          "event_id": "401873083",
+          "categories": {
+            "receiving": {
+              "REC": "1",
+              "YDS": "58",
+              "AVG": "58.0",
+              "TD": "0",
+              "LONG": "58",
+              "TGTS": "2"
+            }
+          }
+        },
+        {
+          "week": 13,
+          "event_id": "401873107",
+          "categories": {
+            "rushing": {
+              "CAR": "1",
+              "YDS": "-4",
+              "AVG": "-4.0",
+              "TD": "0",
+              "LONG": "-4"
+            },
+            "receiving": {
+              "REC": "1",
+              "YDS": "7",
+              "AVG": "7.0",
+              "TD": "0",
+              "LONG": "7",
+              "TGTS": "2"
+            }
+          }
+        }
+      ],
+      "injury_records": [],
+      "missing_scoring_weeks": [
+        9
+      ],
+      "injury_absences_confirmed": null,
+      "games_missed_confirmed": null,
+      "2026_draft_pick": null,
+      "expert_rankings": [],
+      "average_expert_rank": null,
+      "average_adp": null,
+      "2027_projection": null,
+      "overall_rank": 194,
+      "position_rank": 60,
+      "adp_value_gap": null
+    },
+    {
       "player_id": "4362619",
       "name": "Chris Rodriguez Jr.",
       "position": "RB",
@@ -51016,7 +51483,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 194,
+      "overall_rank": 195,
       "position_rank": 37,
       "adp_value_gap": null
     },
@@ -51268,220 +51735,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 195,
-      "position_rank": 32,
-      "adp_value_gap": null
-    },
-    {
-      "player_id": "4685261",
-      "name": "Germie Bernard",
-      "position": "WR",
-      "team_id": 23,
-      "draft_score": 1.289,
-      "sample_confidence": 1.0,
-      "recorded_weeks": 12,
-      "total_points": 84.2,
-      "average": 7.02,
-      "median": 6.25,
-      "floor": 1.0,
-      "ceiling": 8.0,
-      "standard_deviation": 7.03,
-      "weekly_points": {
-        "1": 0.0,
-        "2": 7.5,
-        "3": 2.4,
-        "4": 3.1,
-        "5": 14.4,
-        "6": 25.7,
-        "7": 5.7,
-        "8": 8.0,
-        "10": 1.0,
-        "11": 10.0,
-        "12": 6.8,
-        "13": -0.4
-      },
-      "boxscore_listed_weeks": [
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        10,
-        11,
-        12
-      ],
-      "boxscore_listed_games": 10,
-      "weekly_usage": [
-        {
-          "week": 2,
-          "event_id": "401872946",
-          "categories": {
-            "receiving": {
-              "REC": "4",
-              "YDS": "35",
-              "AVG": "8.8",
-              "TD": "0",
-              "LONG": "19",
-              "TGTS": "8"
-            }
-          }
-        },
-        {
-          "week": 3,
-          "event_id": "401872950",
-          "categories": {
-            "receiving": {
-              "REC": "1",
-              "YDS": "14",
-              "AVG": "14.0",
-              "TD": "0",
-              "LONG": "14",
-              "TGTS": "1"
-            }
-          }
-        },
-        {
-          "week": 4,
-          "event_id": "401872964",
-          "categories": {
-            "receiving": {
-              "REC": "2",
-              "YDS": "11",
-              "AVG": "5.5",
-              "TD": "0",
-              "LONG": "6",
-              "TGTS": "2"
-            }
-          }
-        },
-        {
-          "week": 5,
-          "event_id": "401872985",
-          "categories": {
-            "rushing": {
-              "CAR": "1",
-              "YDS": "4",
-              "AVG": "4.0",
-              "TD": "0",
-              "LONG": "4"
-            },
-            "receiving": {
-              "REC": "6",
-              "YDS": "80",
-              "AVG": "13.3",
-              "TD": "0",
-              "LONG": "25",
-              "TGTS": "9"
-            }
-          }
-        },
-        {
-          "week": 6,
-          "event_id": "401873002",
-          "categories": {
-            "receiving": {
-              "REC": "11",
-              "YDS": "87",
-              "AVG": "7.9",
-              "TD": "1",
-              "LONG": "19",
-              "TGTS": "12"
-            }
-          }
-        },
-        {
-          "week": 7,
-          "event_id": "401873011",
-          "categories": {
-            "receiving": {
-              "REC": "3",
-              "YDS": "27",
-              "AVG": "9.0",
-              "TD": "0",
-              "LONG": "20",
-              "TGTS": "5"
-            }
-          }
-        },
-        {
-          "week": 8,
-          "event_id": "401873027",
-          "categories": {
-            "receiving": {
-              "REC": "5",
-              "YDS": "30",
-              "AVG": "6.0",
-              "TD": "0",
-              "LONG": "15",
-              "TGTS": "5"
-            }
-          }
-        },
-        {
-          "week": 10,
-          "event_id": "401873064",
-          "categories": {
-            "rushing": {
-              "CAR": "1",
-              "YDS": "10",
-              "AVG": "10.0",
-              "TD": "0",
-              "LONG": "10"
-            },
-            "receiving": {
-              "REC": "0",
-              "YDS": "0",
-              "AVG": "0.0",
-              "TD": "0",
-              "LONG": "0",
-              "TGTS": "3"
-            }
-          }
-        },
-        {
-          "week": 11,
-          "event_id": "401873076",
-          "categories": {
-            "receiving": {
-              "REC": "6",
-              "YDS": "40",
-              "AVG": "6.7",
-              "TD": "0",
-              "LONG": "11",
-              "TGTS": "10"
-            }
-          }
-        },
-        {
-          "week": 12,
-          "event_id": "401873083",
-          "categories": {
-            "receiving": {
-              "REC": "1",
-              "YDS": "58",
-              "AVG": "58.0",
-              "TD": "0",
-              "LONG": "58",
-              "TGTS": "2"
-            }
-          }
-        }
-      ],
-      "injury_records": [],
-      "missing_scoring_weeks": [
-        9
-      ],
-      "injury_absences_confirmed": null,
-      "games_missed_confirmed": null,
-      "2026_draft_pick": null,
-      "expert_rankings": [],
-      "average_expert_rank": null,
-      "average_adp": null,
-      "2027_projection": null,
       "overall_rank": 196,
-      "position_rank": 60,
+      "position_rank": 32,
       "adp_value_gap": null
     },
     {
@@ -56246,6 +56501,52 @@
       "adp_value_gap": null
     },
     {
+      "player_id": "-16034",
+      "name": "Texans D/ST",
+      "position": "D/ST",
+      "team_id": 34,
+      "draft_score": 0.756,
+      "sample_confidence": 1.0,
+      "recorded_weeks": 12,
+      "total_points": 66.0,
+      "average": 5.5,
+      "median": 4.5,
+      "floor": 0.0,
+      "ceiling": 10.0,
+      "standard_deviation": 6.13,
+      "weekly_points": {
+        "1": -4.0,
+        "2": 7.0,
+        "3": 10.0,
+        "4": 3.0,
+        "5": 15.0,
+        "6": -2.0,
+        "7": 0.0,
+        "9": 12.0,
+        "10": 5.0,
+        "11": 15.0,
+        "12": 1.0,
+        "13": 4.0
+      },
+      "boxscore_listed_weeks": [],
+      "boxscore_listed_games": 0,
+      "weekly_usage": [],
+      "injury_records": [],
+      "missing_scoring_weeks": [
+        8
+      ],
+      "injury_absences_confirmed": null,
+      "games_missed_confirmed": null,
+      "2026_draft_pick": 50,
+      "expert_rankings": [],
+      "average_expert_rank": null,
+      "average_adp": null,
+      "2027_projection": null,
+      "overall_rank": 219,
+      "position_rank": 17,
+      "adp_value_gap": null
+    },
+    {
       "player_id": "-16019",
       "name": "Giants D/ST",
       "position": "D/ST",
@@ -56287,8 +56588,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 219,
-      "position_rank": 17,
+      "overall_rank": 220,
+      "position_rank": 18,
       "adp_value_gap": null
     },
     {
@@ -56531,7 +56832,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 220,
+      "overall_rank": 221,
       "position_rank": 28,
       "adp_value_gap": null
     },
@@ -56573,52 +56874,6 @@
       "injury_absences_confirmed": null,
       "games_missed_confirmed": null,
       "2026_draft_pick": 163,
-      "expert_rankings": [],
-      "average_expert_rank": null,
-      "average_adp": null,
-      "2027_projection": null,
-      "overall_rank": 221,
-      "position_rank": 18,
-      "adp_value_gap": null
-    },
-    {
-      "player_id": "-16034",
-      "name": "Texans D/ST",
-      "position": "D/ST",
-      "team_id": 34,
-      "draft_score": 0.65,
-      "sample_confidence": 1.0,
-      "recorded_weeks": 12,
-      "total_points": 65.0,
-      "average": 5.42,
-      "median": 4.0,
-      "floor": 0.0,
-      "ceiling": 10.0,
-      "standard_deviation": 6.16,
-      "weekly_points": {
-        "1": -4.0,
-        "2": 7.0,
-        "3": 10.0,
-        "4": 3.0,
-        "5": 15.0,
-        "6": -2.0,
-        "7": 0.0,
-        "9": 12.0,
-        "10": 5.0,
-        "11": 15.0,
-        "12": 1.0,
-        "13": 3.0
-      },
-      "boxscore_listed_weeks": [],
-      "boxscore_listed_games": 0,
-      "weekly_usage": [],
-      "injury_records": [],
-      "missing_scoring_weeks": [
-        8
-      ],
-      "injury_absences_confirmed": null,
-      "games_missed_confirmed": null,
-      "2026_draft_pick": 50,
       "expert_rankings": [],
       "average_expert_rank": null,
       "average_adp": null,
@@ -57251,9 +57506,10 @@
         8,
         10,
         11,
-        12
+        12,
+        13
       ],
-      "boxscore_listed_games": 8,
+      "boxscore_listed_games": 9,
       "weekly_usage": [
         {
           "week": 1,
@@ -57424,9 +57680,53 @@
               "REC": "0"
             }
           }
+        },
+        {
+          "week": 13,
+          "event_id": "401873107",
+          "categories": {
+            "rushing": {
+              "CAR": "2",
+              "YDS": "0",
+              "AVG": "0.0",
+              "TD": "0",
+              "LONG": "2"
+            },
+            "receiving": {
+              "REC": "1",
+              "YDS": "-7",
+              "AVG": "-7.0",
+              "TD": "0",
+              "LONG": "-7",
+              "TGTS": "1"
+            }
+          }
         }
       ],
-      "injury_records": [],
+      "injury_records": [
+        {
+          "player_id": "4038815",
+          "name": "Rico Dowdle",
+          "week": 13,
+          "team_id": "23",
+          "status": "Questionable",
+          "type": "questionable",
+          "details": {
+            "fantasyStatus": {
+              "description": "QUESTIONABLE",
+              "abbreviation": "QUESTIONABLE",
+              "displayDescription": "Questionable"
+            },
+            "type": "Concussion",
+            "location": "Head",
+            "detail": "Concussion",
+            "side": "Not Specified",
+            "returnDate": "2026-12-14"
+          },
+          "source": "ESPN game injury data",
+          "event_id": "401873107"
+        }
+      ],
       "missing_scoring_weeks": [
         9
       ],
@@ -59149,9 +59449,10 @@
         6,
         7,
         9,
-        12
+        12,
+        13
       ],
-      "boxscore_listed_games": 8,
+      "boxscore_listed_games": 9,
       "weekly_usage": [
         {
           "week": 1,
@@ -59271,6 +59572,20 @@
               "TD": "1",
               "LONG": "32",
               "TGTS": "4"
+            }
+          }
+        },
+        {
+          "week": 13,
+          "event_id": "401873107",
+          "categories": {
+            "receiving": {
+              "REC": "4",
+              "YDS": "48",
+              "AVG": "12.0",
+              "TD": "0",
+              "LONG": "22",
+              "TGTS": "6"
             }
           }
         }
@@ -60378,9 +60693,10 @@
         4,
         5,
         11,
-        12
+        12,
+        13
       ],
-      "boxscore_listed_games": 7,
+      "boxscore_listed_games": 8,
       "weekly_usage": [
         {
           "week": 1,
@@ -60518,6 +60834,27 @@
               "TD": "0",
               "LONG": "12",
               "TGTS": "3"
+            }
+          }
+        },
+        {
+          "week": 13,
+          "event_id": "401873107",
+          "categories": {
+            "rushing": {
+              "CAR": "7",
+              "YDS": "10",
+              "AVG": "1.4",
+              "TD": "0",
+              "LONG": "4"
+            },
+            "receiving": {
+              "REC": "4",
+              "YDS": "29",
+              "AVG": "7.3",
+              "TD": "0",
+              "LONG": "13",
+              "TGTS": "5"
             }
           }
         }
@@ -62474,9 +62811,10 @@
         4,
         5,
         11,
-        12
+        12,
+        13
       ],
-      "boxscore_listed_games": 7,
+      "boxscore_listed_games": 8,
       "weekly_usage": [
         {
           "week": 1,
@@ -62581,6 +62919,20 @@
               "AVG": "37.0",
               "TD": "0",
               "LONG": "37",
+              "TGTS": "1"
+            }
+          }
+        },
+        {
+          "week": 13,
+          "event_id": "401873107",
+          "categories": {
+            "receiving": {
+              "REC": "1",
+              "YDS": "31",
+              "AVG": "31.0",
+              "TD": "0",
+              "LONG": "31",
               "TGTS": "1"
             }
           }
@@ -72934,9 +73286,10 @@
         9,
         10,
         11,
-        12
+        12,
+        13
       ],
-      "boxscore_listed_games": 5,
+      "boxscore_listed_games": 6,
       "weekly_usage": [
         {
           "week": 7,
@@ -73054,6 +73407,20 @@
               "TD": "0",
               "LONG": "37",
               "TGTS": "6"
+            }
+          }
+        },
+        {
+          "week": 13,
+          "event_id": "401873107",
+          "categories": {
+            "receiving": {
+              "REC": "4",
+              "YDS": "25",
+              "AVG": "6.3",
+              "TD": "0",
+              "LONG": "10",
+              "TGTS": "5"
             }
           }
         }
@@ -79478,9 +79845,10 @@
       "boxscore_listed_weeks": [
         1,
         11,
-        12
+        12,
+        13
       ],
-      "boxscore_listed_games": 3,
+      "boxscore_listed_games": 4,
       "weekly_usage": [
         {
           "week": 1,
@@ -79521,6 +79889,20 @@
               "TD": "0",
               "LONG": "29",
               "TGTS": "1"
+            }
+          }
+        },
+        {
+          "week": 13,
+          "event_id": "401873107",
+          "categories": {
+            "receiving": {
+              "REC": "2",
+              "YDS": "12",
+              "AVG": "6.0",
+              "TD": "1",
+              "LONG": "10",
+              "TGTS": "2"
             }
           }
         }
@@ -92062,9 +92444,10 @@
         6,
         7,
         10,
-        12
+        12,
+        13
       ],
-      "boxscore_listed_games": 7,
+      "boxscore_listed_games": 8,
       "weekly_usage": [
         {
           "week": 1,
@@ -92192,6 +92575,21 @@
             "defensive": {
               "TOT": "1",
               "SOLO": "0",
+              "SACKS": "0",
+              "TFL": "0",
+              "PD": "0",
+              "QB HTS": "0",
+              "TD": "0"
+            }
+          }
+        },
+        {
+          "week": 13,
+          "event_id": "401873107",
+          "categories": {
+            "defensive": {
+              "TOT": "2",
+              "SOLO": "2",
               "SACKS": "0",
               "TFL": "0",
               "PD": "0",
@@ -97414,6 +97812,69 @@
       "adp_value_gap": null
     },
     {
+      "player_id": "4575558",
+      "name": "Josh Kelly",
+      "position": "WR",
+      "team_id": 34,
+      "draft_score": -2.7,
+      "sample_confidence": 0.289,
+      "recorded_weeks": 1,
+      "total_points": 1.7,
+      "average": 1.7,
+      "median": 1.7,
+      "floor": 1.7,
+      "ceiling": 1.7,
+      "standard_deviation": 0,
+      "weekly_points": {
+        "13": 1.7
+      },
+      "boxscore_listed_weeks": [
+        13
+      ],
+      "boxscore_listed_games": 1,
+      "weekly_usage": [
+        {
+          "week": 13,
+          "event_id": "401873107",
+          "categories": {
+            "receiving": {
+              "REC": "1",
+              "YDS": "7",
+              "AVG": "7.0",
+              "TD": "0",
+              "LONG": "7",
+              "TGTS": "1"
+            }
+          }
+        }
+      ],
+      "injury_records": [],
+      "missing_scoring_weeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "injury_absences_confirmed": null,
+      "games_missed_confirmed": null,
+      "2026_draft_pick": null,
+      "expert_rankings": [],
+      "average_expert_rank": null,
+      "average_adp": null,
+      "2027_projection": null,
+      "overall_rank": 432,
+      "position_rank": 133,
+      "adp_value_gap": null
+    },
+    {
       "player_id": "5153650",
       "name": "Davon Booth",
       "position": "RB",
@@ -97472,7 +97933,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 432,
+      "overall_rank": 433,
       "position_rank": 89,
       "adp_value_gap": null
     },
@@ -97767,8 +98228,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 433,
-      "position_rank": 133,
+      "overall_rank": 434,
+      "position_rank": 134,
       "adp_value_gap": null
     },
     {
@@ -97881,7 +98342,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 434,
+      "overall_rank": 435,
       "position_rank": 90,
       "adp_value_gap": null
     },
@@ -97968,7 +98429,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 435,
+      "overall_rank": 436,
       "position_rank": 104,
       "adp_value_gap": null
     },
@@ -98061,8 +98522,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 436,
-      "position_rank": 134,
+      "overall_rank": 437,
+      "position_rank": 135,
       "adp_value_gap": null
     },
     {
@@ -98322,8 +98783,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 437,
-      "position_rank": 135,
+      "overall_rank": 438,
+      "position_rank": 136,
       "adp_value_gap": null
     },
     {
@@ -98446,7 +98907,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 438,
+      "overall_rank": 439,
       "position_rank": 36,
       "adp_value_gap": null
     },
@@ -98562,8 +99023,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 439,
-      "position_rank": 136,
+      "overall_rank": 440,
+      "position_rank": 137,
       "adp_value_gap": null
     },
     {
@@ -98665,8 +99126,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 440,
-      "position_rank": 137,
+      "overall_rank": 441,
+      "position_rank": 138,
       "adp_value_gap": null
     },
     {
@@ -98798,7 +99259,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 441,
+      "overall_rank": 442,
       "position_rank": 105,
       "adp_value_gap": null
     },
@@ -99063,8 +99524,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 442,
-      "position_rank": 138,
+      "overall_rank": 443,
+      "position_rank": 139,
       "adp_value_gap": null
     },
     {
@@ -99198,7 +99659,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 443,
+      "overall_rank": 444,
       "position_rank": 106,
       "adp_value_gap": null
     },
@@ -99444,8 +99905,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 444,
-      "position_rank": 139,
+      "overall_rank": 445,
+      "position_rank": 140,
       "adp_value_gap": null
     },
     {
@@ -99602,7 +100063,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 445,
+      "overall_rank": 446,
       "position_rank": 91,
       "adp_value_gap": null
     },
@@ -99692,8 +100153,140 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 446,
+      "overall_rank": 447,
       "position_rank": 107,
+      "adp_value_gap": null
+    },
+    {
+      "player_id": "4035687",
+      "name": "Michael Pittman Jr.",
+      "position": "WR",
+      "team_id": 23,
+      "draft_score": -2.784,
+      "sample_confidence": 1.0,
+      "recorded_weeks": 12,
+      "total_points": 22.5,
+      "average": 1.88,
+      "median": 0.0,
+      "floor": 0.0,
+      "ceiling": 3.5,
+      "standard_deviation": 2.7,
+      "weekly_points": {
+        "1": 8.8,
+        "2": 0.0,
+        "3": 3.6,
+        "4": 3.5,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 1.7,
+        "13": 4.9
+      },
+      "boxscore_listed_weeks": [
+        1,
+        3,
+        4,
+        12,
+        13
+      ],
+      "boxscore_listed_games": 5,
+      "weekly_usage": [
+        {
+          "week": 1,
+          "event_id": "401872658",
+          "categories": {
+            "receiving": {
+              "REC": "3",
+              "YDS": "58",
+              "AVG": "19.3",
+              "TD": "0",
+              "LONG": "28",
+              "TGTS": "3"
+            }
+          }
+        },
+        {
+          "week": 3,
+          "event_id": "401872950",
+          "categories": {
+            "receiving": {
+              "REC": "2",
+              "YDS": "16",
+              "AVG": "8.0",
+              "TD": "0",
+              "LONG": "8",
+              "TGTS": "5"
+            }
+          }
+        },
+        {
+          "week": 4,
+          "event_id": "401872964",
+          "categories": {
+            "receiving": {
+              "REC": "2",
+              "YDS": "15",
+              "AVG": "7.5",
+              "TD": "0",
+              "LONG": "9",
+              "TGTS": "4"
+            },
+            "defensive": {
+              "TOT": "1",
+              "SOLO": "1",
+              "SACKS": "0",
+              "TFL": "0",
+              "PD": "0",
+              "QB HTS": "0",
+              "TD": "0"
+            }
+          }
+        },
+        {
+          "week": 12,
+          "event_id": "401873083",
+          "categories": {
+            "receiving": {
+              "REC": "1",
+              "YDS": "7",
+              "AVG": "7.0",
+              "TD": "0",
+              "LONG": "7",
+              "TGTS": "2"
+            }
+          }
+        },
+        {
+          "week": 13,
+          "event_id": "401873107",
+          "categories": {
+            "receiving": {
+              "REC": "2",
+              "YDS": "29",
+              "AVG": "14.5",
+              "TD": "0",
+              "LONG": "19",
+              "TGTS": "2"
+            }
+          }
+        }
+      ],
+      "injury_records": [],
+      "missing_scoring_weeks": [
+        9
+      ],
+      "injury_absences_confirmed": null,
+      "games_missed_confirmed": null,
+      "2026_draft_pick": 69,
+      "expert_rankings": [],
+      "average_expert_rank": null,
+      "average_adp": null,
+      "2027_projection": null,
+      "overall_rank": 448,
+      "position_rank": 141,
       "adp_value_gap": null
     },
     {
@@ -99762,7 +100355,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 447,
+      "overall_rank": 449,
       "position_rank": 92,
       "adp_value_gap": null
     },
@@ -99894,8 +100487,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 448,
-      "position_rank": 140,
+      "overall_rank": 450,
+      "position_rank": 142,
       "adp_value_gap": null
     },
     {
@@ -100011,8 +100604,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 449,
-      "position_rank": 141,
+      "overall_rank": 451,
+      "position_rank": 143,
       "adp_value_gap": null
     },
     {
@@ -100074,7 +100667,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 450,
+      "overall_rank": 452,
       "position_rank": 108,
       "adp_value_gap": null
     },
@@ -100137,125 +100730,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 451,
+      "overall_rank": 453,
       "position_rank": 109,
-      "adp_value_gap": null
-    },
-    {
-      "player_id": "4035687",
-      "name": "Michael Pittman Jr.",
-      "position": "WR",
-      "team_id": 23,
-      "draft_score": -2.843,
-      "sample_confidence": 1.0,
-      "recorded_weeks": 12,
-      "total_points": 20.5,
-      "average": 1.71,
-      "median": 0.0,
-      "floor": 0.0,
-      "ceiling": 2.9,
-      "standard_deviation": 2.56,
-      "weekly_points": {
-        "1": 8.8,
-        "2": 0.0,
-        "3": 3.6,
-        "4": 3.5,
-        "5": 0.0,
-        "6": 0.0,
-        "7": 0.0,
-        "8": 0.0,
-        "10": 0.0,
-        "11": 0.0,
-        "12": 1.7,
-        "13": 2.9
-      },
-      "boxscore_listed_weeks": [
-        1,
-        3,
-        4,
-        12
-      ],
-      "boxscore_listed_games": 4,
-      "weekly_usage": [
-        {
-          "week": 1,
-          "event_id": "401872658",
-          "categories": {
-            "receiving": {
-              "REC": "3",
-              "YDS": "58",
-              "AVG": "19.3",
-              "TD": "0",
-              "LONG": "28",
-              "TGTS": "3"
-            }
-          }
-        },
-        {
-          "week": 3,
-          "event_id": "401872950",
-          "categories": {
-            "receiving": {
-              "REC": "2",
-              "YDS": "16",
-              "AVG": "8.0",
-              "TD": "0",
-              "LONG": "8",
-              "TGTS": "5"
-            }
-          }
-        },
-        {
-          "week": 4,
-          "event_id": "401872964",
-          "categories": {
-            "receiving": {
-              "REC": "2",
-              "YDS": "15",
-              "AVG": "7.5",
-              "TD": "0",
-              "LONG": "9",
-              "TGTS": "4"
-            },
-            "defensive": {
-              "TOT": "1",
-              "SOLO": "1",
-              "SACKS": "0",
-              "TFL": "0",
-              "PD": "0",
-              "QB HTS": "0",
-              "TD": "0"
-            }
-          }
-        },
-        {
-          "week": 12,
-          "event_id": "401873083",
-          "categories": {
-            "receiving": {
-              "REC": "1",
-              "YDS": "7",
-              "AVG": "7.0",
-              "TD": "0",
-              "LONG": "7",
-              "TGTS": "2"
-            }
-          }
-        }
-      ],
-      "injury_records": [],
-      "missing_scoring_weeks": [
-        9
-      ],
-      "injury_absences_confirmed": null,
-      "games_missed_confirmed": null,
-      "2026_draft_pick": 69,
-      "expert_rankings": [],
-      "average_expert_rank": null,
-      "average_adp": null,
-      "2027_projection": null,
-      "overall_rank": 452,
-      "position_rank": 142,
       "adp_value_gap": null
     },
     {
@@ -100502,8 +100978,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 453,
-      "position_rank": 143,
+      "overall_rank": 454,
+      "position_rank": 144,
       "adp_value_gap": null
     },
     {
@@ -100708,8 +101184,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 454,
-      "position_rank": 144,
+      "overall_rank": 455,
+      "position_rank": 145,
       "adp_value_gap": null
     },
     {
@@ -100742,9 +101218,10 @@
       },
       "boxscore_listed_weeks": [
         3,
-        10
+        10,
+        13
       ],
-      "boxscore_listed_games": 2,
+      "boxscore_listed_games": 3,
       "weekly_usage": [
         {
           "week": 3,
@@ -100773,6 +101250,20 @@
               "TGTS": "1"
             }
           }
+        },
+        {
+          "week": 13,
+          "event_id": "401873107",
+          "categories": {
+            "receiving": {
+              "REC": "1",
+              "YDS": "5",
+              "AVG": "5.0",
+              "TD": "0",
+              "LONG": "5",
+              "TGTS": "1"
+            }
+          }
         }
       ],
       "injury_records": [],
@@ -100786,7 +101277,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 455,
+      "overall_rank": 456,
       "position_rank": 110,
       "adp_value_gap": null
     },
@@ -100915,8 +101406,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 456,
-      "position_rank": 145,
+      "overall_rank": 457,
+      "position_rank": 146,
       "adp_value_gap": null
     },
     {
@@ -101023,8 +101514,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 457,
-      "position_rank": 146,
+      "overall_rank": 458,
+      "position_rank": 147,
       "adp_value_gap": null
     },
     {
@@ -101165,7 +101656,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 458,
+      "overall_rank": 459,
       "position_rank": 93,
       "adp_value_gap": null
     },
@@ -101489,7 +101980,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 459,
+      "overall_rank": 460,
       "position_rank": 94,
       "adp_value_gap": null
     },
@@ -101620,8 +102111,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 460,
-      "position_rank": 147,
+      "overall_rank": 461,
+      "position_rank": 148,
       "adp_value_gap": null
     },
     {
@@ -101927,7 +102418,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 461,
+      "overall_rank": 462,
       "position_rank": 95,
       "adp_value_gap": null
     },
@@ -102164,8 +102655,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 462,
-      "position_rank": 148,
+      "overall_rank": 463,
+      "position_rank": 149,
       "adp_value_gap": null
     },
     {
@@ -102363,7 +102854,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 463,
+      "overall_rank": 464,
       "position_rank": 96,
       "adp_value_gap": null
     },
@@ -102694,8 +103185,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 464,
-      "position_rank": 149,
+      "overall_rank": 465,
+      "position_rank": 150,
       "adp_value_gap": null
     },
     {
@@ -102877,7 +103368,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 465,
+      "overall_rank": 466,
       "position_rank": 111,
       "adp_value_gap": null
     },
@@ -103015,8 +103506,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 466,
-      "position_rank": 150,
+      "overall_rank": 467,
+      "position_rank": 151,
       "adp_value_gap": null
     },
     {
@@ -103540,8 +104031,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 467,
-      "position_rank": 151,
+      "overall_rank": 468,
+      "position_rank": 152,
       "adp_value_gap": null
     },
     {
@@ -103708,8 +104199,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 468,
-      "position_rank": 152,
+      "overall_rank": 469,
+      "position_rank": 153,
       "adp_value_gap": null
     },
     {
@@ -103831,8 +104322,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 469,
-      "position_rank": 153,
+      "overall_rank": 470,
+      "position_rank": 154,
       "adp_value_gap": null
     },
     {
@@ -103985,8 +104476,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 470,
-      "position_rank": 154,
+      "overall_rank": 471,
+      "position_rank": 155,
       "adp_value_gap": null
     },
     {
@@ -104091,7 +104582,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 471,
+      "overall_rank": 472,
       "position_rank": 112,
       "adp_value_gap": null
     },
@@ -104185,7 +104676,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 472,
+      "overall_rank": 473,
       "position_rank": 113,
       "adp_value_gap": null
     },
@@ -104444,7 +104935,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 473,
+      "overall_rank": 474,
       "position_rank": 97,
       "adp_value_gap": null
     },
@@ -104522,8 +105013,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 474,
-      "position_rank": 155,
+      "overall_rank": 475,
+      "position_rank": 156,
       "adp_value_gap": null
     },
     {
@@ -104636,7 +105127,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 475,
+      "overall_rank": 476,
       "position_rank": 98,
       "adp_value_gap": null
     },
@@ -104755,7 +105246,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 476,
+      "overall_rank": 477,
       "position_rank": 99,
       "adp_value_gap": null
     },
@@ -104849,8 +105340,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 477,
-      "position_rank": 156,
+      "overall_rank": 478,
+      "position_rank": 157,
       "adp_value_gap": null
     },
     {
@@ -105050,7 +105541,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 478,
+      "overall_rank": 479,
       "position_rank": 100,
       "adp_value_gap": null
     },
@@ -105213,7 +105704,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 479,
+      "overall_rank": 480,
       "position_rank": 37,
       "adp_value_gap": null
     },
@@ -105393,8 +105884,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 480,
-      "position_rank": 157,
+      "overall_rank": 481,
+      "position_rank": 158,
       "adp_value_gap": null
     },
     {
@@ -105659,8 +106150,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 481,
-      "position_rank": 158,
+      "overall_rank": 482,
+      "position_rank": 159,
       "adp_value_gap": null
     },
     {
@@ -105837,8 +106328,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 482,
-      "position_rank": 159,
+      "overall_rank": 483,
+      "position_rank": 160,
       "adp_value_gap": null
     },
     {
@@ -106207,7 +106698,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 483,
+      "overall_rank": 484,
       "position_rank": 38,
       "adp_value_gap": null
     },
@@ -106342,8 +106833,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 484,
-      "position_rank": 160,
+      "overall_rank": 485,
+      "position_rank": 161,
       "adp_value_gap": null
     },
     {
@@ -106598,7 +107089,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 485,
+      "overall_rank": 486,
       "position_rank": 101,
       "adp_value_gap": null
     },
@@ -106699,8 +107190,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 486,
-      "position_rank": 161,
+      "overall_rank": 487,
+      "position_rank": 162,
       "adp_value_gap": null
     },
     {
@@ -107028,8 +107519,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 487,
-      "position_rank": 162,
+      "overall_rank": 488,
+      "position_rank": 163,
       "adp_value_gap": null
     },
     {
@@ -107329,8 +107820,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 488,
-      "position_rank": 163,
+      "overall_rank": 489,
+      "position_rank": 164,
       "adp_value_gap": null
     },
     {
@@ -107501,8 +107992,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 489,
-      "position_rank": 164,
+      "overall_rank": 490,
+      "position_rank": 165,
       "adp_value_gap": null
     },
     {
@@ -107800,7 +108291,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 490,
+      "overall_rank": 491,
       "position_rank": 102,
       "adp_value_gap": null
     },
@@ -107907,8 +108398,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 491,
-      "position_rank": 165,
+      "overall_rank": 492,
+      "position_rank": 166,
       "adp_value_gap": null
     },
     {
@@ -108082,8 +108573,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 492,
-      "position_rank": 166,
+      "overall_rank": 493,
+      "position_rank": 167,
       "adp_value_gap": null
     },
     {
@@ -108359,7 +108850,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 493,
+      "overall_rank": 494,
       "position_rank": 103,
       "adp_value_gap": null
     },
@@ -108561,7 +109052,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 494,
+      "overall_rank": 495,
       "position_rank": 104,
       "adp_value_gap": null
     },
@@ -109028,8 +109519,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 495,
-      "position_rank": 167,
+      "overall_rank": 496,
+      "position_rank": 168,
       "adp_value_gap": null
     },
     {
@@ -109321,8 +109812,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 496,
-      "position_rank": 168,
+      "overall_rank": 497,
+      "position_rank": 169,
       "adp_value_gap": null
     },
     {
@@ -109650,8 +110141,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 497,
-      "position_rank": 169,
+      "overall_rank": 498,
+      "position_rank": 170,
       "adp_value_gap": null
     },
     {
@@ -109696,7 +110187,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 498,
+      "overall_rank": 499,
       "position_rank": 114,
       "adp_value_gap": null
     },
@@ -109742,7 +110233,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 499,
+      "overall_rank": 500,
       "position_rank": 115,
       "adp_value_gap": null
     },
@@ -109788,7 +110279,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 500,
+      "overall_rank": 501,
       "position_rank": 116,
       "adp_value_gap": null
     },
@@ -109912,7 +110403,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 501,
+      "overall_rank": 502,
       "position_rank": 117,
       "adp_value_gap": null
     },
@@ -109958,7 +110449,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 502,
+      "overall_rank": 503,
       "position_rank": 118,
       "adp_value_gap": null
     },
@@ -110102,7 +110593,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 503,
+      "overall_rank": 504,
       "position_rank": 119,
       "adp_value_gap": null
     },
@@ -110148,7 +110639,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 504,
+      "overall_rank": 505,
       "position_rank": 120,
       "adp_value_gap": null
     },
@@ -110220,7 +110711,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 505,
+      "overall_rank": 506,
       "position_rank": 121,
       "adp_value_gap": null
     },
@@ -110284,7 +110775,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 506,
+      "overall_rank": 507,
       "position_rank": 122,
       "adp_value_gap": null
     },
@@ -110363,7 +110854,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 507,
+      "overall_rank": 508,
       "position_rank": 123,
       "adp_value_gap": null
     },
@@ -110409,7 +110900,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 508,
+      "overall_rank": 509,
       "position_rank": 124,
       "adp_value_gap": null
     },
@@ -110489,7 +110980,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 509,
+      "overall_rank": 510,
       "position_rank": 125,
       "adp_value_gap": null
     },
@@ -110535,7 +111026,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 510,
+      "overall_rank": 511,
       "position_rank": 126,
       "adp_value_gap": null
     },
@@ -110581,7 +111072,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 511,
+      "overall_rank": 512,
       "position_rank": 127,
       "adp_value_gap": null
     },
@@ -110769,7 +111260,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 512,
+      "overall_rank": 513,
       "position_rank": 128,
       "adp_value_gap": null
     },
@@ -110833,7 +111324,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 513,
+      "overall_rank": 514,
       "position_rank": 129,
       "adp_value_gap": null
     },
@@ -110879,7 +111370,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 514,
+      "overall_rank": 515,
       "position_rank": 130,
       "adp_value_gap": null
     },
@@ -110925,7 +111416,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 515,
+      "overall_rank": 516,
       "position_rank": 131,
       "adp_value_gap": null
     },
@@ -110971,7 +111462,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 516,
+      "overall_rank": 517,
       "position_rank": 132,
       "adp_value_gap": null
     },
@@ -111017,7 +111508,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 517,
+      "overall_rank": 518,
       "position_rank": 133,
       "adp_value_gap": null
     },
@@ -111063,7 +111554,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 518,
+      "overall_rank": 519,
       "position_rank": 134,
       "adp_value_gap": null
     },
@@ -111191,7 +111682,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 519,
+      "overall_rank": 520,
       "position_rank": 135,
       "adp_value_gap": null
     },
@@ -111237,7 +111728,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 520,
+      "overall_rank": 521,
       "position_rank": 136,
       "adp_value_gap": null
     },
@@ -111300,7 +111791,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 521,
+      "overall_rank": 522,
       "position_rank": 137,
       "adp_value_gap": null
     },
@@ -111346,7 +111837,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 522,
+      "overall_rank": 523,
       "position_rank": 138,
       "adp_value_gap": null
     },
@@ -111392,7 +111883,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 523,
+      "overall_rank": 524,
       "position_rank": 139,
       "adp_value_gap": null
     },
@@ -111438,7 +111929,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 524,
+      "overall_rank": 525,
       "position_rank": 140,
       "adp_value_gap": null
     },
@@ -111517,7 +112008,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 525,
+      "overall_rank": 526,
       "position_rank": 141,
       "adp_value_gap": null
     },
@@ -111762,7 +112253,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 526,
+      "overall_rank": 527,
       "position_rank": 142,
       "adp_value_gap": null
     },
@@ -112051,7 +112542,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 527,
+      "overall_rank": 528,
       "position_rank": 143,
       "adp_value_gap": null
     },
@@ -112097,7 +112588,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 528,
+      "overall_rank": 529,
       "position_rank": 144,
       "adp_value_gap": null
     },
@@ -112143,7 +112634,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 529,
+      "overall_rank": 530,
       "position_rank": 145,
       "adp_value_gap": null
     },
@@ -112189,7 +112680,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 530,
+      "overall_rank": 531,
       "position_rank": 146,
       "adp_value_gap": null
     },
@@ -112235,7 +112726,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 531,
+      "overall_rank": 532,
       "position_rank": 147,
       "adp_value_gap": null
     },
@@ -112281,7 +112772,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 532,
+      "overall_rank": 533,
       "position_rank": 148,
       "adp_value_gap": null
     },
@@ -112327,7 +112818,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 533,
+      "overall_rank": 534,
       "position_rank": 149,
       "adp_value_gap": null
     },
@@ -112407,7 +112898,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 534,
+      "overall_rank": 535,
       "position_rank": 150,
       "adp_value_gap": null
     },
@@ -112452,7 +112943,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 535,
+      "overall_rank": 536,
       "position_rank": 151,
       "adp_value_gap": null
     },
@@ -112498,7 +112989,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 536,
+      "overall_rank": 537,
       "position_rank": 152,
       "adp_value_gap": null
     },
@@ -112648,7 +113139,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 537,
+      "overall_rank": 538,
       "position_rank": 153,
       "adp_value_gap": null
     },
@@ -112740,7 +113231,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 538,
+      "overall_rank": 539,
       "position_rank": 154,
       "adp_value_gap": null
     },
@@ -112786,7 +113277,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 539,
+      "overall_rank": 540,
       "position_rank": 155,
       "adp_value_gap": null
     },
@@ -112855,7 +113346,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 540,
+      "overall_rank": 541,
       "position_rank": 156,
       "adp_value_gap": null
     },
@@ -112901,7 +113392,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 541,
+      "overall_rank": 542,
       "position_rank": 157,
       "adp_value_gap": null
     },
@@ -112965,7 +113456,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 542,
+      "overall_rank": 543,
       "position_rank": 158,
       "adp_value_gap": null
     },
@@ -113034,7 +113525,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 543,
+      "overall_rank": 544,
       "position_rank": 159,
       "adp_value_gap": null
     },
@@ -113332,7 +113823,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 544,
+      "overall_rank": 545,
       "position_rank": 105,
       "adp_value_gap": null
     },
@@ -113411,7 +113902,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 545,
+      "overall_rank": 546,
       "position_rank": 106,
       "adp_value_gap": null
     },
@@ -113569,7 +114060,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 546,
+      "overall_rank": 547,
       "position_rank": 107,
       "adp_value_gap": null
     },
@@ -113883,8 +114374,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 547,
-      "position_rank": 170,
+      "overall_rank": 548,
+      "position_rank": 171,
       "adp_value_gap": null
     },
     {
@@ -114027,7 +114518,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 548,
+      "overall_rank": 549,
       "position_rank": 39,
       "adp_value_gap": null
     },
@@ -114129,8 +114620,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 549,
-      "position_rank": 171,
+      "overall_rank": 550,
+      "position_rank": 172,
       "adp_value_gap": null
     },
     {
@@ -114301,7 +114792,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 550,
+      "overall_rank": 551,
       "position_rank": 108,
       "adp_value_gap": null
     },
@@ -114394,8 +114885,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 551,
-      "position_rank": 172,
+      "overall_rank": 552,
+      "position_rank": 173,
       "adp_value_gap": null
     },
     {
@@ -114633,7 +115124,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 552,
+      "overall_rank": 553,
       "position_rank": 109,
       "adp_value_gap": null
     },
@@ -114785,7 +115276,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 553,
+      "overall_rank": 554,
       "position_rank": 40,
       "adp_value_gap": null
     },
@@ -114863,8 +115354,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 554,
-      "position_rank": 173,
+      "overall_rank": 555,
+      "position_rank": 174,
       "adp_value_gap": null
     },
     {
@@ -114901,9 +115392,10 @@
         7,
         10,
         11,
-        12
+        12,
+        13
       ],
-      "boxscore_listed_games": 8,
+      "boxscore_listed_games": 9,
       "weekly_usage": [
         {
           "week": 3,
@@ -115043,6 +115535,19 @@
               "TD": "0"
             }
           }
+        },
+        {
+          "week": 13,
+          "event_id": "401873107",
+          "categories": {
+            "rushing": {
+              "CAR": "2",
+              "YDS": "3",
+              "AVG": "1.5",
+              "TD": "0",
+              "LONG": "6"
+            }
+          }
         }
       ],
       "injury_records": [],
@@ -115058,7 +115563,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 555,
+      "overall_rank": 556,
       "position_rank": 110,
       "adp_value_gap": null
     },
@@ -115171,7 +115676,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 556,
+      "overall_rank": 557,
       "position_rank": 111,
       "adp_value_gap": null
     },
@@ -115342,7 +115847,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 557,
+      "overall_rank": 558,
       "position_rank": 41,
       "adp_value_gap": null
     },
@@ -115514,8 +116019,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 558,
-      "position_rank": 174,
+      "overall_rank": 559,
+      "position_rank": 175,
       "adp_value_gap": null
     },
     {
@@ -115805,8 +116310,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 559,
-      "position_rank": 175,
+      "overall_rank": 560,
+      "position_rank": 176,
       "adp_value_gap": null
     },
     {
@@ -115949,7 +116454,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 560,
+      "overall_rank": 561,
       "position_rank": 112,
       "adp_value_gap": null
     },
@@ -116376,8 +116881,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 561,
-      "position_rank": 176,
+      "overall_rank": 562,
+      "position_rank": 177,
       "adp_value_gap": null
     },
     {
@@ -116572,8 +117077,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 562,
-      "position_rank": 177,
+      "overall_rank": 563,
+      "position_rank": 178,
       "adp_value_gap": null
     },
     {
@@ -116891,8 +117396,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 563,
-      "position_rank": 178,
+      "overall_rank": 564,
+      "position_rank": 179,
       "adp_value_gap": null
     },
     {
@@ -117051,7 +117556,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 564,
+      "overall_rank": 565,
       "position_rank": 113,
       "adp_value_gap": null
     },
@@ -117129,8 +117634,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 565,
-      "position_rank": 179,
+      "overall_rank": 566,
+      "position_rank": 180,
       "adp_value_gap": null
     },
     {
@@ -117227,7 +117732,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 566,
+      "overall_rank": 567,
       "position_rank": 114,
       "adp_value_gap": null
     },
@@ -117471,7 +117976,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 567,
+      "overall_rank": 568,
       "position_rank": 115,
       "adp_value_gap": null
     },
@@ -117620,7 +118125,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 568,
+      "overall_rank": 569,
       "position_rank": 42,
       "adp_value_gap": null
     },
@@ -117809,7 +118314,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 569,
+      "overall_rank": 570,
       "position_rank": 43,
       "adp_value_gap": null
     },
@@ -117903,7 +118408,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 570,
+      "overall_rank": 571,
       "position_rank": 44,
       "adp_value_gap": null
     },
@@ -118022,135 +118527,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 571,
-      "position_rank": 180,
-      "adp_value_gap": null
-    },
-    {
-      "player_id": "3116407",
-      "name": "Mason Rudolph",
-      "position": "QB",
-      "team_id": 23,
-      "draft_score": -3.543,
-      "sample_confidence": 1.0,
-      "recorded_weeks": 12,
-      "total_points": 25.82,
-      "average": 2.15,
-      "median": 0.0,
-      "floor": 0.0,
-      "ceiling": 0.3,
-      "standard_deviation": 4.71,
-      "weekly_points": {
-        "1": 0.0,
-        "2": 0.3,
-        "3": 0.0,
-        "4": 0.0,
-        "5": -0.2,
-        "6": 0.0,
-        "7": 0.0,
-        "8": 0.0,
-        "10": 0.98,
-        "11": 0.0,
-        "12": 9.68,
-        "13": 15.06
-      },
-      "boxscore_listed_weeks": [
-        2,
-        5,
-        10,
-        12
-      ],
-      "boxscore_listed_games": 4,
-      "weekly_usage": [
-        {
-          "week": 2,
-          "event_id": "401872946",
-          "categories": {
-            "passing": {
-              "C/ATT": "0/1",
-              "YDS": "0",
-              "AVG": "0.0",
-              "TD": "0",
-              "INT": "0",
-              "SACKS": "0-0",
-              "QBR": "0.4",
-              "RTG": "39.6"
-            },
-            "rushing": {
-              "CAR": "1",
-              "YDS": "3",
-              "AVG": "3.0",
-              "TD": "0",
-              "LONG": "3"
-            }
-          }
-        },
-        {
-          "week": 5,
-          "event_id": "401872985",
-          "categories": {
-            "rushing": {
-              "CAR": "2",
-              "YDS": "-2",
-              "AVG": "-1.0",
-              "TD": "0",
-              "LONG": "-1"
-            }
-          }
-        },
-        {
-          "week": 10,
-          "event_id": "401873064",
-          "categories": {
-            "passing": {
-              "C/ATT": "1/3",
-              "YDS": "2",
-              "AVG": "0.7",
-              "TD": "0",
-              "INT": "0",
-              "SACKS": "0-0",
-              "QBR": "45.0",
-              "RTG": "42.4"
-            },
-            "rushing": {
-              "CAR": "1",
-              "YDS": "9",
-              "AVG": "9.0",
-              "TD": "0",
-              "LONG": "9"
-            }
-          }
-        },
-        {
-          "week": 12,
-          "event_id": "401873083",
-          "categories": {
-            "passing": {
-              "C/ATT": "9/15",
-              "YDS": "142",
-              "AVG": "9.5",
-              "TD": "1",
-              "INT": "0",
-              "SACKS": "1-12",
-              "QBR": "81.5",
-              "RTG": "113.8"
-            }
-          }
-        }
-      ],
-      "injury_records": [],
-      "missing_scoring_weeks": [
-        9
-      ],
-      "injury_absences_confirmed": null,
-      "games_missed_confirmed": null,
-      "2026_draft_pick": null,
-      "expert_rankings": [],
-      "average_expert_rank": null,
-      "average_adp": null,
-      "2027_projection": null,
       "overall_rank": 572,
-      "position_rank": 45,
+      "position_rank": 181,
       "adp_value_gap": null
     },
     {
@@ -118275,6 +118653,157 @@
       "2027_projection": null,
       "overall_rank": 573,
       "position_rank": 116,
+      "adp_value_gap": null
+    },
+    {
+      "player_id": "3116407",
+      "name": "Mason Rudolph",
+      "position": "QB",
+      "team_id": 23,
+      "draft_score": -3.566,
+      "sample_confidence": 1.0,
+      "recorded_weeks": 12,
+      "total_points": 24.4,
+      "average": 2.03,
+      "median": 0.0,
+      "floor": 0.0,
+      "ceiling": 0.3,
+      "standard_deviation": 4.39,
+      "weekly_points": {
+        "1": 0.0,
+        "2": 0.3,
+        "3": 0.0,
+        "4": 0.0,
+        "5": -0.2,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "10": 0.98,
+        "11": 0.0,
+        "12": 9.68,
+        "13": 13.64
+      },
+      "boxscore_listed_weeks": [
+        2,
+        5,
+        10,
+        12,
+        13
+      ],
+      "boxscore_listed_games": 5,
+      "weekly_usage": [
+        {
+          "week": 2,
+          "event_id": "401872946",
+          "categories": {
+            "passing": {
+              "C/ATT": "0/1",
+              "YDS": "0",
+              "AVG": "0.0",
+              "TD": "0",
+              "INT": "0",
+              "SACKS": "0-0",
+              "QBR": "0.4",
+              "RTG": "39.6"
+            },
+            "rushing": {
+              "CAR": "1",
+              "YDS": "3",
+              "AVG": "3.0",
+              "TD": "0",
+              "LONG": "3"
+            }
+          }
+        },
+        {
+          "week": 5,
+          "event_id": "401872985",
+          "categories": {
+            "rushing": {
+              "CAR": "2",
+              "YDS": "-2",
+              "AVG": "-1.0",
+              "TD": "0",
+              "LONG": "-1"
+            }
+          }
+        },
+        {
+          "week": 10,
+          "event_id": "401873064",
+          "categories": {
+            "passing": {
+              "C/ATT": "1/3",
+              "YDS": "2",
+              "AVG": "0.7",
+              "TD": "0",
+              "INT": "0",
+              "SACKS": "0-0",
+              "QBR": "45.0",
+              "RTG": "42.4"
+            },
+            "rushing": {
+              "CAR": "1",
+              "YDS": "9",
+              "AVG": "9.0",
+              "TD": "0",
+              "LONG": "9"
+            }
+          }
+        },
+        {
+          "week": 12,
+          "event_id": "401873083",
+          "categories": {
+            "passing": {
+              "C/ATT": "9/15",
+              "YDS": "142",
+              "AVG": "9.5",
+              "TD": "1",
+              "INT": "0",
+              "SACKS": "1-12",
+              "QBR": "81.5",
+              "RTG": "113.8"
+            }
+          }
+        },
+        {
+          "week": 13,
+          "event_id": "401873107",
+          "categories": {
+            "passing": {
+              "C/ATT": "20/29",
+              "YDS": "286",
+              "AVG": "9.9",
+              "TD": "1",
+              "INT": "1",
+              "SACKS": "0-0",
+              "QBR": "78.0",
+              "RTG": "97.8"
+            },
+            "rushing": {
+              "CAR": "5",
+              "YDS": "2",
+              "AVG": "0.4",
+              "TD": "0",
+              "LONG": "3"
+            }
+          }
+        }
+      ],
+      "injury_records": [],
+      "missing_scoring_weeks": [
+        9
+      ],
+      "injury_absences_confirmed": null,
+      "games_missed_confirmed": null,
+      "2026_draft_pick": null,
+      "expert_rankings": [],
+      "average_expert_rank": null,
+      "average_adp": null,
+      "2027_projection": null,
+      "overall_rank": 574,
+      "position_rank": 45,
       "adp_value_gap": null
     },
     {
@@ -118446,7 +118975,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 574,
+      "overall_rank": 575,
       "position_rank": 46,
       "adp_value_gap": null
     },
@@ -118769,8 +119298,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 575,
-      "position_rank": 181,
+      "overall_rank": 576,
+      "position_rank": 182,
       "adp_value_gap": null
     },
     {
@@ -118862,7 +119391,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 576,
+      "overall_rank": 577,
       "position_rank": 47,
       "adp_value_gap": null
     },
@@ -118934,7 +119463,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 577,
+      "overall_rank": 578,
       "position_rank": 117,
       "adp_value_gap": null
     },
@@ -119126,7 +119655,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 578,
+      "overall_rank": 579,
       "position_rank": 48,
       "adp_value_gap": null
     },
@@ -119235,8 +119764,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 579,
-      "position_rank": 182,
+      "overall_rank": 580,
+      "position_rank": 183,
       "adp_value_gap": null
     },
     {
@@ -119468,7 +119997,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 580,
+      "overall_rank": 581,
       "position_rank": 118,
       "adp_value_gap": null
     },
@@ -119579,7 +120108,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 581,
+      "overall_rank": 582,
       "position_rank": 119,
       "adp_value_gap": null
     },
@@ -119709,7 +120238,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 582,
+      "overall_rank": 583,
       "position_rank": 49,
       "adp_value_gap": null
     },
@@ -119842,7 +120371,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 583,
+      "overall_rank": 584,
       "position_rank": 50,
       "adp_value_gap": null
     },
@@ -119949,7 +120478,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 584,
+      "overall_rank": 585,
       "position_rank": 120,
       "adp_value_gap": null
     },
@@ -120052,7 +120581,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 585,
+      "overall_rank": 586,
       "position_rank": 121,
       "adp_value_gap": null
     },
@@ -120176,7 +120705,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 586,
+      "overall_rank": 587,
       "position_rank": 51,
       "adp_value_gap": null
     },
@@ -120411,8 +120940,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 587,
-      "position_rank": 183,
+      "overall_rank": 588,
+      "position_rank": 184,
       "adp_value_gap": null
     },
     {
@@ -120515,7 +121044,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 588,
+      "overall_rank": 589,
       "position_rank": 122,
       "adp_value_gap": null
     },
@@ -120634,7 +121163,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 589,
+      "overall_rank": 590,
       "position_rank": 123,
       "adp_value_gap": null
     },
@@ -120723,7 +121252,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 590,
+      "overall_rank": 591,
       "position_rank": 52,
       "adp_value_gap": null
     },
@@ -120951,7 +121480,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 591,
+      "overall_rank": 592,
       "position_rank": 124,
       "adp_value_gap": null
     },
@@ -121064,7 +121593,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 592,
+      "overall_rank": 593,
       "position_rank": 53,
       "adp_value_gap": null
     },
@@ -121378,7 +121907,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 593,
+      "overall_rank": 594,
       "position_rank": 54,
       "adp_value_gap": null
     },
@@ -121501,7 +122030,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 594,
+      "overall_rank": 595,
       "position_rank": 55,
       "adp_value_gap": null
     },
@@ -121578,7 +122107,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 595,
+      "overall_rank": 596,
       "position_rank": 125,
       "adp_value_gap": null
     },
@@ -121888,7 +122417,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 596,
+      "overall_rank": 597,
       "position_rank": 56,
       "adp_value_gap": null
     },
@@ -122027,8 +122556,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 597,
-      "position_rank": 184,
+      "overall_rank": 598,
+      "position_rank": 185,
       "adp_value_gap": null
     },
     {
@@ -122090,8 +122619,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 598,
-      "position_rank": 185,
+      "overall_rank": 599,
+      "position_rank": 186,
       "adp_value_gap": null
     },
     {
@@ -122184,7 +122713,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 599,
+      "overall_rank": 600,
       "position_rank": 57,
       "adp_value_gap": null
     },
@@ -122246,7 +122775,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 600,
+      "overall_rank": 601,
       "position_rank": 126,
       "adp_value_gap": null
     },
@@ -122421,8 +122950,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 601,
-      "position_rank": 186,
+      "overall_rank": 602,
+      "position_rank": 187,
       "adp_value_gap": null
     },
     {
@@ -122499,8 +123028,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 602,
-      "position_rank": 187,
+      "overall_rank": 603,
+      "position_rank": 188,
       "adp_value_gap": null
     },
     {
@@ -122606,7 +123135,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 603,
+      "overall_rank": 604,
       "position_rank": 127,
       "adp_value_gap": null
     },
@@ -122669,8 +123198,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 604,
-      "position_rank": 188,
+      "overall_rank": 605,
+      "position_rank": 189,
       "adp_value_gap": null
     },
     {
@@ -122985,7 +123514,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 605,
+      "overall_rank": 606,
       "position_rank": 128,
       "adp_value_gap": null
     },
@@ -123081,8 +123610,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 606,
-      "position_rank": 189,
+      "overall_rank": 607,
+      "position_rank": 190,
       "adp_value_gap": null
     },
     {
@@ -123313,7 +123842,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 607,
+      "overall_rank": 608,
       "position_rank": 129,
       "adp_value_gap": null
     },
@@ -123407,7 +123936,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 608,
+      "overall_rank": 609,
       "position_rank": 58,
       "adp_value_gap": null
     },
@@ -123470,8 +123999,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 609,
-      "position_rank": 190,
+      "overall_rank": 610,
+      "position_rank": 191,
       "adp_value_gap": null
     },
     {
@@ -123583,7 +124112,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 610,
+      "overall_rank": 611,
       "position_rank": 130,
       "adp_value_gap": null
     },
@@ -123689,7 +124218,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 611,
+      "overall_rank": 612,
       "position_rank": 131,
       "adp_value_gap": null
     },
@@ -123802,8 +124331,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 612,
-      "position_rank": 191,
+      "overall_rank": 613,
+      "position_rank": 192,
       "adp_value_gap": null
     },
     {
@@ -123910,8 +124439,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 613,
-      "position_rank": 192,
+      "overall_rank": 614,
+      "position_rank": 193,
       "adp_value_gap": null
     },
     {
@@ -124075,8 +124604,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 614,
-      "position_rank": 193,
+      "overall_rank": 615,
+      "position_rank": 194,
       "adp_value_gap": null
     },
     {
@@ -124289,7 +124818,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 615,
+      "overall_rank": 616,
       "position_rank": 132,
       "adp_value_gap": null
     },
@@ -124366,8 +124895,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 616,
-      "position_rank": 194,
+      "overall_rank": 617,
+      "position_rank": 195,
       "adp_value_gap": null
     },
     {
@@ -124467,7 +124996,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 617,
+      "overall_rank": 618,
       "position_rank": 133,
       "adp_value_gap": null
     },
@@ -124672,8 +125201,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 618,
-      "position_rank": 195,
+      "overall_rank": 619,
+      "position_rank": 196,
       "adp_value_gap": null
     },
     {
@@ -124971,8 +125500,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 619,
-      "position_rank": 196,
+      "overall_rank": 620,
+      "position_rank": 197,
       "adp_value_gap": null
     },
     {
@@ -125034,8 +125563,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 620,
-      "position_rank": 197,
+      "overall_rank": 621,
+      "position_rank": 198,
       "adp_value_gap": null
     },
     {
@@ -125097,7 +125626,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 621,
+      "overall_rank": 622,
       "position_rank": 134,
       "adp_value_gap": null
     },
@@ -125362,7 +125891,30 @@
           }
         }
       ],
-      "injury_records": [],
+      "injury_records": [
+        {
+          "player_id": "4372716",
+          "name": "Nikko Remigio",
+          "week": 13,
+          "team_id": "34",
+          "status": "Out",
+          "type": "out",
+          "details": {
+            "fantasyStatus": {
+              "description": "INACTIVE",
+              "abbreviation": "INACTIVE",
+              "displayDescription": "Inactive"
+            },
+            "type": "Concussion",
+            "location": "Head",
+            "detail": "Concussion",
+            "side": "Not Specified",
+            "returnDate": "2026-12-13"
+          },
+          "source": "ESPN game injury data",
+          "event_id": "401873107"
+        }
+      ],
       "missing_scoring_weeks": [
         5
       ],
@@ -125373,8 +125925,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 622,
-      "position_rank": 198,
+      "overall_rank": 623,
+      "position_rank": 199,
       "adp_value_gap": null
     },
     {
@@ -125476,8 +126028,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 623,
-      "position_rank": 199,
+      "overall_rank": 624,
+      "position_rank": 200,
       "adp_value_gap": null
     },
     {
@@ -125570,8 +126122,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 624,
-      "position_rank": 200,
+      "overall_rank": 625,
+      "position_rank": 201,
       "adp_value_gap": null
     },
     {
@@ -125745,8 +126297,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 625,
-      "position_rank": 201,
+      "overall_rank": 626,
+      "position_rank": 202,
       "adp_value_gap": null
     },
     {
@@ -125964,7 +126516,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 626,
+      "overall_rank": 627,
       "position_rank": 135,
       "adp_value_gap": null
     },
@@ -126036,7 +126588,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 627,
+      "overall_rank": 628,
       "position_rank": 59,
       "adp_value_gap": null
     },
@@ -126443,8 +126995,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 628,
-      "position_rank": 202,
+      "overall_rank": 629,
+      "position_rank": 203,
       "adp_value_gap": null
     },
     {
@@ -126542,7 +127094,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 629,
+      "overall_rank": 630,
       "position_rank": 136,
       "adp_value_gap": null
     },
@@ -126687,7 +127239,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 630,
+      "overall_rank": 631,
       "position_rank": 137,
       "adp_value_gap": null
     },
@@ -126934,8 +127486,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 631,
-      "position_rank": 203,
+      "overall_rank": 632,
+      "position_rank": 204,
       "adp_value_gap": null
     },
     {
@@ -127050,8 +127602,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 632,
-      "position_rank": 204,
+      "overall_rank": 633,
+      "position_rank": 205,
       "adp_value_gap": null
     },
     {
@@ -127147,7 +127699,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 633,
+      "overall_rank": 634,
       "position_rank": 138,
       "adp_value_gap": null
     },
@@ -127216,7 +127768,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 634,
+      "overall_rank": 635,
       "position_rank": 139,
       "adp_value_gap": null
     },
@@ -127293,7 +127845,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 635,
+      "overall_rank": 636,
       "position_rank": 140,
       "adp_value_gap": null
     },
@@ -127716,8 +128268,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 636,
-      "position_rank": 205,
+      "overall_rank": 637,
+      "position_rank": 206,
       "adp_value_gap": null
     },
     {
@@ -127936,8 +128488,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 637,
-      "position_rank": 206,
+      "overall_rank": 638,
+      "position_rank": 207,
       "adp_value_gap": null
     },
     {
@@ -128261,7 +128813,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 638,
+      "overall_rank": 639,
       "position_rank": 141,
       "adp_value_gap": null
     },
@@ -128499,7 +129051,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 639,
+      "overall_rank": 640,
       "position_rank": 142,
       "adp_value_gap": null
     },
@@ -128568,7 +129120,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 640,
+      "overall_rank": 641,
       "position_rank": 143,
       "adp_value_gap": null
     },
@@ -128885,8 +129437,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 641,
-      "position_rank": 207,
+      "overall_rank": 642,
+      "position_rank": 208,
       "adp_value_gap": null
     },
     {
@@ -128947,7 +129499,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 642,
+      "overall_rank": 643,
       "position_rank": 144,
       "adp_value_gap": null
     },
@@ -129032,7 +129584,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 643,
+      "overall_rank": 644,
       "position_rank": 145,
       "adp_value_gap": null
     },
@@ -129094,7 +129646,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 644,
+      "overall_rank": 645,
       "position_rank": 146,
       "adp_value_gap": null
     },
@@ -129189,8 +129741,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 645,
-      "position_rank": 208,
+      "overall_rank": 646,
+      "position_rank": 209,
       "adp_value_gap": null
     },
     {
@@ -129291,8 +129843,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 646,
-      "position_rank": 209,
+      "overall_rank": 647,
+      "position_rank": 210,
       "adp_value_gap": null
     },
     {
@@ -129353,7 +129905,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 647,
+      "overall_rank": 648,
       "position_rank": 147,
       "adp_value_gap": null
     },
@@ -129454,7 +130006,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 648,
+      "overall_rank": 649,
       "position_rank": 148,
       "adp_value_gap": null
     },
@@ -129500,8 +130052,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 649,
-      "position_rank": 210,
+      "overall_rank": 650,
+      "position_rank": 211,
       "adp_value_gap": null
     },
     {
@@ -129563,8 +130115,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 650,
-      "position_rank": 211,
+      "overall_rank": 651,
+      "position_rank": 212,
       "adp_value_gap": null
     },
     {
@@ -129609,8 +130161,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 651,
-      "position_rank": 212,
+      "overall_rank": 652,
+      "position_rank": 213,
       "adp_value_gap": null
     },
     {
@@ -129655,8 +130207,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 652,
-      "position_rank": 213,
+      "overall_rank": 653,
+      "position_rank": 214,
       "adp_value_gap": null
     },
     {
@@ -129701,8 +130253,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 653,
-      "position_rank": 214,
+      "overall_rank": 654,
+      "position_rank": 215,
       "adp_value_gap": null
     },
     {
@@ -129747,8 +130299,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 654,
-      "position_rank": 215,
+      "overall_rank": 655,
+      "position_rank": 216,
       "adp_value_gap": null
     },
     {
@@ -129792,7 +130344,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 655,
+      "overall_rank": 656,
       "position_rank": 149,
       "adp_value_gap": null
     },
@@ -129838,8 +130390,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 656,
-      "position_rank": 216,
+      "overall_rank": 657,
+      "position_rank": 217,
       "adp_value_gap": null
     },
     {
@@ -129884,8 +130436,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 657,
-      "position_rank": 217,
+      "overall_rank": 658,
+      "position_rank": 218,
       "adp_value_gap": null
     },
     {
@@ -129948,8 +130500,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 658,
-      "position_rank": 218,
+      "overall_rank": 659,
+      "position_rank": 219,
       "adp_value_gap": null
     },
     {
@@ -130067,8 +130619,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 659,
-      "position_rank": 219,
+      "overall_rank": 660,
+      "position_rank": 220,
       "adp_value_gap": null
     },
     {
@@ -130199,8 +130751,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 660,
-      "position_rank": 220,
+      "overall_rank": 661,
+      "position_rank": 221,
       "adp_value_gap": null
     },
     {
@@ -130245,8 +130797,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 661,
-      "position_rank": 221,
+      "overall_rank": 662,
+      "position_rank": 222,
       "adp_value_gap": null
     },
     {
@@ -130321,8 +130873,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 662,
-      "position_rank": 222,
+      "overall_rank": 663,
+      "position_rank": 223,
       "adp_value_gap": null
     },
     {
@@ -130367,8 +130919,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 663,
-      "position_rank": 223,
+      "overall_rank": 664,
+      "position_rank": 224,
       "adp_value_gap": null
     },
     {
@@ -130413,8 +130965,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 664,
-      "position_rank": 224,
+      "overall_rank": 665,
+      "position_rank": 225,
       "adp_value_gap": null
     },
     {
@@ -130475,8 +131027,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 665,
-      "position_rank": 225,
+      "overall_rank": 666,
+      "position_rank": 226,
       "adp_value_gap": null
     },
     {
@@ -130521,8 +131073,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 666,
-      "position_rank": 226,
+      "overall_rank": 667,
+      "position_rank": 227,
       "adp_value_gap": null
     },
     {
@@ -130667,8 +131219,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 667,
-      "position_rank": 227,
+      "overall_rank": 668,
+      "position_rank": 228,
       "adp_value_gap": null
     },
     {
@@ -130779,8 +131331,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 668,
-      "position_rank": 228,
+      "overall_rank": 669,
+      "position_rank": 229,
       "adp_value_gap": null
     },
     {
@@ -130888,8 +131440,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 669,
-      "position_rank": 229,
+      "overall_rank": 670,
+      "position_rank": 230,
       "adp_value_gap": null
     },
     {
@@ -130934,7 +131486,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 670,
+      "overall_rank": 671,
       "position_rank": 150,
       "adp_value_gap": null
     },
@@ -131066,7 +131618,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 671,
+      "overall_rank": 672,
       "position_rank": 151,
       "adp_value_gap": null
     },
@@ -131112,7 +131664,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 672,
+      "overall_rank": 673,
       "position_rank": 152,
       "adp_value_gap": null
     },
@@ -131158,7 +131710,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 673,
+      "overall_rank": 674,
       "position_rank": 153,
       "adp_value_gap": null
     },
@@ -131204,7 +131756,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 674,
+      "overall_rank": 675,
       "position_rank": 154,
       "adp_value_gap": null
     },
@@ -131281,8 +131833,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 675,
-      "position_rank": 230,
+      "overall_rank": 676,
+      "position_rank": 231,
       "adp_value_gap": null
     },
     {
@@ -131327,7 +131879,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 676,
+      "overall_rank": 677,
       "position_rank": 155,
       "adp_value_gap": null
     },
@@ -131373,8 +131925,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 677,
-      "position_rank": 231,
+      "overall_rank": 678,
+      "position_rank": 232,
       "adp_value_gap": null
     },
     {
@@ -131435,8 +131987,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 678,
-      "position_rank": 232,
+      "overall_rank": 679,
+      "position_rank": 233,
       "adp_value_gap": null
     },
     {
@@ -131481,8 +132033,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 679,
-      "position_rank": 233,
+      "overall_rank": 680,
+      "position_rank": 234,
       "adp_value_gap": null
     },
     {
@@ -131792,7 +132344,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 680,
+      "overall_rank": 681,
       "position_rank": 156,
       "adp_value_gap": null
     },
@@ -131838,8 +132390,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 681,
-      "position_rank": 234,
+      "overall_rank": 682,
+      "position_rank": 235,
       "adp_value_gap": null
     },
     {
@@ -131884,8 +132436,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 682,
-      "position_rank": 235,
+      "overall_rank": 683,
+      "position_rank": 236,
       "adp_value_gap": null
     },
     {
@@ -131930,7 +132482,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 683,
+      "overall_rank": 684,
       "position_rank": 157,
       "adp_value_gap": null
     },
@@ -131976,8 +132528,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 684,
-      "position_rank": 236,
+      "overall_rank": 685,
+      "position_rank": 237,
       "adp_value_gap": null
     },
     {
@@ -132022,7 +132574,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 685,
+      "overall_rank": 686,
       "position_rank": 158,
       "adp_value_gap": null
     },
@@ -132217,7 +132769,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 686,
+      "overall_rank": 687,
       "position_rank": 159,
       "adp_value_gap": null
     },
@@ -132263,8 +132815,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 687,
-      "position_rank": 237,
+      "overall_rank": 688,
+      "position_rank": 238,
       "adp_value_gap": null
     },
     {
@@ -132366,7 +132918,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 688,
+      "overall_rank": 689,
       "position_rank": 160,
       "adp_value_gap": null
     },
@@ -132412,7 +132964,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 689,
+      "overall_rank": 690,
       "position_rank": 161,
       "adp_value_gap": null
     },
@@ -132476,7 +133028,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 690,
+      "overall_rank": 691,
       "position_rank": 162,
       "adp_value_gap": null
     },
@@ -132522,7 +133074,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 691,
+      "overall_rank": 692,
       "position_rank": 163,
       "adp_value_gap": null
     },
@@ -132568,8 +133120,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 692,
-      "position_rank": 238,
+      "overall_rank": 693,
+      "position_rank": 239,
       "adp_value_gap": null
     },
     {
@@ -132630,8 +133182,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 693,
-      "position_rank": 239,
+      "overall_rank": 694,
+      "position_rank": 240,
       "adp_value_gap": null
     },
     {
@@ -132676,8 +133228,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 694,
-      "position_rank": 240,
+      "overall_rank": 695,
+      "position_rank": 241,
       "adp_value_gap": null
     },
     {
@@ -132722,8 +133274,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 695,
-      "position_rank": 241,
+      "overall_rank": 696,
+      "position_rank": 242,
       "adp_value_gap": null
     },
     {
@@ -132767,8 +133319,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 696,
-      "position_rank": 242,
+      "overall_rank": 697,
+      "position_rank": 243,
       "adp_value_gap": null
     },
     {
@@ -132855,8 +133407,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 697,
-      "position_rank": 243,
+      "overall_rank": 698,
+      "position_rank": 244,
       "adp_value_gap": null
     },
     {
@@ -132900,7 +133452,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 698,
+      "overall_rank": 699,
       "position_rank": 164,
       "adp_value_gap": null
     },
@@ -132946,8 +133498,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 699,
-      "position_rank": 244,
+      "overall_rank": 700,
+      "position_rank": 245,
       "adp_value_gap": null
     },
     {
@@ -133223,8 +133775,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 700,
-      "position_rank": 245,
+      "overall_rank": 701,
+      "position_rank": 246,
       "adp_value_gap": null
     },
     {
@@ -133269,8 +133821,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 701,
-      "position_rank": 246,
+      "overall_rank": 702,
+      "position_rank": 247,
       "adp_value_gap": null
     },
     {
@@ -133345,8 +133897,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 702,
-      "position_rank": 247,
+      "overall_rank": 703,
+      "position_rank": 248,
       "adp_value_gap": null
     },
     {
@@ -133407,7 +133959,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 703,
+      "overall_rank": 704,
       "position_rank": 165,
       "adp_value_gap": null
     },
@@ -133696,8 +134248,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 704,
-      "position_rank": 248,
+      "overall_rank": 705,
+      "position_rank": 249,
       "adp_value_gap": null
     },
     {
@@ -133774,7 +134326,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 705,
+      "overall_rank": 706,
       "position_rank": 166,
       "adp_value_gap": null
     },
@@ -133820,8 +134372,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 706,
-      "position_rank": 249,
+      "overall_rank": 707,
+      "position_rank": 250,
       "adp_value_gap": null
     },
     {
@@ -133884,8 +134436,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 707,
-      "position_rank": 250,
+      "overall_rank": 708,
+      "position_rank": 251,
       "adp_value_gap": null
     },
     {
@@ -133930,8 +134482,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 708,
-      "position_rank": 251,
+      "overall_rank": 709,
+      "position_rank": 252,
       "adp_value_gap": null
     },
     {
@@ -133976,8 +134528,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 709,
-      "position_rank": 252,
+      "overall_rank": 710,
+      "position_rank": 253,
       "adp_value_gap": null
     },
     {
@@ -134022,8 +134574,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 710,
-      "position_rank": 253,
+      "overall_rank": 711,
+      "position_rank": 254,
       "adp_value_gap": null
     },
     {
@@ -134086,8 +134638,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 711,
-      "position_rank": 254,
+      "overall_rank": 712,
+      "position_rank": 255,
       "adp_value_gap": null
     },
     {
@@ -134196,8 +134748,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 712,
-      "position_rank": 255,
+      "overall_rank": 713,
+      "position_rank": 256,
       "adp_value_gap": null
     },
     {
@@ -134312,8 +134864,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 713,
-      "position_rank": 256,
+      "overall_rank": 714,
+      "position_rank": 257,
       "adp_value_gap": null
     },
     {
@@ -134375,8 +134927,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 714,
-      "position_rank": 257,
+      "overall_rank": 715,
+      "position_rank": 258,
       "adp_value_gap": null
     },
     {
@@ -134438,8 +134990,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 715,
-      "position_rank": 258,
+      "overall_rank": 716,
+      "position_rank": 259,
       "adp_value_gap": null
     },
     {
@@ -134484,8 +135036,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 716,
-      "position_rank": 259,
+      "overall_rank": 717,
+      "position_rank": 260,
       "adp_value_gap": null
     },
     {
@@ -134795,7 +135347,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 717,
+      "overall_rank": 718,
       "position_rank": 167,
       "adp_value_gap": null
     },
@@ -134841,8 +135393,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 718,
-      "position_rank": 260,
+      "overall_rank": 719,
+      "position_rank": 261,
       "adp_value_gap": null
     },
     {
@@ -134887,8 +135439,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 719,
-      "position_rank": 261,
+      "overall_rank": 720,
+      "position_rank": 262,
       "adp_value_gap": null
     },
     {
@@ -134933,7 +135485,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 720,
+      "overall_rank": 721,
       "position_rank": 168,
       "adp_value_gap": null
     },
@@ -134995,8 +135547,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 721,
-      "position_rank": 262,
+      "overall_rank": 722,
+      "position_rank": 263,
       "adp_value_gap": null
     },
     {
@@ -135147,7 +135699,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 722,
+      "overall_rank": 723,
       "position_rank": 169,
       "adp_value_gap": null
     },
@@ -135193,7 +135745,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 723,
+      "overall_rank": 724,
       "position_rank": 170,
       "adp_value_gap": null
     },
@@ -135239,8 +135791,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 724,
-      "position_rank": 263,
+      "overall_rank": 725,
+      "position_rank": 264,
       "adp_value_gap": null
     },
     {
@@ -135285,8 +135837,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 725,
-      "position_rank": 264,
+      "overall_rank": 726,
+      "position_rank": 265,
       "adp_value_gap": null
     },
     {
@@ -135348,8 +135900,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 726,
-      "position_rank": 265,
+      "overall_rank": 727,
+      "position_rank": 266,
       "adp_value_gap": null
     },
     {
@@ -135410,8 +135962,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 727,
-      "position_rank": 266,
+      "overall_rank": 728,
+      "position_rank": 267,
       "adp_value_gap": null
     },
     {
@@ -135456,8 +136008,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 728,
-      "position_rank": 267,
+      "overall_rank": 729,
+      "position_rank": 268,
       "adp_value_gap": null
     },
     {
@@ -135550,7 +136102,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 729,
+      "overall_rank": 730,
       "position_rank": 171,
       "adp_value_gap": null
     },
@@ -135621,7 +136173,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 730,
+      "overall_rank": 731,
       "position_rank": 172,
       "adp_value_gap": null
     },
@@ -135683,8 +136235,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 731,
-      "position_rank": 268,
+      "overall_rank": 732,
+      "position_rank": 269,
       "adp_value_gap": null
     },
     {
@@ -135743,8 +136295,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 732,
-      "position_rank": 269,
+      "overall_rank": 733,
+      "position_rank": 270,
       "adp_value_gap": null
     },
     {
@@ -136013,6 +136565,28 @@
           },
           "source": "ESPN game injury data",
           "event_id": "401873083"
+        },
+        {
+          "player_id": "5081338",
+          "name": "Kaden Wetjen",
+          "week": 13,
+          "team_id": "23",
+          "status": "Out",
+          "type": "out",
+          "details": {
+            "fantasyStatus": {
+              "description": "INACTIVE",
+              "abbreviation": "INACTIVE",
+              "displayDescription": "Inactive"
+            },
+            "type": "Coach's Decision",
+            "location": "Other",
+            "detail": "Not Specified",
+            "side": "Not Specified",
+            "returnDate": "2026-12-14"
+          },
+          "source": "ESPN game injury data",
+          "event_id": "401873107"
         }
       ],
       "missing_scoring_weeks": [
@@ -136025,8 +136599,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 733,
-      "position_rank": 270,
+      "overall_rank": 734,
+      "position_rank": 271,
       "adp_value_gap": null
     },
     {
@@ -136300,7 +136874,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 734,
+      "overall_rank": 735,
       "position_rank": 173,
       "adp_value_gap": null
     },
@@ -136394,7 +136968,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 735,
+      "overall_rank": 736,
       "position_rank": 174,
       "adp_value_gap": null
     },
@@ -136440,8 +137014,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 736,
-      "position_rank": 271,
+      "overall_rank": 737,
+      "position_rank": 272,
       "adp_value_gap": null
     },
     {
@@ -136486,8 +137060,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 737,
-      "position_rank": 272,
+      "overall_rank": 738,
+      "position_rank": 273,
       "adp_value_gap": null
     },
     {
@@ -136548,8 +137122,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 738,
-      "position_rank": 273,
+      "overall_rank": 739,
+      "position_rank": 274,
       "adp_value_gap": null
     },
     {
@@ -136617,8 +137191,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 739,
-      "position_rank": 274,
+      "overall_rank": 740,
+      "position_rank": 275,
       "adp_value_gap": null
     },
     {
@@ -136727,7 +137301,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 740,
+      "overall_rank": 741,
       "position_rank": 60,
       "adp_value_gap": null
     },
@@ -137035,7 +137609,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 741,
+      "overall_rank": 742,
       "position_rank": 61,
       "adp_value_gap": null
     },
@@ -137117,8 +137691,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 742,
-      "position_rank": 275,
+      "overall_rank": 743,
+      "position_rank": 276,
       "adp_value_gap": null
     },
     {
@@ -137222,7 +137796,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 743,
+      "overall_rank": 744,
       "position_rank": 62,
       "adp_value_gap": null
     },
@@ -137294,7 +137868,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 744,
+      "overall_rank": 745,
       "position_rank": 63,
       "adp_value_gap": null
     },
@@ -137359,7 +137933,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 745,
+      "overall_rank": 746,
       "position_rank": 64,
       "adp_value_gap": null
     },
@@ -137424,7 +137998,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 746,
+      "overall_rank": 747,
       "position_rank": 65,
       "adp_value_gap": null
     },
@@ -137500,7 +138074,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 747,
+      "overall_rank": 748,
       "position_rank": 66,
       "adp_value_gap": null
     },
@@ -137572,7 +138146,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 748,
+      "overall_rank": 749,
       "position_rank": 67,
       "adp_value_gap": null
     },
@@ -137637,7 +138211,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 749,
+      "overall_rank": 750,
       "position_rank": 68,
       "adp_value_gap": null
     },
@@ -137699,7 +138273,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 750,
+      "overall_rank": 751,
       "position_rank": 69,
       "adp_value_gap": null
     },
@@ -137761,7 +138335,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 751,
+      "overall_rank": 752,
       "position_rank": 70,
       "adp_value_gap": null
     },
@@ -137867,7 +138441,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 752,
+      "overall_rank": 753,
       "position_rank": 71,
       "adp_value_gap": null
     },
@@ -137946,7 +138520,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 753,
+      "overall_rank": 754,
       "position_rank": 72,
       "adp_value_gap": null
     },
@@ -138050,7 +138624,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 754,
+      "overall_rank": 755,
       "position_rank": 73,
       "adp_value_gap": null
     },
@@ -138122,7 +138696,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 755,
+      "overall_rank": 756,
       "position_rank": 74,
       "adp_value_gap": null
     },
@@ -138194,7 +138768,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 756,
+      "overall_rank": 757,
       "position_rank": 75,
       "adp_value_gap": null
     },
@@ -138536,7 +139110,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 757,
+      "overall_rank": 758,
       "position_rank": 76,
       "adp_value_gap": null
     },
@@ -138582,7 +139156,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 758,
+      "overall_rank": 759,
       "position_rank": 77,
       "adp_value_gap": null
     },
@@ -138628,7 +139202,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 759,
+      "overall_rank": 760,
       "position_rank": 78,
       "adp_value_gap": null
     },
@@ -138674,7 +139248,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 760,
+      "overall_rank": 761,
       "position_rank": 79,
       "adp_value_gap": null
     },
@@ -138720,7 +139294,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 761,
+      "overall_rank": 762,
       "position_rank": 80,
       "adp_value_gap": null
     },
@@ -138766,7 +139340,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 762,
+      "overall_rank": 763,
       "position_rank": 81,
       "adp_value_gap": null
     },
@@ -138879,7 +139453,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 763,
+      "overall_rank": 764,
       "position_rank": 82,
       "adp_value_gap": null
     },
@@ -138948,7 +139522,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 764,
+      "overall_rank": 765,
       "position_rank": 83,
       "adp_value_gap": null
     },
@@ -138994,7 +139568,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 765,
+      "overall_rank": 766,
       "position_rank": 84,
       "adp_value_gap": null
     },
@@ -139063,7 +139637,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 766,
+      "overall_rank": 767,
       "position_rank": 85,
       "adp_value_gap": null
     },
@@ -139176,7 +139750,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 767,
+      "overall_rank": 768,
       "position_rank": 86,
       "adp_value_gap": null
     },
@@ -139222,7 +139796,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 768,
+      "overall_rank": 769,
       "position_rank": 87,
       "adp_value_gap": null
     },
@@ -139268,7 +139842,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 769,
+      "overall_rank": 770,
       "position_rank": 88,
       "adp_value_gap": null
     },
@@ -139314,7 +139888,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 770,
+      "overall_rank": 771,
       "position_rank": 89,
       "adp_value_gap": null
     },
@@ -139603,7 +140177,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 771,
+      "overall_rank": 772,
       "position_rank": 90,
       "adp_value_gap": null
     },
@@ -139649,7 +140223,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 772,
+      "overall_rank": 773,
       "position_rank": 91,
       "adp_value_gap": null
     },
@@ -139695,7 +140269,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 773,
+      "overall_rank": 774,
       "position_rank": 92,
       "adp_value_gap": null
     },
@@ -139741,7 +140315,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 774,
+      "overall_rank": 775,
       "position_rank": 93,
       "adp_value_gap": null
     },
@@ -139787,7 +140361,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 775,
+      "overall_rank": 776,
       "position_rank": 94,
       "adp_value_gap": null
     },
@@ -140076,7 +140650,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 776,
+      "overall_rank": 777,
       "position_rank": 95,
       "adp_value_gap": null
     },
@@ -140387,7 +140961,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 777,
+      "overall_rank": 778,
       "position_rank": 96,
       "adp_value_gap": null
     },
@@ -140433,7 +141007,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 778,
+      "overall_rank": 779,
       "position_rank": 97,
       "adp_value_gap": null
     },
@@ -140700,7 +141274,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 779,
+      "overall_rank": 780,
       "position_rank": 98,
       "adp_value_gap": null
     },
@@ -140967,7 +141541,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 780,
+      "overall_rank": 781,
       "position_rank": 99,
       "adp_value_gap": null
     },
@@ -141036,7 +141610,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 781,
+      "overall_rank": 782,
       "position_rank": 100,
       "adp_value_gap": null
     },
@@ -141105,7 +141679,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 782,
+      "overall_rank": 783,
       "position_rank": 101,
       "adp_value_gap": null
     },
@@ -141416,7 +141990,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 783,
+      "overall_rank": 784,
       "position_rank": 102,
       "adp_value_gap": null
     },
@@ -141705,7 +142279,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 784,
+      "overall_rank": 785,
       "position_rank": 103,
       "adp_value_gap": null
     },
@@ -142016,7 +142590,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 785,
+      "overall_rank": 786,
       "position_rank": 104,
       "adp_value_gap": null
     },
@@ -142271,6 +142845,28 @@
           },
           "source": "ESPN game injury data",
           "event_id": "401873083"
+        },
+        {
+          "player_id": "4714771",
+          "name": "Drew Allar",
+          "week": 13,
+          "team_id": "23",
+          "status": "Out",
+          "type": "out",
+          "details": {
+            "fantasyStatus": {
+              "description": "INACTIVE",
+              "abbreviation": "INACTIVE",
+              "displayDescription": "Inactive"
+            },
+            "type": "Coach's Decision",
+            "location": "Other",
+            "detail": "Not Specified",
+            "side": "Not Specified",
+            "returnDate": "2026-12-14"
+          },
+          "source": "ESPN game injury data",
+          "event_id": "401873107"
         }
       ],
       "missing_scoring_weeks": [
@@ -142283,7 +142879,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 786,
+      "overall_rank": 787,
       "position_rank": 105,
       "adp_value_gap": null
     },
@@ -142374,7 +142970,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 787,
+      "overall_rank": 788,
       "position_rank": 106,
       "adp_value_gap": null
     }

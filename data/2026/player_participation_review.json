@@ -1,6 +1,6 @@
 {
   "season": "2026",
-  "updated_at_utc": "2026-12-07T03:43:36.864216+00:00",
+  "updated_at_utc": "2026-12-07T15:45:56.968430+00:00",
   "status": "requires_independent_verification",
   "note": "Missing fantasy scoring records are not proof of injury, inactivity, or a missed NFL game.",
   "players": [
@@ -604,6 +604,19 @@
       "review_priority": "normal"
     },
     {
+      "player_id": 4569987,
+      "name": "Jaylen Warren",
+      "position": "RB",
+      "recorded_weeks": 12,
+      "missing_scoring_weeks": [
+        9
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
       "player_id": 4595348,
       "name": "Malik Nabers",
       "position": "WR",
@@ -623,19 +636,6 @@
       "recorded_weeks": 12,
       "missing_scoring_weeks": [
         10
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4569987,
-      "name": "Jaylen Warren",
-      "position": "RB",
-      "recorded_weeks": 12,
-      "missing_scoring_weeks": [
-        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1361,6 +1361,19 @@
       "review_priority": "normal"
     },
     {
+      "player_id": 17372,
+      "name": "Chris Boswell",
+      "position": "K",
+      "recorded_weeks": 12,
+      "missing_scoring_weeks": [
+        9
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
       "player_id": 3150744,
       "name": "Chase McLaughlin",
       "position": "K",
@@ -1432,19 +1445,6 @@
       "recorded_weeks": 12,
       "missing_scoring_weeks": [
         7
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 17372,
-      "name": "Chris Boswell",
-      "position": "K",
-      "recorded_weeks": 12,
-      "missing_scoring_weeks": [
-        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1908,12 +1908,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": -16003,
-      "name": "Bears D/ST",
-      "position": "D/ST",
+      "player_id": 4429059,
+      "name": "Woody Marks",
+      "position": "RB",
       "recorded_weeks": 12,
       "missing_scoring_weeks": [
-        10
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1921,12 +1921,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4429059,
-      "name": "Woody Marks",
-      "position": "RB",
+      "player_id": -16003,
+      "name": "Bears D/ST",
+      "position": "D/ST",
       "recorded_weeks": 12,
       "missing_scoring_weeks": [
-        8
+        10
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2132,6 +2132,19 @@
       "review_priority": "normal"
     },
     {
+      "player_id": 4685261,
+      "name": "Germie Bernard",
+      "position": "WR",
+      "recorded_weeks": 12,
+      "missing_scoring_weeks": [
+        9
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
       "player_id": 3929645,
       "name": "Juwan Johnson",
       "position": "TE",
@@ -2190,19 +2203,6 @@
       "recorded_weeks": 12,
       "missing_scoring_weeks": [
         6
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4685261,
-      "name": "Germie Bernard",
-      "position": "WR",
-      "recorded_weeks": 12,
-      "missing_scoring_weeks": [
-        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2881,6 +2881,19 @@
       "review_priority": "normal"
     },
     {
+      "player_id": -16034,
+      "name": "Texans D/ST",
+      "position": "D/ST",
+      "recorded_weeks": 12,
+      "missing_scoring_weeks": [
+        8
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
       "player_id": 4697745,
       "name": "Tyler Loop",
       "position": "K",
@@ -2900,19 +2913,6 @@
       "recorded_weeks": 12,
       "missing_scoring_weeks": [
         13
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": -16034,
-      "name": "Texans D/ST",
-      "position": "D/ST",
-      "recorded_weeks": 12,
-      "missing_scoring_weeks": [
-        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4714,19 +4714,6 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 3116407,
-      "name": "Mason Rudolph",
-      "position": "QB",
-      "recorded_weeks": 12,
-      "missing_scoring_weeks": [
-        9
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
       "player_id": 4694237,
       "name": "Max Hurleman",
       "position": "WR",
@@ -4827,6 +4814,19 @@
       "review_priority": "normal"
     },
     {
+      "player_id": 3116407,
+      "name": "Mason Rudolph",
+      "position": "QB",
+      "recorded_weeks": 12,
+      "missing_scoring_weeks": [
+        9
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
       "player_id": 4601080,
       "name": "Raheim Sanders",
       "position": "RB",
@@ -4912,6 +4912,19 @@
       "missing_scoring_weeks": [
         1,
         13
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4035687,
+      "name": "Michael Pittman Jr.",
+      "position": "WR",
+      "recorded_weeks": 12,
+      "missing_scoring_weeks": [
+        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5147,19 +5160,6 @@
         3,
         4,
         7
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4035687,
-      "name": "Michael Pittman Jr.",
-      "position": "WR",
-      "recorded_weeks": 12,
-      "missing_scoring_weeks": [
-        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7717,6 +7717,30 @@
         3,
         4,
         5
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4575558,
+      "name": "Josh Kelly",
+      "position": "WR",
+      "recorded_weeks": 1,
+      "missing_scoring_weeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
