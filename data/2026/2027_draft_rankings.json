@@ -1,7 +1,7 @@
 {
   "draft_year": 2027,
   "source_season": "2026",
-  "updated_at_utc": "2026-12-08T03:41:25.775149+00:00",
+  "updated_at_utc": "2026-12-08T15:40:44.857291+00:00",
   "status": "preliminary historical rankings",
   "methodology": "Historical fantasy scoring and consistency. Injuries are reported separately. Future performance is not guaranteed.",
   "players": [
@@ -389,9 +389,10 @@
         8,
         9,
         10,
-        12
+        12,
+        13
       ],
-      "boxscore_listed_games": 11,
+      "boxscore_listed_games": 12,
       "weekly_usage": [
         {
           "week": 1,
@@ -589,6 +590,20 @@
               "TGTS": "8"
             }
           }
+        },
+        {
+          "week": 13,
+          "event_id": "401873108",
+          "categories": {
+            "receiving": {
+              "REC": "2",
+              "YDS": "32",
+              "AVG": "16.0",
+              "TD": "0",
+              "LONG": "24",
+              "TGTS": "3"
+            }
+          }
         }
       ],
       "injury_records": [],
@@ -647,9 +662,10 @@
         9,
         10,
         11,
-        12
+        12,
+        13
       ],
-      "boxscore_listed_games": 12,
+      "boxscore_listed_games": 13,
       "weekly_usage": [
         {
           "week": 1,
@@ -835,6 +851,20 @@
               "TD": "0",
               "LONG": "39",
               "TGTS": "10"
+            }
+          }
+        },
+        {
+          "week": 13,
+          "event_id": "401873108",
+          "categories": {
+            "receiving": {
+              "REC": "5",
+              "YDS": "99",
+              "AVG": "19.8",
+              "TD": "1",
+              "LONG": "67",
+              "TGTS": "9"
             }
           }
         }
@@ -3365,6 +3395,346 @@
       "adp_value_gap": null
     },
     {
+      "player_id": "4361579",
+      "name": "Javonte Williams",
+      "position": "RB",
+      "team_id": 6,
+      "draft_score": 12.497,
+      "sample_confidence": 1.0,
+      "recorded_weeks": 13,
+      "total_points": 232.3,
+      "average": 17.87,
+      "median": 18.3,
+      "floor": 8.0,
+      "ceiling": 24.1,
+      "standard_deviation": 8.77,
+      "weekly_points": {
+        "1": 24.2,
+        "2": 8.0,
+        "3": 18.3,
+        "4": 31.3,
+        "5": 14.2,
+        "6": 13.0,
+        "7": 21.5,
+        "8": 6.7,
+        "9": 22.4,
+        "10": 7.7,
+        "11": 24.1,
+        "12": 33.3,
+        "13": 7.6
+      },
+      "boxscore_listed_weeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "boxscore_listed_games": 13,
+      "weekly_usage": [
+        {
+          "week": 1,
+          "event_id": "401872930",
+          "categories": {
+            "rushing": {
+              "CAR": "12",
+              "YDS": "41",
+              "AVG": "3.4",
+              "TD": "1",
+              "LONG": "8"
+            },
+            "receiving": {
+              "REC": "5",
+              "YDS": "31",
+              "AVG": "6.2",
+              "TD": "1",
+              "LONG": "17",
+              "TGTS": "5"
+            }
+          }
+        },
+        {
+          "week": 2,
+          "event_id": "401872944",
+          "categories": {
+            "rushing": {
+              "CAR": "12",
+              "YDS": "30",
+              "AVG": "2.5",
+              "TD": "0",
+              "LONG": "9"
+            },
+            "receiving": {
+              "REC": "3",
+              "YDS": "20",
+              "AVG": "6.7",
+              "TD": "0",
+              "LONG": "8",
+              "TGTS": "4"
+            }
+          }
+        },
+        {
+          "week": 3,
+          "event_id": "401872960",
+          "categories": {
+            "rushing": {
+              "CAR": "19",
+              "YDS": "98",
+              "AVG": "5.2",
+              "TD": "1",
+              "LONG": "22"
+            },
+            "receiving": {
+              "REC": "2",
+              "YDS": "5",
+              "AVG": "2.5",
+              "TD": "0",
+              "LONG": "3",
+              "TGTS": "3"
+            },
+            "fumbles": {
+              "FUM": "1",
+              "LOST": "0",
+              "REC": "1"
+            }
+          }
+        },
+        {
+          "week": 4,
+          "event_id": "401872967",
+          "categories": {
+            "rushing": {
+              "CAR": "19",
+              "YDS": "62",
+              "AVG": "3.3",
+              "TD": "3",
+              "LONG": "13"
+            },
+            "receiving": {
+              "REC": "5",
+              "YDS": "21",
+              "AVG": "4.2",
+              "TD": "0",
+              "LONG": "9",
+              "TGTS": "5"
+            }
+          }
+        },
+        {
+          "week": 5,
+          "event_id": "401872980",
+          "categories": {
+            "rushing": {
+              "CAR": "12",
+              "YDS": "45",
+              "AVG": "3.8",
+              "TD": "1",
+              "LONG": "21"
+            },
+            "receiving": {
+              "REC": "2",
+              "YDS": "17",
+              "AVG": "8.5",
+              "TD": "0",
+              "LONG": "9",
+              "TGTS": "3"
+            }
+          }
+        },
+        {
+          "week": 6,
+          "event_id": "401873007",
+          "categories": {
+            "rushing": {
+              "CAR": "11",
+              "YDS": "41",
+              "AVG": "3.7",
+              "TD": "1",
+              "LONG": "8"
+            },
+            "receiving": {
+              "REC": "2",
+              "YDS": "9",
+              "AVG": "4.5",
+              "TD": "0",
+              "LONG": "9",
+              "TGTS": "2"
+            }
+          }
+        },
+        {
+          "week": 7,
+          "event_id": "401873009",
+          "categories": {
+            "rushing": {
+              "CAR": "25",
+              "YDS": "155",
+              "AVG": "6.2",
+              "TD": "1",
+              "LONG": "34"
+            }
+          }
+        },
+        {
+          "week": 8,
+          "event_id": "401873024",
+          "categories": {
+            "rushing": {
+              "CAR": "24",
+              "YDS": "56",
+              "AVG": "2.3",
+              "TD": "0",
+              "LONG": "6"
+            },
+            "receiving": {
+              "REC": "1",
+              "YDS": "1",
+              "AVG": "1.0",
+              "TD": "0",
+              "LONG": "1",
+              "TGTS": "2"
+            },
+            "fumbles": {
+              "FUM": "1",
+              "LOST": "0",
+              "REC": "0"
+            }
+          }
+        },
+        {
+          "week": 9,
+          "event_id": "401873040",
+          "categories": {
+            "rushing": {
+              "CAR": "20",
+              "YDS": "101",
+              "AVG": "5.1",
+              "TD": "1",
+              "LONG": "15"
+            },
+            "receiving": {
+              "REC": "4",
+              "YDS": "23",
+              "AVG": "5.8",
+              "TD": "0",
+              "LONG": "13",
+              "TGTS": "5"
+            }
+          }
+        },
+        {
+          "week": 10,
+          "event_id": "401873063",
+          "categories": {
+            "rushing": {
+              "CAR": "16",
+              "YDS": "63",
+              "AVG": "3.9",
+              "TD": "0",
+              "LONG": "9"
+            },
+            "receiving": {
+              "REC": "1",
+              "YDS": "4",
+              "AVG": "4.0",
+              "TD": "0",
+              "LONG": "4",
+              "TGTS": "1"
+            },
+            "fumbles": {
+              "FUM": "1",
+              "LOST": "0",
+              "REC": "1"
+            }
+          }
+        },
+        {
+          "week": 11,
+          "event_id": "401873073",
+          "categories": {
+            "rushing": {
+              "CAR": "18",
+              "YDS": "67",
+              "AVG": "3.7",
+              "TD": "1",
+              "LONG": "11"
+            },
+            "receiving": {
+              "REC": "3",
+              "YDS": "24",
+              "AVG": "8.0",
+              "TD": "1",
+              "LONG": "11",
+              "TGTS": "3"
+            }
+          }
+        },
+        {
+          "week": 12,
+          "event_id": "401873080",
+          "categories": {
+            "rushing": {
+              "CAR": "29",
+              "YDS": "101",
+              "AVG": "3.5",
+              "TD": "2",
+              "LONG": "12"
+            },
+            "receiving": {
+              "REC": "3",
+              "YDS": "22",
+              "AVG": "7.3",
+              "TD": "1",
+              "LONG": "12",
+              "TGTS": "3"
+            }
+          }
+        },
+        {
+          "week": 13,
+          "event_id": "401873108",
+          "categories": {
+            "rushing": {
+              "CAR": "14",
+              "YDS": "32",
+              "AVG": "2.3",
+              "TD": "0",
+              "LONG": "8"
+            },
+            "receiving": {
+              "REC": "3",
+              "YDS": "14",
+              "AVG": "4.7",
+              "TD": "0",
+              "LONG": "6",
+              "TGTS": "3"
+            }
+          }
+        }
+      ],
+      "injury_records": [],
+      "missing_scoring_weeks": [],
+      "injury_absences_confirmed": null,
+      "games_missed_confirmed": null,
+      "2026_draft_pick": 31,
+      "expert_rankings": [],
+      "average_expert_rank": null,
+      "average_adp": null,
+      "2027_projection": null,
+      "overall_rank": 12,
+      "position_rank": 7,
+      "adp_value_gap": null
+    },
+    {
       "player_id": "4361741",
       "name": "Brock Purdy",
       "position": "QB",
@@ -3670,7 +4040,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 12,
+      "overall_rank": 13,
       "position_rank": 2,
       "adp_value_gap": null
     },
@@ -3952,326 +4322,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 13,
-      "position_rank": 1,
-      "adp_value_gap": null
-    },
-    {
-      "player_id": "4361579",
-      "name": "Javonte Williams",
-      "position": "RB",
-      "team_id": 6,
-      "draft_score": 12.344,
-      "sample_confidence": 1.0,
-      "recorded_weeks": 13,
-      "total_points": 228.4,
-      "average": 17.57,
-      "median": 18.3,
-      "floor": 8.0,
-      "ceiling": 24.1,
-      "standard_deviation": 9.17,
-      "weekly_points": {
-        "1": 24.2,
-        "2": 8.0,
-        "3": 18.3,
-        "4": 31.3,
-        "5": 14.2,
-        "6": 13.0,
-        "7": 21.5,
-        "8": 6.7,
-        "9": 22.4,
-        "10": 7.7,
-        "11": 24.1,
-        "12": 33.3,
-        "13": 3.7
-      },
-      "boxscore_listed_weeks": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "boxscore_listed_games": 12,
-      "weekly_usage": [
-        {
-          "week": 1,
-          "event_id": "401872930",
-          "categories": {
-            "rushing": {
-              "CAR": "12",
-              "YDS": "41",
-              "AVG": "3.4",
-              "TD": "1",
-              "LONG": "8"
-            },
-            "receiving": {
-              "REC": "5",
-              "YDS": "31",
-              "AVG": "6.2",
-              "TD": "1",
-              "LONG": "17",
-              "TGTS": "5"
-            }
-          }
-        },
-        {
-          "week": 2,
-          "event_id": "401872944",
-          "categories": {
-            "rushing": {
-              "CAR": "12",
-              "YDS": "30",
-              "AVG": "2.5",
-              "TD": "0",
-              "LONG": "9"
-            },
-            "receiving": {
-              "REC": "3",
-              "YDS": "20",
-              "AVG": "6.7",
-              "TD": "0",
-              "LONG": "8",
-              "TGTS": "4"
-            }
-          }
-        },
-        {
-          "week": 3,
-          "event_id": "401872960",
-          "categories": {
-            "rushing": {
-              "CAR": "19",
-              "YDS": "98",
-              "AVG": "5.2",
-              "TD": "1",
-              "LONG": "22"
-            },
-            "receiving": {
-              "REC": "2",
-              "YDS": "5",
-              "AVG": "2.5",
-              "TD": "0",
-              "LONG": "3",
-              "TGTS": "3"
-            },
-            "fumbles": {
-              "FUM": "1",
-              "LOST": "0",
-              "REC": "1"
-            }
-          }
-        },
-        {
-          "week": 4,
-          "event_id": "401872967",
-          "categories": {
-            "rushing": {
-              "CAR": "19",
-              "YDS": "62",
-              "AVG": "3.3",
-              "TD": "3",
-              "LONG": "13"
-            },
-            "receiving": {
-              "REC": "5",
-              "YDS": "21",
-              "AVG": "4.2",
-              "TD": "0",
-              "LONG": "9",
-              "TGTS": "5"
-            }
-          }
-        },
-        {
-          "week": 5,
-          "event_id": "401872980",
-          "categories": {
-            "rushing": {
-              "CAR": "12",
-              "YDS": "45",
-              "AVG": "3.8",
-              "TD": "1",
-              "LONG": "21"
-            },
-            "receiving": {
-              "REC": "2",
-              "YDS": "17",
-              "AVG": "8.5",
-              "TD": "0",
-              "LONG": "9",
-              "TGTS": "3"
-            }
-          }
-        },
-        {
-          "week": 6,
-          "event_id": "401873007",
-          "categories": {
-            "rushing": {
-              "CAR": "11",
-              "YDS": "41",
-              "AVG": "3.7",
-              "TD": "1",
-              "LONG": "8"
-            },
-            "receiving": {
-              "REC": "2",
-              "YDS": "9",
-              "AVG": "4.5",
-              "TD": "0",
-              "LONG": "9",
-              "TGTS": "2"
-            }
-          }
-        },
-        {
-          "week": 7,
-          "event_id": "401873009",
-          "categories": {
-            "rushing": {
-              "CAR": "25",
-              "YDS": "155",
-              "AVG": "6.2",
-              "TD": "1",
-              "LONG": "34"
-            }
-          }
-        },
-        {
-          "week": 8,
-          "event_id": "401873024",
-          "categories": {
-            "rushing": {
-              "CAR": "24",
-              "YDS": "56",
-              "AVG": "2.3",
-              "TD": "0",
-              "LONG": "6"
-            },
-            "receiving": {
-              "REC": "1",
-              "YDS": "1",
-              "AVG": "1.0",
-              "TD": "0",
-              "LONG": "1",
-              "TGTS": "2"
-            },
-            "fumbles": {
-              "FUM": "1",
-              "LOST": "0",
-              "REC": "0"
-            }
-          }
-        },
-        {
-          "week": 9,
-          "event_id": "401873040",
-          "categories": {
-            "rushing": {
-              "CAR": "20",
-              "YDS": "101",
-              "AVG": "5.1",
-              "TD": "1",
-              "LONG": "15"
-            },
-            "receiving": {
-              "REC": "4",
-              "YDS": "23",
-              "AVG": "5.8",
-              "TD": "0",
-              "LONG": "13",
-              "TGTS": "5"
-            }
-          }
-        },
-        {
-          "week": 10,
-          "event_id": "401873063",
-          "categories": {
-            "rushing": {
-              "CAR": "16",
-              "YDS": "63",
-              "AVG": "3.9",
-              "TD": "0",
-              "LONG": "9"
-            },
-            "receiving": {
-              "REC": "1",
-              "YDS": "4",
-              "AVG": "4.0",
-              "TD": "0",
-              "LONG": "4",
-              "TGTS": "1"
-            },
-            "fumbles": {
-              "FUM": "1",
-              "LOST": "0",
-              "REC": "1"
-            }
-          }
-        },
-        {
-          "week": 11,
-          "event_id": "401873073",
-          "categories": {
-            "rushing": {
-              "CAR": "18",
-              "YDS": "67",
-              "AVG": "3.7",
-              "TD": "1",
-              "LONG": "11"
-            },
-            "receiving": {
-              "REC": "3",
-              "YDS": "24",
-              "AVG": "8.0",
-              "TD": "1",
-              "LONG": "11",
-              "TGTS": "3"
-            }
-          }
-        },
-        {
-          "week": 12,
-          "event_id": "401873080",
-          "categories": {
-            "rushing": {
-              "CAR": "29",
-              "YDS": "101",
-              "AVG": "3.5",
-              "TD": "2",
-              "LONG": "12"
-            },
-            "receiving": {
-              "REC": "3",
-              "YDS": "22",
-              "AVG": "7.3",
-              "TD": "1",
-              "LONG": "12",
-              "TGTS": "3"
-            }
-          }
-        }
-      ],
-      "injury_records": [],
-      "missing_scoring_weeks": [],
-      "injury_absences_confirmed": null,
-      "games_missed_confirmed": null,
-      "2026_draft_pick": 31,
-      "expert_rankings": [],
-      "average_expert_rank": null,
-      "average_adp": null,
-      "2027_projection": null,
       "overall_rank": 14,
-      "position_rank": 7,
+      "position_rank": 1,
       "adp_value_gap": null
     },
     {
@@ -6376,15 +6428,15 @@
       "name": "Dak Prescott",
       "position": "QB",
       "team_id": 6,
-      "draft_score": 11.194,
+      "draft_score": 11.158,
       "sample_confidence": 1.0,
       "recorded_weeks": 13,
-      "total_points": 272.24,
-      "average": 20.94,
+      "total_points": 271.12,
+      "average": 20.86,
       "median": 19.5,
       "floor": 14.4,
       "ceiling": 25.54,
-      "standard_deviation": 8.22,
+      "standard_deviation": 8.36,
       "weekly_points": {
         "1": 14.4,
         "2": 29.76,
@@ -6398,7 +6450,7 @@
         "10": 34.42,
         "11": 35.9,
         "12": 25.54,
-        "13": 8.94
+        "13": 7.82
       },
       "boxscore_listed_weeks": [
         1,
@@ -6412,9 +6464,10 @@
         9,
         10,
         11,
-        12
+        12,
+        13
       ],
-      "boxscore_listed_games": 12,
+      "boxscore_listed_games": 13,
       "weekly_usage": [
         {
           "week": 1,
@@ -6687,6 +6740,34 @@
               "AVG": "9.5",
               "TD": "1",
               "LONG": "14"
+            }
+          }
+        },
+        {
+          "week": 13,
+          "event_id": "401873108",
+          "categories": {
+            "passing": {
+              "C/ATT": "16/24",
+              "YDS": "193",
+              "AVG": "8.0",
+              "TD": "1",
+              "INT": "2",
+              "SACKS": "2-13",
+              "QBR": "58.0",
+              "RTG": "70.3"
+            },
+            "rushing": {
+              "CAR": "4",
+              "YDS": "21",
+              "AVG": "5.3",
+              "TD": "0",
+              "LONG": "10"
+            },
+            "fumbles": {
+              "FUM": "1",
+              "LOST": "1",
+              "REC": "0"
             }
           }
         }
@@ -14062,9 +14143,10 @@
         8,
         10,
         11,
-        12
+        12,
+        13
       ],
-      "boxscore_listed_games": 11,
+      "boxscore_listed_games": 12,
       "weekly_usage": [
         {
           "week": 1,
@@ -14233,6 +14315,20 @@
               "TD": "0",
               "LONG": "36",
               "TGTS": "9"
+            }
+          }
+        },
+        {
+          "week": 13,
+          "event_id": "401873108",
+          "categories": {
+            "receiving": {
+              "REC": "3",
+              "YDS": "23",
+              "AVG": "7.7",
+              "TD": "0",
+              "LONG": "9",
+              "TGTS": "5"
             }
           }
         }
@@ -34461,6 +34557,252 @@
       "adp_value_gap": null
     },
     {
+      "player_id": "5083754",
+      "name": "Ryan Flournoy",
+      "position": "WR",
+      "team_id": 6,
+      "draft_score": 3.28,
+      "sample_confidence": 1.0,
+      "recorded_weeks": 13,
+      "total_points": 112.3,
+      "average": 8.64,
+      "median": 7.3,
+      "floor": 4.2,
+      "ceiling": 12.0,
+      "standard_deviation": 5.4,
+      "weekly_points": {
+        "1": 4.2,
+        "2": 7.3,
+        "3": 4.2,
+        "4": 7.7,
+        "5": 12.0,
+        "6": 17.0,
+        "7": 11.0,
+        "8": 13.1,
+        "9": 7.3,
+        "10": 19.1,
+        "11": 2.1,
+        "12": 0.0,
+        "13": 7.3
+      },
+      "boxscore_listed_weeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13
+      ],
+      "boxscore_listed_games": 12,
+      "weekly_usage": [
+        {
+          "week": 1,
+          "event_id": "401872930",
+          "categories": {
+            "receiving": {
+              "REC": "2",
+              "YDS": "22",
+              "AVG": "11.0",
+              "TD": "0",
+              "LONG": "17",
+              "TGTS": "4"
+            }
+          }
+        },
+        {
+          "week": 2,
+          "event_id": "401872944",
+          "categories": {
+            "receiving": {
+              "REC": "5",
+              "YDS": "23",
+              "AVG": "4.6",
+              "TD": "0",
+              "LONG": "10",
+              "TGTS": "6"
+            }
+          }
+        },
+        {
+          "week": 3,
+          "event_id": "401872960",
+          "categories": {
+            "receiving": {
+              "REC": "2",
+              "YDS": "22",
+              "AVG": "11.0",
+              "TD": "0",
+              "LONG": "13",
+              "TGTS": "8"
+            }
+          }
+        },
+        {
+          "week": 4,
+          "event_id": "401872967",
+          "categories": {
+            "receiving": {
+              "REC": "4",
+              "YDS": "37",
+              "AVG": "9.3",
+              "TD": "0",
+              "LONG": "19",
+              "TGTS": "5"
+            }
+          }
+        },
+        {
+          "week": 5,
+          "event_id": "401872980",
+          "categories": {
+            "receiving": {
+              "REC": "3",
+              "YDS": "90",
+              "AVG": "30.0",
+              "TD": "0",
+              "LONG": "48",
+              "TGTS": "4"
+            }
+          }
+        },
+        {
+          "week": 6,
+          "event_id": "401873007",
+          "categories": {
+            "receiving": {
+              "REC": "7",
+              "YDS": "40",
+              "AVG": "5.7",
+              "TD": "1",
+              "LONG": "11",
+              "TGTS": "9"
+            }
+          }
+        },
+        {
+          "week": 7,
+          "event_id": "401873009",
+          "categories": {
+            "receiving": {
+              "REC": "4",
+              "YDS": "70",
+              "AVG": "17.5",
+              "TD": "0",
+              "LONG": "35",
+              "TGTS": "4"
+            }
+          }
+        },
+        {
+          "week": 8,
+          "event_id": "401873024",
+          "categories": {
+            "rushing": {
+              "CAR": "1",
+              "YDS": "3",
+              "AVG": "3.0",
+              "TD": "0",
+              "LONG": "3"
+            },
+            "receiving": {
+              "REC": "3",
+              "YDS": "38",
+              "AVG": "12.7",
+              "TD": "1",
+              "LONG": "17",
+              "TGTS": "4"
+            },
+            "kickReturns": {
+              "NO": "1",
+              "YDS": "19",
+              "AVG": "19.0",
+              "LONG": "19",
+              "TD": "0"
+            }
+          }
+        },
+        {
+          "week": 9,
+          "event_id": "401873040",
+          "categories": {
+            "receiving": {
+              "REC": "2",
+              "YDS": "53",
+              "AVG": "26.5",
+              "TD": "0",
+              "LONG": "46",
+              "TGTS": "3"
+            }
+          }
+        },
+        {
+          "week": 10,
+          "event_id": "401873063",
+          "categories": {
+            "receiving": {
+              "REC": "6",
+              "YDS": "71",
+              "AVG": "11.8",
+              "TD": "1",
+              "LONG": "23",
+              "TGTS": "7"
+            },
+            "fumbles": {
+              "FUM": "0",
+              "LOST": "0",
+              "REC": "1"
+            }
+          }
+        },
+        {
+          "week": 11,
+          "event_id": "401873073",
+          "categories": {
+            "receiving": {
+              "REC": "1",
+              "YDS": "11",
+              "AVG": "11.0",
+              "TD": "0",
+              "LONG": "11",
+              "TGTS": "1"
+            }
+          }
+        },
+        {
+          "week": 13,
+          "event_id": "401873108",
+          "categories": {
+            "receiving": {
+              "REC": "4",
+              "YDS": "33",
+              "AVG": "8.3",
+              "TD": "0",
+              "LONG": "11",
+              "TGTS": "5"
+            }
+          }
+        }
+      ],
+      "injury_records": [],
+      "missing_scoring_weeks": [],
+      "injury_absences_confirmed": null,
+      "games_missed_confirmed": null,
+      "2026_draft_pick": null,
+      "expert_rankings": [],
+      "average_expert_rank": null,
+      "average_adp": null,
+      "2027_projection": null,
+      "overall_rank": 116,
+      "position_rank": 41,
+      "adp_value_gap": null
+    },
+    {
       "player_id": "4723086",
       "name": "Colston Loveland",
       "position": "TE",
@@ -34724,7 +35066,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 116,
+      "overall_rank": 117,
       "position_rank": 18,
       "adp_value_gap": null
     },
@@ -34971,237 +35313,6 @@
       "missing_scoring_weeks": [
         11
       ],
-      "injury_absences_confirmed": null,
-      "games_missed_confirmed": null,
-      "2026_draft_pick": null,
-      "expert_rankings": [],
-      "average_expert_rank": null,
-      "average_adp": null,
-      "2027_projection": null,
-      "overall_rank": 117,
-      "position_rank": 41,
-      "adp_value_gap": null
-    },
-    {
-      "player_id": "5083754",
-      "name": "Ryan Flournoy",
-      "position": "WR",
-      "team_id": 6,
-      "draft_score": 3.166,
-      "sample_confidence": 1.0,
-      "recorded_weeks": 13,
-      "total_points": 108.3,
-      "average": 8.33,
-      "median": 7.3,
-      "floor": 4.2,
-      "ceiling": 12.0,
-      "standard_deviation": 5.58,
-      "weekly_points": {
-        "1": 4.2,
-        "2": 7.3,
-        "3": 4.2,
-        "4": 7.7,
-        "5": 12.0,
-        "6": 17.0,
-        "7": 11.0,
-        "8": 13.1,
-        "9": 7.3,
-        "10": 19.1,
-        "11": 2.1,
-        "12": 0.0,
-        "13": 3.3
-      },
-      "boxscore_listed_weeks": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11
-      ],
-      "boxscore_listed_games": 11,
-      "weekly_usage": [
-        {
-          "week": 1,
-          "event_id": "401872930",
-          "categories": {
-            "receiving": {
-              "REC": "2",
-              "YDS": "22",
-              "AVG": "11.0",
-              "TD": "0",
-              "LONG": "17",
-              "TGTS": "4"
-            }
-          }
-        },
-        {
-          "week": 2,
-          "event_id": "401872944",
-          "categories": {
-            "receiving": {
-              "REC": "5",
-              "YDS": "23",
-              "AVG": "4.6",
-              "TD": "0",
-              "LONG": "10",
-              "TGTS": "6"
-            }
-          }
-        },
-        {
-          "week": 3,
-          "event_id": "401872960",
-          "categories": {
-            "receiving": {
-              "REC": "2",
-              "YDS": "22",
-              "AVG": "11.0",
-              "TD": "0",
-              "LONG": "13",
-              "TGTS": "8"
-            }
-          }
-        },
-        {
-          "week": 4,
-          "event_id": "401872967",
-          "categories": {
-            "receiving": {
-              "REC": "4",
-              "YDS": "37",
-              "AVG": "9.3",
-              "TD": "0",
-              "LONG": "19",
-              "TGTS": "5"
-            }
-          }
-        },
-        {
-          "week": 5,
-          "event_id": "401872980",
-          "categories": {
-            "receiving": {
-              "REC": "3",
-              "YDS": "90",
-              "AVG": "30.0",
-              "TD": "0",
-              "LONG": "48",
-              "TGTS": "4"
-            }
-          }
-        },
-        {
-          "week": 6,
-          "event_id": "401873007",
-          "categories": {
-            "receiving": {
-              "REC": "7",
-              "YDS": "40",
-              "AVG": "5.7",
-              "TD": "1",
-              "LONG": "11",
-              "TGTS": "9"
-            }
-          }
-        },
-        {
-          "week": 7,
-          "event_id": "401873009",
-          "categories": {
-            "receiving": {
-              "REC": "4",
-              "YDS": "70",
-              "AVG": "17.5",
-              "TD": "0",
-              "LONG": "35",
-              "TGTS": "4"
-            }
-          }
-        },
-        {
-          "week": 8,
-          "event_id": "401873024",
-          "categories": {
-            "rushing": {
-              "CAR": "1",
-              "YDS": "3",
-              "AVG": "3.0",
-              "TD": "0",
-              "LONG": "3"
-            },
-            "receiving": {
-              "REC": "3",
-              "YDS": "38",
-              "AVG": "12.7",
-              "TD": "1",
-              "LONG": "17",
-              "TGTS": "4"
-            },
-            "kickReturns": {
-              "NO": "1",
-              "YDS": "19",
-              "AVG": "19.0",
-              "LONG": "19",
-              "TD": "0"
-            }
-          }
-        },
-        {
-          "week": 9,
-          "event_id": "401873040",
-          "categories": {
-            "receiving": {
-              "REC": "2",
-              "YDS": "53",
-              "AVG": "26.5",
-              "TD": "0",
-              "LONG": "46",
-              "TGTS": "3"
-            }
-          }
-        },
-        {
-          "week": 10,
-          "event_id": "401873063",
-          "categories": {
-            "receiving": {
-              "REC": "6",
-              "YDS": "71",
-              "AVG": "11.8",
-              "TD": "1",
-              "LONG": "23",
-              "TGTS": "7"
-            },
-            "fumbles": {
-              "FUM": "0",
-              "LOST": "0",
-              "REC": "1"
-            }
-          }
-        },
-        {
-          "week": 11,
-          "event_id": "401873073",
-          "categories": {
-            "receiving": {
-              "REC": "1",
-              "YDS": "11",
-              "AVG": "11.0",
-              "TD": "0",
-              "LONG": "11",
-              "TGTS": "1"
-            }
-          }
-        }
-      ],
-      "injury_records": [],
-      "missing_scoring_weeks": [],
       "injury_absences_confirmed": null,
       "games_missed_confirmed": null,
       "2026_draft_pick": null,
@@ -35470,9 +35581,10 @@
         9,
         10,
         11,
-        12
+        12,
+        13
       ],
-      "boxscore_listed_games": 12,
+      "boxscore_listed_games": 13,
       "weekly_usage": [
         {
           "week": 1,
@@ -35636,6 +35748,19 @@
               "LONG": "59",
               "XP": "5/5",
               "PTS": "8"
+            }
+          }
+        },
+        {
+          "week": 13,
+          "event_id": "401873108",
+          "categories": {
+            "kicking": {
+              "FG": "1/1",
+              "PCT": "100.0",
+              "LONG": "29",
+              "XP": "1/1",
+              "PTS": "4"
             }
           }
         }
@@ -36706,6 +36831,52 @@
       "adp_value_gap": null
     },
     {
+      "player_id": "-16026",
+      "name": "Seahawks D/ST",
+      "position": "D/ST",
+      "team_id": 26,
+      "draft_score": 2.981,
+      "sample_confidence": 1.0,
+      "recorded_weeks": 12,
+      "total_points": 105.0,
+      "average": 8.75,
+      "median": 10.0,
+      "floor": 4.0,
+      "ceiling": 12.0,
+      "standard_deviation": 4.06,
+      "weekly_points": {
+        "1": 14.0,
+        "2": 10.0,
+        "3": 4.0,
+        "4": 12.0,
+        "5": 11.0,
+        "6": 6.0,
+        "7": 9.0,
+        "8": 1.0,
+        "9": 10.0,
+        "10": 12.0,
+        "12": 3.0,
+        "13": 13.0
+      },
+      "boxscore_listed_weeks": [],
+      "boxscore_listed_games": 0,
+      "weekly_usage": [],
+      "injury_records": [],
+      "missing_scoring_weeks": [
+        11
+      ],
+      "injury_absences_confirmed": null,
+      "games_missed_confirmed": null,
+      "2026_draft_pick": 108,
+      "expert_rankings": [],
+      "average_expert_rank": null,
+      "average_adp": null,
+      "2027_projection": null,
+      "overall_rank": 125,
+      "position_rank": 2,
+      "adp_value_gap": null
+    },
+    {
       "player_id": "5081432",
       "name": "Antonio Williams",
       "position": "WR",
@@ -36983,7 +37154,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 125,
+      "overall_rank": 126,
       "position_rank": 43,
       "adp_value_gap": null
     },
@@ -37229,7 +37400,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 126,
+      "overall_rank": 127,
       "position_rank": 19,
       "adp_value_gap": null
     },
@@ -37445,54 +37616,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 127,
-      "position_rank": 13,
-      "adp_value_gap": null
-    },
-    {
-      "player_id": "-16026",
-      "name": "Seahawks D/ST",
-      "position": "D/ST",
-      "team_id": 26,
-      "draft_score": 2.907,
-      "sample_confidence": 1.0,
-      "recorded_weeks": 12,
-      "total_points": 103.0,
-      "average": 8.58,
-      "median": 10.0,
-      "floor": 4.0,
-      "ceiling": 11.0,
-      "standard_deviation": 3.93,
-      "weekly_points": {
-        "1": 14.0,
-        "2": 10.0,
-        "3": 4.0,
-        "4": 12.0,
-        "5": 11.0,
-        "6": 6.0,
-        "7": 9.0,
-        "8": 1.0,
-        "9": 10.0,
-        "10": 12.0,
-        "12": 3.0,
-        "13": 11.0
-      },
-      "boxscore_listed_weeks": [],
-      "boxscore_listed_games": 0,
-      "weekly_usage": [],
-      "injury_records": [],
-      "missing_scoring_weeks": [
-        11
-      ],
-      "injury_absences_confirmed": null,
-      "games_missed_confirmed": null,
-      "2026_draft_pick": 108,
-      "expert_rankings": [],
-      "average_expert_rank": null,
-      "average_adp": null,
-      "2027_projection": null,
       "overall_rank": 128,
-      "position_rank": 2,
+      "position_rank": 13,
       "adp_value_gap": null
     },
     {
@@ -40101,9 +40226,10 @@
         8,
         9,
         10,
-        12
+        12,
+        13
       ],
-      "boxscore_listed_games": 11,
+      "boxscore_listed_games": 12,
       "weekly_usage": [
         {
           "week": 1,
@@ -40277,6 +40403,27 @@
               "TD": "0",
               "LONG": "7",
               "TGTS": "6"
+            }
+          }
+        },
+        {
+          "week": 13,
+          "event_id": "401873108",
+          "categories": {
+            "rushing": {
+              "CAR": "3",
+              "YDS": "2",
+              "AVG": "0.7",
+              "TD": "2",
+              "LONG": "1"
+            },
+            "receiving": {
+              "REC": "1",
+              "YDS": "34",
+              "AVG": "34.0",
+              "TD": "0",
+              "LONG": "34",
+              "TGTS": "2"
             }
           }
         }
@@ -43546,6 +43693,222 @@
       "adp_value_gap": null
     },
     {
+      "player_id": "2473037",
+      "name": "Jason Myers",
+      "position": "K",
+      "team_id": 26,
+      "draft_score": 2.179,
+      "sample_confidence": 1.0,
+      "recorded_weeks": 12,
+      "total_points": 96.0,
+      "average": 8.0,
+      "median": 7.0,
+      "floor": 6.0,
+      "ceiling": 8.0,
+      "standard_deviation": 5.31,
+      "weekly_points": {
+        "1": 7.0,
+        "2": 7.0,
+        "3": 9.0,
+        "4": 6.0,
+        "5": 23.0,
+        "6": 7.0,
+        "7": 8.0,
+        "8": 2.0,
+        "9": 6.0,
+        "10": 2.0,
+        "12": 6.0,
+        "13": 13.0
+      },
+      "boxscore_listed_weeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13
+      ],
+      "boxscore_listed_games": 12,
+      "weekly_usage": [
+        {
+          "week": 1,
+          "event_id": "401872656",
+          "categories": {
+            "kicking": {
+              "FG": "2/2",
+              "PCT": "100.0",
+              "LONG": "30",
+              "XP": "1/1",
+              "PTS": "7"
+            }
+          }
+        },
+        {
+          "week": 2,
+          "event_id": "401872943",
+          "categories": {
+            "kicking": {
+              "FG": "1/1",
+              "PCT": "100.0",
+              "LONG": "33",
+              "XP": "4/4",
+              "PTS": "7"
+            }
+          }
+        },
+        {
+          "week": 3,
+          "event_id": "401872955",
+          "categories": {
+            "kicking": {
+              "FG": "1/1",
+              "PCT": "100.0",
+              "LONG": "57",
+              "XP": "4/4",
+              "PTS": "7"
+            }
+          }
+        },
+        {
+          "week": 4,
+          "event_id": "401872977",
+          "categories": {
+            "kicking": {
+              "FG": "1/1",
+              "PCT": "100.0",
+              "LONG": "35",
+              "XP": "3/4",
+              "PTS": "6"
+            }
+          }
+        },
+        {
+          "week": 5,
+          "event_id": "401872992",
+          "categories": {
+            "kicking": {
+              "FG": "5/5",
+              "PCT": "100.0",
+              "LONG": "50",
+              "XP": "2/2",
+              "PTS": "17"
+            }
+          }
+        },
+        {
+          "week": 6,
+          "event_id": "401872995",
+          "categories": {
+            "kicking": {
+              "FG": "2/3",
+              "PCT": "66.7",
+              "LONG": "55",
+              "XP": "0/0",
+              "PTS": "6"
+            }
+          }
+        },
+        {
+          "week": 7,
+          "event_id": "401873022",
+          "categories": {
+            "kicking": {
+              "FG": "2/2",
+              "PCT": "100.0",
+              "LONG": "35",
+              "XP": "2/2",
+              "PTS": "8"
+            }
+          }
+        },
+        {
+          "week": 8,
+          "event_id": "401873036",
+          "categories": {
+            "kicking": {
+              "FG": "1/2",
+              "PCT": "50.0",
+              "LONG": "27",
+              "XP": "0/1",
+              "PTS": "3"
+            }
+          }
+        },
+        {
+          "week": 9,
+          "event_id": "401873048",
+          "categories": {
+            "kicking": {
+              "FG": "1/1",
+              "PCT": "100.0",
+              "LONG": "45",
+              "XP": "2/2",
+              "PTS": "5"
+            }
+          }
+        },
+        {
+          "week": 10,
+          "event_id": "401873062",
+          "categories": {
+            "kicking": {
+              "FG": "0/1",
+              "PCT": "0.0",
+              "LONG": "0",
+              "XP": "3/3",
+              "PTS": "3"
+            }
+          }
+        },
+        {
+          "week": 12,
+          "event_id": "401873091",
+          "categories": {
+            "kicking": {
+              "FG": "1/1",
+              "PCT": "100.0",
+              "LONG": "43",
+              "XP": "2/2",
+              "PTS": "5"
+            }
+          }
+        },
+        {
+          "week": 13,
+          "event_id": "401873108",
+          "categories": {
+            "kicking": {
+              "FG": "3/3",
+              "PCT": "100.0",
+              "LONG": "42",
+              "XP": "3/4",
+              "PTS": "12"
+            }
+          }
+        }
+      ],
+      "injury_records": [],
+      "missing_scoring_weeks": [
+        11
+      ],
+      "injury_absences_confirmed": null,
+      "games_missed_confirmed": null,
+      "2026_draft_pick": 148,
+      "expert_rankings": [],
+      "average_expert_rank": null,
+      "average_adp": null,
+      "2027_projection": null,
+      "overall_rank": 156,
+      "position_rank": 24,
+      "adp_value_gap": null
+    },
+    {
       "player_id": "16339",
       "name": "Brandon McManus",
       "position": "K",
@@ -43673,8 +44036,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 156,
-      "position_rank": 24,
+      "overall_rank": 157,
+      "position_rank": 25,
       "adp_value_gap": null
     },
     {
@@ -43864,210 +44227,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 157,
-      "position_rank": 50,
-      "adp_value_gap": null
-    },
-    {
-      "player_id": "2473037",
-      "name": "Jason Myers",
-      "position": "K",
-      "team_id": 26,
-      "draft_score": 2.129,
-      "sample_confidence": 1.0,
-      "recorded_weeks": 12,
-      "total_points": 92.0,
-      "average": 7.67,
-      "median": 7.0,
-      "floor": 6.0,
-      "ceiling": 8.0,
-      "standard_deviation": 5.1,
-      "weekly_points": {
-        "1": 7.0,
-        "2": 7.0,
-        "3": 9.0,
-        "4": 6.0,
-        "5": 23.0,
-        "6": 7.0,
-        "7": 8.0,
-        "8": 2.0,
-        "9": 6.0,
-        "10": 2.0,
-        "12": 6.0,
-        "13": 9.0
-      },
-      "boxscore_listed_weeks": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        12
-      ],
-      "boxscore_listed_games": 11,
-      "weekly_usage": [
-        {
-          "week": 1,
-          "event_id": "401872656",
-          "categories": {
-            "kicking": {
-              "FG": "2/2",
-              "PCT": "100.0",
-              "LONG": "30",
-              "XP": "1/1",
-              "PTS": "7"
-            }
-          }
-        },
-        {
-          "week": 2,
-          "event_id": "401872943",
-          "categories": {
-            "kicking": {
-              "FG": "1/1",
-              "PCT": "100.0",
-              "LONG": "33",
-              "XP": "4/4",
-              "PTS": "7"
-            }
-          }
-        },
-        {
-          "week": 3,
-          "event_id": "401872955",
-          "categories": {
-            "kicking": {
-              "FG": "1/1",
-              "PCT": "100.0",
-              "LONG": "57",
-              "XP": "4/4",
-              "PTS": "7"
-            }
-          }
-        },
-        {
-          "week": 4,
-          "event_id": "401872977",
-          "categories": {
-            "kicking": {
-              "FG": "1/1",
-              "PCT": "100.0",
-              "LONG": "35",
-              "XP": "3/4",
-              "PTS": "6"
-            }
-          }
-        },
-        {
-          "week": 5,
-          "event_id": "401872992",
-          "categories": {
-            "kicking": {
-              "FG": "5/5",
-              "PCT": "100.0",
-              "LONG": "50",
-              "XP": "2/2",
-              "PTS": "17"
-            }
-          }
-        },
-        {
-          "week": 6,
-          "event_id": "401872995",
-          "categories": {
-            "kicking": {
-              "FG": "2/3",
-              "PCT": "66.7",
-              "LONG": "55",
-              "XP": "0/0",
-              "PTS": "6"
-            }
-          }
-        },
-        {
-          "week": 7,
-          "event_id": "401873022",
-          "categories": {
-            "kicking": {
-              "FG": "2/2",
-              "PCT": "100.0",
-              "LONG": "35",
-              "XP": "2/2",
-              "PTS": "8"
-            }
-          }
-        },
-        {
-          "week": 8,
-          "event_id": "401873036",
-          "categories": {
-            "kicking": {
-              "FG": "1/2",
-              "PCT": "50.0",
-              "LONG": "27",
-              "XP": "0/1",
-              "PTS": "3"
-            }
-          }
-        },
-        {
-          "week": 9,
-          "event_id": "401873048",
-          "categories": {
-            "kicking": {
-              "FG": "1/1",
-              "PCT": "100.0",
-              "LONG": "45",
-              "XP": "2/2",
-              "PTS": "5"
-            }
-          }
-        },
-        {
-          "week": 10,
-          "event_id": "401873062",
-          "categories": {
-            "kicking": {
-              "FG": "0/1",
-              "PCT": "0.0",
-              "LONG": "0",
-              "XP": "3/3",
-              "PTS": "3"
-            }
-          }
-        },
-        {
-          "week": 12,
-          "event_id": "401873091",
-          "categories": {
-            "kicking": {
-              "FG": "1/1",
-              "PCT": "100.0",
-              "LONG": "43",
-              "XP": "2/2",
-              "PTS": "5"
-            }
-          }
-        }
-      ],
-      "injury_records": [],
-      "missing_scoring_weeks": [
-        11
-      ],
-      "injury_absences_confirmed": null,
-      "games_missed_confirmed": null,
-      "2026_draft_pick": 148,
-      "expert_rankings": [],
-      "average_expert_rank": null,
-      "average_adp": null,
-      "2027_projection": null,
       "overall_rank": 158,
-      "position_rank": 25,
+      "position_rank": 50,
       "adp_value_gap": null
     },
     {
@@ -45450,9 +45611,10 @@
         8,
         9,
         10,
-        12
+        12,
+        13
       ],
-      "boxscore_listed_games": 11,
+      "boxscore_listed_games": 12,
       "weekly_usage": [
         {
           "week": 1,
@@ -45605,6 +45767,20 @@
               "TD": "1",
               "LONG": "12",
               "TGTS": "5"
+            }
+          }
+        },
+        {
+          "week": 13,
+          "event_id": "401873108",
+          "categories": {
+            "receiving": {
+              "REC": "1",
+              "YDS": "12",
+              "AVG": "12.0",
+              "TD": "0",
+              "LONG": "12",
+              "TGTS": "1"
             }
           }
         }
@@ -50723,9 +50899,10 @@
         6,
         7,
         8,
-        12
+        12,
+        13
       ],
-      "boxscore_listed_games": 8,
+      "boxscore_listed_games": 9,
       "weekly_usage": [
         {
           "week": 1,
@@ -50910,6 +51087,29 @@
               "PD": "0",
               "QB HTS": "0",
               "TD": "0"
+            }
+          }
+        },
+        {
+          "week": 13,
+          "event_id": "401873108",
+          "categories": {
+            "passing": {
+              "C/ATT": "10/14",
+              "YDS": "137",
+              "AVG": "9.8",
+              "TD": "0",
+              "INT": "0",
+              "SACKS": "1-9",
+              "QBR": "78.2",
+              "RTG": "102.4"
+            },
+            "rushing": {
+              "CAR": "1",
+              "YDS": "8",
+              "AVG": "8.0",
+              "TD": "0",
+              "LONG": "8"
             }
           }
         }
@@ -56353,52 +56553,6 @@
       "adp_value_gap": null
     },
     {
-      "player_id": "-16019",
-      "name": "Giants D/ST",
-      "position": "D/ST",
-      "team_id": 19,
-      "draft_score": 0.718,
-      "sample_confidence": 1.0,
-      "recorded_weeks": 12,
-      "total_points": 68.0,
-      "average": 5.67,
-      "median": 4.5,
-      "floor": 1.0,
-      "ceiling": 6.0,
-      "standard_deviation": 4.9,
-      "weekly_points": {
-        "1": 4.0,
-        "2": -1.0,
-        "3": 9.0,
-        "4": 16.0,
-        "5": 4.0,
-        "6": 1.0,
-        "7": 3.0,
-        "9": 14.0,
-        "10": 5.0,
-        "11": 6.0,
-        "12": 6.0,
-        "13": 1.0
-      },
-      "boxscore_listed_weeks": [],
-      "boxscore_listed_games": 0,
-      "weekly_usage": [],
-      "injury_records": [],
-      "missing_scoring_weeks": [
-        8
-      ],
-      "injury_absences_confirmed": null,
-      "games_missed_confirmed": null,
-      "2026_draft_pick": null,
-      "expert_rankings": [],
-      "average_expert_rank": null,
-      "average_adp": null,
-      "2027_projection": null,
-      "overall_rank": 219,
-      "position_rank": 18,
-      "adp_value_gap": null
-    },
-    {
       "player_id": "4433970",
       "name": "J.J. McCarthy",
       "position": "QB",
@@ -56638,8 +56792,54 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 220,
+      "overall_rank": 219,
       "position_rank": 28,
+      "adp_value_gap": null
+    },
+    {
+      "player_id": "-16019",
+      "name": "Giants D/ST",
+      "position": "D/ST",
+      "team_id": 19,
+      "draft_score": 0.687,
+      "sample_confidence": 1.0,
+      "recorded_weeks": 12,
+      "total_points": 66.0,
+      "average": 5.5,
+      "median": 4.5,
+      "floor": 1.0,
+      "ceiling": 6.0,
+      "standard_deviation": 5.09,
+      "weekly_points": {
+        "1": 4.0,
+        "2": -1.0,
+        "3": 9.0,
+        "4": 16.0,
+        "5": 4.0,
+        "6": 1.0,
+        "7": 3.0,
+        "9": 14.0,
+        "10": 5.0,
+        "11": 6.0,
+        "12": 6.0,
+        "13": -1.0
+      },
+      "boxscore_listed_weeks": [],
+      "boxscore_listed_games": 0,
+      "weekly_usage": [],
+      "injury_records": [],
+      "missing_scoring_weeks": [
+        8
+      ],
+      "injury_absences_confirmed": null,
+      "games_missed_confirmed": null,
+      "2026_draft_pick": null,
+      "expert_rankings": [],
+      "average_expert_rank": null,
+      "average_adp": null,
+      "2027_projection": null,
+      "overall_rank": 220,
+      "position_rank": 18,
       "adp_value_gap": null
     },
     {
@@ -57231,6 +57431,215 @@
       "adp_value_gap": null
     },
     {
+      "player_id": "4599739",
+      "name": "Kendre Miller",
+      "position": "RB",
+      "team_id": 6,
+      "draft_score": 0.499,
+      "sample_confidence": 0.816,
+      "recorded_weeks": 8,
+      "total_points": 40.4,
+      "average": 5.05,
+      "median": 4.85,
+      "floor": 1.8,
+      "ceiling": 9.0,
+      "standard_deviation": 3.44,
+      "weekly_points": {
+        "1": 9.0,
+        "2": 0.0,
+        "3": 3.9,
+        "4": 1.9,
+        "5": 9.0,
+        "6": 9.0,
+        "7": 5.8,
+        "13": 1.8
+      },
+      "boxscore_listed_weeks": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        13
+      ],
+      "boxscore_listed_games": 7,
+      "weekly_usage": [
+        {
+          "week": 1,
+          "event_id": "401872923",
+          "categories": {
+            "rushing": {
+              "CAR": "9",
+              "YDS": "30",
+              "AVG": "3.3",
+              "TD": "1",
+              "LONG": "8"
+            },
+            "kickReturns": {
+              "NO": "1",
+              "YDS": "19",
+              "AVG": "19.0",
+              "LONG": "19",
+              "TD": "0"
+            }
+          }
+        },
+        {
+          "week": 3,
+          "event_id": "401872961",
+          "categories": {
+            "rushing": {
+              "CAR": "4",
+              "YDS": "14",
+              "AVG": "3.5",
+              "TD": "0",
+              "LONG": "5"
+            },
+            "receiving": {
+              "REC": "2",
+              "YDS": "5",
+              "AVG": "2.5",
+              "TD": "0",
+              "LONG": "4",
+              "TGTS": "3"
+            },
+            "fumbles": {
+              "FUM": "1",
+              "LOST": "0",
+              "REC": "0"
+            },
+            "kickReturns": {
+              "NO": "1",
+              "YDS": "18",
+              "AVG": "18.0",
+              "LONG": "18",
+              "TD": "0"
+            }
+          }
+        },
+        {
+          "week": 4,
+          "event_id": "401872979",
+          "categories": {
+            "rushing": {
+              "CAR": "6",
+              "YDS": "9",
+              "AVG": "1.5",
+              "TD": "0",
+              "LONG": "4"
+            },
+            "receiving": {
+              "REC": "2",
+              "YDS": "10",
+              "AVG": "5.0",
+              "TD": "0",
+              "LONG": "7",
+              "TGTS": "3"
+            },
+            "fumbles": {
+              "FUM": "1",
+              "LOST": "1",
+              "REC": "0"
+            }
+          }
+        },
+        {
+          "week": 5,
+          "event_id": "401872987",
+          "categories": {
+            "rushing": {
+              "CAR": "10",
+              "YDS": "30",
+              "AVG": "3.0",
+              "TD": "1",
+              "LONG": "9"
+            }
+          }
+        },
+        {
+          "week": 6,
+          "event_id": "401873000",
+          "categories": {
+            "rushing": {
+              "CAR": "20",
+              "YDS": "70",
+              "AVG": "3.5",
+              "TD": "0",
+              "LONG": "11"
+            },
+            "receiving": {
+              "REC": "2",
+              "YDS": "0",
+              "AVG": "0.0",
+              "TD": "0",
+              "LONG": "0",
+              "TGTS": "2"
+            }
+          }
+        },
+        {
+          "week": 7,
+          "event_id": "401873011",
+          "categories": {
+            "rushing": {
+              "CAR": "8",
+              "YDS": "6",
+              "AVG": "0.8",
+              "TD": "0",
+              "LONG": "3"
+            },
+            "receiving": {
+              "REC": "3",
+              "YDS": "22",
+              "AVG": "7.3",
+              "TD": "0",
+              "LONG": "13",
+              "TGTS": "5"
+            }
+          }
+        },
+        {
+          "week": 13,
+          "event_id": "401873108",
+          "categories": {
+            "rushing": {
+              "CAR": "7",
+              "YDS": "18",
+              "AVG": "2.6",
+              "TD": "0",
+              "LONG": "8"
+            },
+            "kickReturns": {
+              "NO": "2",
+              "YDS": "49",
+              "AVG": "24.5",
+              "LONG": "28",
+              "TD": "0"
+            }
+          }
+        }
+      ],
+      "injury_records": [],
+      "missing_scoring_weeks": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "injury_absences_confirmed": null,
+      "games_missed_confirmed": null,
+      "2026_draft_pick": null,
+      "expert_rankings": [],
+      "average_expert_rank": null,
+      "average_adp": null,
+      "2027_projection": null,
+      "overall_rank": 225,
+      "position_rank": 42,
+      "adp_value_gap": null
+    },
+    {
       "player_id": "-16017",
       "name": "Patriots D/ST",
       "position": "D/ST",
@@ -57272,7 +57681,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 225,
+      "overall_rank": 226,
       "position_rank": 20,
       "adp_value_gap": null
     },
@@ -57543,8 +57952,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 226,
-      "position_rank": 42,
+      "overall_rank": 227,
+      "position_rank": 43,
       "adp_value_gap": null
     },
     {
@@ -57783,7 +58192,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 227,
+      "overall_rank": 228,
       "position_rank": 35,
       "adp_value_gap": null
     },
@@ -58043,7 +58452,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 228,
+      "overall_rank": 229,
       "position_rank": 29,
       "adp_value_gap": null
     },
@@ -58241,7 +58650,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 229,
+      "overall_rank": 230,
       "position_rank": 67,
       "adp_value_gap": null
     },
@@ -58287,7 +58696,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 230,
+      "overall_rank": 231,
       "position_rank": 21,
       "adp_value_gap": null
     },
@@ -58333,7 +58742,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 231,
+      "overall_rank": 232,
       "position_rank": 22,
       "adp_value_gap": null
     },
@@ -58569,7 +58978,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 232,
+      "overall_rank": 233,
       "position_rank": 68,
       "adp_value_gap": null
     },
@@ -58615,562 +59024,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 233,
-      "position_rank": 23,
-      "adp_value_gap": null
-    },
-    {
-      "player_id": "3128429",
-      "name": "Courtland Sutton",
-      "position": "WR",
-      "team_id": 7,
-      "draft_score": 0.326,
-      "sample_confidence": 1.0,
-      "recorded_weeks": 12,
-      "total_points": 65.0,
-      "average": 5.42,
-      "median": 4.7,
-      "floor": 1.4,
-      "ceiling": 7.6,
-      "standard_deviation": 4.51,
-      "weekly_points": {
-        "1": 3.1,
-        "2": 5.5,
-        "3": 7.6,
-        "4": 1.4,
-        "5": 9.8,
-        "6": 3.9,
-        "7": 7.5,
-        "8": 9.3,
-        "9": 15.5,
-        "11": 0.0,
-        "12": 1.4,
-        "13": 0.0
-      },
-      "boxscore_listed_weeks": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        11,
-        12
-      ],
-      "boxscore_listed_games": 11,
-      "weekly_usage": [
-        {
-          "week": 1,
-          "event_id": "401872931",
-          "categories": {
-            "receiving": {
-              "REC": "2",
-              "YDS": "11",
-              "AVG": "5.5",
-              "TD": "0",
-              "LONG": "6",
-              "TGTS": "5"
-            },
-            "defensive": {
-              "TOT": "1",
-              "SOLO": "1",
-              "SACKS": "0",
-              "TFL": "0",
-              "PD": "0",
-              "QB HTS": "0",
-              "TD": "0"
-            }
-          }
-        },
-        {
-          "week": 2,
-          "event_id": "401872940",
-          "categories": {
-            "receiving": {
-              "REC": "3",
-              "YDS": "25",
-              "AVG": "8.3",
-              "TD": "0",
-              "LONG": "10",
-              "TGTS": "4"
-            }
-          }
-        },
-        {
-          "week": 3,
-          "event_id": "401872962",
-          "categories": {
-            "receiving": {
-              "REC": "3",
-              "YDS": "46",
-              "AVG": "15.3",
-              "TD": "0",
-              "LONG": "27",
-              "TGTS": "7"
-            }
-          }
-        },
-        {
-          "week": 4,
-          "event_id": "401872975",
-          "categories": {
-            "receiving": {
-              "REC": "1",
-              "YDS": "4",
-              "AVG": "4.0",
-              "TD": "0",
-              "LONG": "4",
-              "TGTS": "6"
-            }
-          }
-        },
-        {
-          "week": 5,
-          "event_id": "401872989",
-          "categories": {
-            "receiving": {
-              "REC": "2",
-              "YDS": "18",
-              "AVG": "9.0",
-              "TD": "1",
-              "LONG": "13",
-              "TGTS": "3"
-            }
-          }
-        },
-        {
-          "week": 6,
-          "event_id": "401872995",
-          "categories": {
-            "receiving": {
-              "REC": "2",
-              "YDS": "19",
-              "AVG": "9.5",
-              "TD": "0",
-              "LONG": "10",
-              "TGTS": "3"
-            }
-          }
-        },
-        {
-          "week": 7,
-          "event_id": "401873019",
-          "categories": {
-            "receiving": {
-              "REC": "3",
-              "YDS": "45",
-              "AVG": "15.0",
-              "TD": "0",
-              "LONG": "20",
-              "TGTS": "5"
-            }
-          }
-        },
-        {
-          "week": 8,
-          "event_id": "401873033",
-          "categories": {
-            "receiving": {
-              "REC": "4",
-              "YDS": "53",
-              "AVG": "13.3",
-              "TD": "0",
-              "LONG": "23",
-              "TGTS": "4"
-            }
-          }
-        },
-        {
-          "week": 9,
-          "event_id": "401873041",
-          "categories": {
-            "receiving": {
-              "REC": "5",
-              "YDS": "45",
-              "AVG": "9.0",
-              "TD": "1",
-              "LONG": "12",
-              "TGTS": "9"
-            }
-          }
-        },
-        {
-          "week": 11,
-          "event_id": "401873075",
-          "categories": {
-            "receiving": {
-              "REC": "0",
-              "YDS": "0",
-              "AVG": "0.0",
-              "TD": "0",
-              "LONG": "0",
-              "TGTS": "2"
-            }
-          }
-        },
-        {
-          "week": 12,
-          "event_id": "401873083",
-          "categories": {
-            "receiving": {
-              "REC": "1",
-              "YDS": "4",
-              "AVG": "4.0",
-              "TD": "0",
-              "LONG": "4",
-              "TGTS": "8"
-            }
-          }
-        }
-      ],
-      "injury_records": [],
-      "missing_scoring_weeks": [
-        10
-      ],
-      "injury_absences_confirmed": null,
-      "games_missed_confirmed": null,
-      "2026_draft_pick": 80,
-      "expert_rankings": [],
-      "average_expert_rank": null,
-      "average_adp": null,
-      "2027_projection": null,
       "overall_rank": 234,
-      "position_rank": 69,
-      "adp_value_gap": null
-    },
-    {
-      "player_id": "-16013",
-      "name": "Raiders D/ST",
-      "position": "D/ST",
-      "team_id": 13,
-      "draft_score": 0.32,
-      "sample_confidence": 1.0,
-      "recorded_weeks": 12,
-      "total_points": 53.0,
-      "average": 4.42,
-      "median": 3.5,
-      "floor": 0.0,
-      "ceiling": 8.0,
-      "standard_deviation": 5.79,
-      "weekly_points": {
-        "1": 14.0,
-        "2": 12.0,
-        "3": 11.0,
-        "4": 0.0,
-        "5": -6.0,
-        "6": 1.0,
-        "7": 1.0,
-        "8": 6.0,
-        "9": -1.0,
-        "10": 6.0,
-        "11": 1.0,
-        "12": 8.0
-      },
-      "boxscore_listed_weeks": [],
-      "boxscore_listed_games": 0,
-      "weekly_usage": [],
-      "injury_records": [],
-      "missing_scoring_weeks": [
-        13
-      ],
-      "injury_absences_confirmed": null,
-      "games_missed_confirmed": null,
-      "2026_draft_pick": null,
-      "expert_rankings": [],
-      "average_expert_rank": null,
-      "average_adp": null,
-      "2027_projection": null,
-      "overall_rank": 235,
-      "position_rank": 24,
-      "adp_value_gap": null
-    },
-    {
-      "player_id": "-16001",
-      "name": "Falcons D/ST",
-      "position": "D/ST",
-      "team_id": 1,
-      "draft_score": 0.294,
-      "sample_confidence": 1.0,
-      "recorded_weeks": 12,
-      "total_points": 42.0,
-      "average": 3.5,
-      "median": 4.0,
-      "floor": 1.0,
-      "ceiling": 6.0,
-      "standard_deviation": 4.13,
-      "weekly_points": {
-        "1": 7.0,
-        "2": 1.0,
-        "3": 6.0,
-        "4": 4.0,
-        "5": 10.0,
-        "6": 4.0,
-        "7": 7.0,
-        "8": 2.0,
-        "9": 0.0,
-        "10": -7.0,
-        "12": 4.0,
-        "13": 4.0
-      },
-      "boxscore_listed_weeks": [],
-      "boxscore_listed_games": 0,
-      "weekly_usage": [],
-      "injury_records": [],
-      "missing_scoring_weeks": [
-        11
-      ],
-      "injury_absences_confirmed": null,
-      "games_missed_confirmed": null,
-      "2026_draft_pick": null,
-      "expert_rankings": [],
-      "average_expert_rank": null,
-      "average_adp": null,
-      "2027_projection": null,
-      "overall_rank": 236,
-      "position_rank": 25,
-      "adp_value_gap": null
-    },
-    {
-      "player_id": "5220680",
-      "name": "Ted Hurst III",
-      "position": "WR",
-      "team_id": 27,
-      "draft_score": 0.293,
-      "sample_confidence": 1.0,
-      "recorded_weeks": 12,
-      "total_points": 69.7,
-      "average": 5.81,
-      "median": 5.2,
-      "floor": 0.0,
-      "ceiling": 7.0,
-      "standard_deviation": 6.14,
-      "weekly_points": {
-        "1": 6.6,
-        "2": 4.7,
-        "3": 11.0,
-        "4": 4.5,
-        "5": 0.0,
-        "6": 7.0,
-        "7": 0.0,
-        "8": 0.0,
-        "9": 0.0,
-        "11": 22.6,
-        "12": 7.6,
-        "13": 5.7
-      },
-      "boxscore_listed_weeks": [
-        1,
-        2,
-        3,
-        4,
-        6,
-        7,
-        8,
-        9,
-        11,
-        12,
-        13
-      ],
-      "boxscore_listed_games": 11,
-      "weekly_usage": [
-        {
-          "week": 1,
-          "event_id": "401872925",
-          "categories": {
-            "receiving": {
-              "REC": "3",
-              "YDS": "36",
-              "AVG": "12.0",
-              "TD": "0",
-              "LONG": "16",
-              "TGTS": "3"
-            }
-          }
-        },
-        {
-          "week": 2,
-          "event_id": "401872935",
-          "categories": {
-            "receiving": {
-              "REC": "2",
-              "YDS": "27",
-              "AVG": "13.5",
-              "TD": "0",
-              "LONG": "21",
-              "TGTS": "7"
-            },
-            "defensive": {
-              "TOT": "1",
-              "SOLO": "1",
-              "SACKS": "0",
-              "TFL": "0",
-              "PD": "0",
-              "QB HTS": "0",
-              "TD": "0"
-            }
-          }
-        },
-        {
-          "week": 3,
-          "event_id": "401872959",
-          "categories": {
-            "receiving": {
-              "REC": "1",
-              "YDS": "40",
-              "AVG": "40.0",
-              "TD": "1",
-              "LONG": "40",
-              "TGTS": "4"
-            },
-            "defensive": {
-              "TOT": "1",
-              "SOLO": "1",
-              "SACKS": "0",
-              "TFL": "0",
-              "PD": "0",
-              "QB HTS": "0",
-              "TD": "0"
-            }
-          }
-        },
-        {
-          "week": 4,
-          "event_id": "401872968",
-          "categories": {
-            "receiving": {
-              "REC": "2",
-              "YDS": "25",
-              "AVG": "12.5",
-              "TD": "0",
-              "LONG": "21",
-              "TGTS": "3"
-            }
-          }
-        },
-        {
-          "week": 6,
-          "event_id": "401873002",
-          "categories": {
-            "receiving": {
-              "REC": "3",
-              "YDS": "40",
-              "AVG": "13.3",
-              "TD": "0",
-              "LONG": "22",
-              "TGTS": "6"
-            }
-          }
-        },
-        {
-          "week": 7,
-          "event_id": "401873018",
-          "categories": {
-            "receiving": {
-              "REC": "0",
-              "YDS": "0",
-              "AVG": "0.0",
-              "TD": "0",
-              "LONG": "0",
-              "TGTS": "1"
-            }
-          }
-        },
-        {
-          "week": 8,
-          "event_id": "401873025",
-          "categories": {
-            "receiving": {
-              "REC": "0",
-              "YDS": "0",
-              "AVG": "0.0",
-              "TD": "0",
-              "LONG": "0",
-              "TGTS": "1"
-            }
-          }
-        },
-        {
-          "week": 9,
-          "event_id": "401873050",
-          "categories": {
-            "receiving": {
-              "REC": "0",
-              "YDS": "0",
-              "AVG": "0.0",
-              "TD": "0",
-              "LONG": "0",
-              "TGTS": "1"
-            }
-          }
-        },
-        {
-          "week": 11,
-          "event_id": "401873072",
-          "categories": {
-            "receiving": {
-              "REC": "5",
-              "YDS": "56",
-              "AVG": "11.2",
-              "TD": "2",
-              "LONG": "23",
-              "TGTS": "7"
-            }
-          }
-        },
-        {
-          "week": 12,
-          "event_id": "401873094",
-          "categories": {
-            "receiving": {
-              "REC": "3",
-              "YDS": "46",
-              "AVG": "15.3",
-              "TD": "0",
-              "LONG": "21",
-              "TGTS": "6"
-            },
-            "defensive": {
-              "TOT": "1",
-              "SOLO": "1",
-              "SACKS": "0",
-              "TFL": "0",
-              "PD": "0",
-              "QB HTS": "0",
-              "TD": "0"
-            }
-          }
-        },
-        {
-          "week": 13,
-          "event_id": "401873101",
-          "categories": {
-            "receiving": {
-              "REC": "2",
-              "YDS": "37",
-              "AVG": "18.5",
-              "TD": "0",
-              "LONG": "20",
-              "TGTS": "3"
-            }
-          }
-        }
-      ],
-      "injury_records": [],
-      "missing_scoring_weeks": [
-        10
-      ],
-      "injury_absences_confirmed": null,
-      "games_missed_confirmed": null,
-      "2026_draft_pick": null,
-      "expert_rankings": [],
-      "average_expert_rank": null,
-      "average_adp": null,
-      "2027_projection": null,
-      "overall_rank": 237,
-      "position_rank": 70,
+      "position_rank": 23,
       "adp_value_gap": null
     },
     {
@@ -59178,15 +59033,15 @@
       "name": "Emanuel Wilson",
       "position": "RB",
       "team_id": 26,
-      "draft_score": 0.279,
+      "draft_score": 0.346,
       "sample_confidence": 1.0,
       "recorded_weeks": 12,
-      "total_points": 85.4,
-      "average": 7.12,
+      "total_points": 86.0,
+      "average": 7.17,
       "median": 3.3,
       "floor": 0.0,
-      "ceiling": 10.6,
-      "standard_deviation": 8.48,
+      "ceiling": 11.2,
+      "standard_deviation": 8.51,
       "weekly_points": {
         "1": 0.3,
         "2": 9.2,
@@ -59199,7 +59054,7 @@
         "9": 0.0,
         "10": 0.0,
         "12": 0.0,
-        "13": 10.6
+        "13": 11.2
       },
       "boxscore_listed_weeks": [
         1,
@@ -59208,9 +59063,10 @@
         4,
         5,
         6,
-        7
+        7,
+        13
       ],
-      "boxscore_listed_games": 7,
+      "boxscore_listed_games": 8,
       "weekly_usage": [
         {
           "week": 1,
@@ -59351,6 +59207,27 @@
               "AVG": "4.2",
               "TD": "1",
               "LONG": "21"
+            },
+            "receiving": {
+              "REC": "1",
+              "YDS": "15",
+              "AVG": "15.0",
+              "TD": "0",
+              "LONG": "15",
+              "TGTS": "1"
+            }
+          }
+        },
+        {
+          "week": 13,
+          "event_id": "401873108",
+          "categories": {
+            "rushing": {
+              "CAR": "14",
+              "YDS": "87",
+              "AVG": "6.2",
+              "TD": "0",
+              "LONG": "31"
             },
             "receiving": {
               "REC": "1",
@@ -59616,8 +59493,562 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
+      "overall_rank": 235,
+      "position_rank": 44,
+      "adp_value_gap": null
+    },
+    {
+      "player_id": "3128429",
+      "name": "Courtland Sutton",
+      "position": "WR",
+      "team_id": 7,
+      "draft_score": 0.326,
+      "sample_confidence": 1.0,
+      "recorded_weeks": 12,
+      "total_points": 65.0,
+      "average": 5.42,
+      "median": 4.7,
+      "floor": 1.4,
+      "ceiling": 7.6,
+      "standard_deviation": 4.51,
+      "weekly_points": {
+        "1": 3.1,
+        "2": 5.5,
+        "3": 7.6,
+        "4": 1.4,
+        "5": 9.8,
+        "6": 3.9,
+        "7": 7.5,
+        "8": 9.3,
+        "9": 15.5,
+        "11": 0.0,
+        "12": 1.4,
+        "13": 0.0
+      },
+      "boxscore_listed_weeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12
+      ],
+      "boxscore_listed_games": 11,
+      "weekly_usage": [
+        {
+          "week": 1,
+          "event_id": "401872931",
+          "categories": {
+            "receiving": {
+              "REC": "2",
+              "YDS": "11",
+              "AVG": "5.5",
+              "TD": "0",
+              "LONG": "6",
+              "TGTS": "5"
+            },
+            "defensive": {
+              "TOT": "1",
+              "SOLO": "1",
+              "SACKS": "0",
+              "TFL": "0",
+              "PD": "0",
+              "QB HTS": "0",
+              "TD": "0"
+            }
+          }
+        },
+        {
+          "week": 2,
+          "event_id": "401872940",
+          "categories": {
+            "receiving": {
+              "REC": "3",
+              "YDS": "25",
+              "AVG": "8.3",
+              "TD": "0",
+              "LONG": "10",
+              "TGTS": "4"
+            }
+          }
+        },
+        {
+          "week": 3,
+          "event_id": "401872962",
+          "categories": {
+            "receiving": {
+              "REC": "3",
+              "YDS": "46",
+              "AVG": "15.3",
+              "TD": "0",
+              "LONG": "27",
+              "TGTS": "7"
+            }
+          }
+        },
+        {
+          "week": 4,
+          "event_id": "401872975",
+          "categories": {
+            "receiving": {
+              "REC": "1",
+              "YDS": "4",
+              "AVG": "4.0",
+              "TD": "0",
+              "LONG": "4",
+              "TGTS": "6"
+            }
+          }
+        },
+        {
+          "week": 5,
+          "event_id": "401872989",
+          "categories": {
+            "receiving": {
+              "REC": "2",
+              "YDS": "18",
+              "AVG": "9.0",
+              "TD": "1",
+              "LONG": "13",
+              "TGTS": "3"
+            }
+          }
+        },
+        {
+          "week": 6,
+          "event_id": "401872995",
+          "categories": {
+            "receiving": {
+              "REC": "2",
+              "YDS": "19",
+              "AVG": "9.5",
+              "TD": "0",
+              "LONG": "10",
+              "TGTS": "3"
+            }
+          }
+        },
+        {
+          "week": 7,
+          "event_id": "401873019",
+          "categories": {
+            "receiving": {
+              "REC": "3",
+              "YDS": "45",
+              "AVG": "15.0",
+              "TD": "0",
+              "LONG": "20",
+              "TGTS": "5"
+            }
+          }
+        },
+        {
+          "week": 8,
+          "event_id": "401873033",
+          "categories": {
+            "receiving": {
+              "REC": "4",
+              "YDS": "53",
+              "AVG": "13.3",
+              "TD": "0",
+              "LONG": "23",
+              "TGTS": "4"
+            }
+          }
+        },
+        {
+          "week": 9,
+          "event_id": "401873041",
+          "categories": {
+            "receiving": {
+              "REC": "5",
+              "YDS": "45",
+              "AVG": "9.0",
+              "TD": "1",
+              "LONG": "12",
+              "TGTS": "9"
+            }
+          }
+        },
+        {
+          "week": 11,
+          "event_id": "401873075",
+          "categories": {
+            "receiving": {
+              "REC": "0",
+              "YDS": "0",
+              "AVG": "0.0",
+              "TD": "0",
+              "LONG": "0",
+              "TGTS": "2"
+            }
+          }
+        },
+        {
+          "week": 12,
+          "event_id": "401873083",
+          "categories": {
+            "receiving": {
+              "REC": "1",
+              "YDS": "4",
+              "AVG": "4.0",
+              "TD": "0",
+              "LONG": "4",
+              "TGTS": "8"
+            }
+          }
+        }
+      ],
+      "injury_records": [],
+      "missing_scoring_weeks": [
+        10
+      ],
+      "injury_absences_confirmed": null,
+      "games_missed_confirmed": null,
+      "2026_draft_pick": 80,
+      "expert_rankings": [],
+      "average_expert_rank": null,
+      "average_adp": null,
+      "2027_projection": null,
+      "overall_rank": 236,
+      "position_rank": 69,
+      "adp_value_gap": null
+    },
+    {
+      "player_id": "-16013",
+      "name": "Raiders D/ST",
+      "position": "D/ST",
+      "team_id": 13,
+      "draft_score": 0.32,
+      "sample_confidence": 1.0,
+      "recorded_weeks": 12,
+      "total_points": 53.0,
+      "average": 4.42,
+      "median": 3.5,
+      "floor": 0.0,
+      "ceiling": 8.0,
+      "standard_deviation": 5.79,
+      "weekly_points": {
+        "1": 14.0,
+        "2": 12.0,
+        "3": 11.0,
+        "4": 0.0,
+        "5": -6.0,
+        "6": 1.0,
+        "7": 1.0,
+        "8": 6.0,
+        "9": -1.0,
+        "10": 6.0,
+        "11": 1.0,
+        "12": 8.0
+      },
+      "boxscore_listed_weeks": [],
+      "boxscore_listed_games": 0,
+      "weekly_usage": [],
+      "injury_records": [],
+      "missing_scoring_weeks": [
+        13
+      ],
+      "injury_absences_confirmed": null,
+      "games_missed_confirmed": null,
+      "2026_draft_pick": null,
+      "expert_rankings": [],
+      "average_expert_rank": null,
+      "average_adp": null,
+      "2027_projection": null,
+      "overall_rank": 237,
+      "position_rank": 24,
+      "adp_value_gap": null
+    },
+    {
+      "player_id": "-16001",
+      "name": "Falcons D/ST",
+      "position": "D/ST",
+      "team_id": 1,
+      "draft_score": 0.294,
+      "sample_confidence": 1.0,
+      "recorded_weeks": 12,
+      "total_points": 42.0,
+      "average": 3.5,
+      "median": 4.0,
+      "floor": 1.0,
+      "ceiling": 6.0,
+      "standard_deviation": 4.13,
+      "weekly_points": {
+        "1": 7.0,
+        "2": 1.0,
+        "3": 6.0,
+        "4": 4.0,
+        "5": 10.0,
+        "6": 4.0,
+        "7": 7.0,
+        "8": 2.0,
+        "9": 0.0,
+        "10": -7.0,
+        "12": 4.0,
+        "13": 4.0
+      },
+      "boxscore_listed_weeks": [],
+      "boxscore_listed_games": 0,
+      "weekly_usage": [],
+      "injury_records": [],
+      "missing_scoring_weeks": [
+        11
+      ],
+      "injury_absences_confirmed": null,
+      "games_missed_confirmed": null,
+      "2026_draft_pick": null,
+      "expert_rankings": [],
+      "average_expert_rank": null,
+      "average_adp": null,
+      "2027_projection": null,
       "overall_rank": 238,
-      "position_rank": 43,
+      "position_rank": 25,
+      "adp_value_gap": null
+    },
+    {
+      "player_id": "5220680",
+      "name": "Ted Hurst III",
+      "position": "WR",
+      "team_id": 27,
+      "draft_score": 0.293,
+      "sample_confidence": 1.0,
+      "recorded_weeks": 12,
+      "total_points": 69.7,
+      "average": 5.81,
+      "median": 5.2,
+      "floor": 0.0,
+      "ceiling": 7.0,
+      "standard_deviation": 6.14,
+      "weekly_points": {
+        "1": 6.6,
+        "2": 4.7,
+        "3": 11.0,
+        "4": 4.5,
+        "5": 0.0,
+        "6": 7.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "11": 22.6,
+        "12": 7.6,
+        "13": 5.7
+      },
+      "boxscore_listed_weeks": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13
+      ],
+      "boxscore_listed_games": 11,
+      "weekly_usage": [
+        {
+          "week": 1,
+          "event_id": "401872925",
+          "categories": {
+            "receiving": {
+              "REC": "3",
+              "YDS": "36",
+              "AVG": "12.0",
+              "TD": "0",
+              "LONG": "16",
+              "TGTS": "3"
+            }
+          }
+        },
+        {
+          "week": 2,
+          "event_id": "401872935",
+          "categories": {
+            "receiving": {
+              "REC": "2",
+              "YDS": "27",
+              "AVG": "13.5",
+              "TD": "0",
+              "LONG": "21",
+              "TGTS": "7"
+            },
+            "defensive": {
+              "TOT": "1",
+              "SOLO": "1",
+              "SACKS": "0",
+              "TFL": "0",
+              "PD": "0",
+              "QB HTS": "0",
+              "TD": "0"
+            }
+          }
+        },
+        {
+          "week": 3,
+          "event_id": "401872959",
+          "categories": {
+            "receiving": {
+              "REC": "1",
+              "YDS": "40",
+              "AVG": "40.0",
+              "TD": "1",
+              "LONG": "40",
+              "TGTS": "4"
+            },
+            "defensive": {
+              "TOT": "1",
+              "SOLO": "1",
+              "SACKS": "0",
+              "TFL": "0",
+              "PD": "0",
+              "QB HTS": "0",
+              "TD": "0"
+            }
+          }
+        },
+        {
+          "week": 4,
+          "event_id": "401872968",
+          "categories": {
+            "receiving": {
+              "REC": "2",
+              "YDS": "25",
+              "AVG": "12.5",
+              "TD": "0",
+              "LONG": "21",
+              "TGTS": "3"
+            }
+          }
+        },
+        {
+          "week": 6,
+          "event_id": "401873002",
+          "categories": {
+            "receiving": {
+              "REC": "3",
+              "YDS": "40",
+              "AVG": "13.3",
+              "TD": "0",
+              "LONG": "22",
+              "TGTS": "6"
+            }
+          }
+        },
+        {
+          "week": 7,
+          "event_id": "401873018",
+          "categories": {
+            "receiving": {
+              "REC": "0",
+              "YDS": "0",
+              "AVG": "0.0",
+              "TD": "0",
+              "LONG": "0",
+              "TGTS": "1"
+            }
+          }
+        },
+        {
+          "week": 8,
+          "event_id": "401873025",
+          "categories": {
+            "receiving": {
+              "REC": "0",
+              "YDS": "0",
+              "AVG": "0.0",
+              "TD": "0",
+              "LONG": "0",
+              "TGTS": "1"
+            }
+          }
+        },
+        {
+          "week": 9,
+          "event_id": "401873050",
+          "categories": {
+            "receiving": {
+              "REC": "0",
+              "YDS": "0",
+              "AVG": "0.0",
+              "TD": "0",
+              "LONG": "0",
+              "TGTS": "1"
+            }
+          }
+        },
+        {
+          "week": 11,
+          "event_id": "401873072",
+          "categories": {
+            "receiving": {
+              "REC": "5",
+              "YDS": "56",
+              "AVG": "11.2",
+              "TD": "2",
+              "LONG": "23",
+              "TGTS": "7"
+            }
+          }
+        },
+        {
+          "week": 12,
+          "event_id": "401873094",
+          "categories": {
+            "receiving": {
+              "REC": "3",
+              "YDS": "46",
+              "AVG": "15.3",
+              "TD": "0",
+              "LONG": "21",
+              "TGTS": "6"
+            },
+            "defensive": {
+              "TOT": "1",
+              "SOLO": "1",
+              "SACKS": "0",
+              "TFL": "0",
+              "PD": "0",
+              "QB HTS": "0",
+              "TD": "0"
+            }
+          }
+        },
+        {
+          "week": 13,
+          "event_id": "401873101",
+          "categories": {
+            "receiving": {
+              "REC": "2",
+              "YDS": "37",
+              "AVG": "18.5",
+              "TD": "0",
+              "LONG": "20",
+              "TGTS": "3"
+            }
+          }
+        }
+      ],
+      "injury_records": [],
+      "missing_scoring_weeks": [
+        10
+      ],
+      "injury_absences_confirmed": null,
+      "games_missed_confirmed": null,
+      "2026_draft_pick": null,
+      "expert_rankings": [],
+      "average_expert_rank": null,
+      "average_adp": null,
+      "2027_projection": null,
+      "overall_rank": 239,
+      "position_rank": 70,
       "adp_value_gap": null
     },
     {
@@ -59662,7 +60093,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 239,
+      "overall_rank": 240,
       "position_rank": 26,
       "adp_value_gap": null
     },
@@ -60053,7 +60484,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 240,
+      "overall_rank": 241,
       "position_rank": 71,
       "adp_value_gap": null
     },
@@ -60099,8 +60530,330 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 241,
+      "overall_rank": 242,
       "position_rank": 27,
+      "adp_value_gap": null
+    },
+    {
+      "player_id": "4360967",
+      "name": "Brevyn Spann-Ford",
+      "position": "TE",
+      "team_id": 6,
+      "draft_score": 0.231,
+      "sample_confidence": 1.0,
+      "recorded_weeks": 13,
+      "total_points": 47.2,
+      "average": 3.63,
+      "median": 3.4,
+      "floor": 2.5,
+      "ceiling": 4.6,
+      "standard_deviation": 2.68,
+      "weekly_points": {
+        "1": 3.4,
+        "2": 0.0,
+        "3": 2.9,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 7.5,
+        "7": 3.1,
+        "8": 7.1,
+        "9": 4.0,
+        "10": 3.6,
+        "11": 8.5,
+        "12": 2.5,
+        "13": 4.6
+      },
+      "boxscore_listed_weeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "boxscore_listed_games": 13,
+      "weekly_usage": [
+        {
+          "week": 1,
+          "event_id": "401872930",
+          "categories": {
+            "receiving": {
+              "REC": "2",
+              "YDS": "14",
+              "AVG": "7.0",
+              "TD": "0",
+              "LONG": "8",
+              "TGTS": "2"
+            },
+            "defensive": {
+              "TOT": "1",
+              "SOLO": "0",
+              "SACKS": "0",
+              "TFL": "0",
+              "PD": "0",
+              "QB HTS": "0",
+              "TD": "0"
+            }
+          }
+        },
+        {
+          "week": 2,
+          "event_id": "401872944",
+          "categories": {
+            "defensive": {
+              "TOT": "3",
+              "SOLO": "2",
+              "SACKS": "0",
+              "TFL": "0",
+              "PD": "0",
+              "QB HTS": "0",
+              "TD": "0"
+            }
+          }
+        },
+        {
+          "week": 3,
+          "event_id": "401872960",
+          "categories": {
+            "receiving": {
+              "REC": "1",
+              "YDS": "19",
+              "AVG": "19.0",
+              "TD": "0",
+              "LONG": "19",
+              "TGTS": "1"
+            },
+            "defensive": {
+              "TOT": "2",
+              "SOLO": "0",
+              "SACKS": "0",
+              "TFL": "0",
+              "PD": "0",
+              "QB HTS": "0",
+              "TD": "0"
+            }
+          }
+        },
+        {
+          "week": 4,
+          "event_id": "401872967",
+          "categories": {
+            "receiving": {
+              "REC": "0",
+              "YDS": "0",
+              "AVG": "0.0",
+              "TD": "0",
+              "LONG": "0",
+              "TGTS": "1"
+            },
+            "defensive": {
+              "TOT": "3",
+              "SOLO": "0",
+              "SACKS": "0",
+              "TFL": "0",
+              "PD": "0",
+              "QB HTS": "0",
+              "TD": "0"
+            }
+          }
+        },
+        {
+          "week": 5,
+          "event_id": "401872980",
+          "categories": {
+            "receiving": {
+              "REC": "0",
+              "YDS": "0",
+              "AVG": "0.0",
+              "TD": "0",
+              "LONG": "0",
+              "TGTS": "2"
+            },
+            "defensive": {
+              "TOT": "1",
+              "SOLO": "0",
+              "SACKS": "0",
+              "TFL": "0",
+              "PD": "0",
+              "QB HTS": "0",
+              "TD": "0"
+            }
+          }
+        },
+        {
+          "week": 6,
+          "event_id": "401873007",
+          "categories": {
+            "receiving": {
+              "REC": "4",
+              "YDS": "35",
+              "AVG": "8.8",
+              "TD": "0",
+              "LONG": "13",
+              "TGTS": "5"
+            }
+          }
+        },
+        {
+          "week": 7,
+          "event_id": "401873009",
+          "categories": {
+            "receiving": {
+              "REC": "2",
+              "YDS": "11",
+              "AVG": "5.5",
+              "TD": "0",
+              "LONG": "6",
+              "TGTS": "2"
+            },
+            "defensive": {
+              "TOT": "1",
+              "SOLO": "0",
+              "SACKS": "0",
+              "TFL": "0",
+              "PD": "0",
+              "QB HTS": "0",
+              "TD": "0"
+            }
+          }
+        },
+        {
+          "week": 8,
+          "event_id": "401873024",
+          "categories": {
+            "receiving": {
+              "REC": "4",
+              "YDS": "31",
+              "AVG": "7.8",
+              "TD": "0",
+              "LONG": "17",
+              "TGTS": "5"
+            },
+            "defensive": {
+              "TOT": "1",
+              "SOLO": "0",
+              "SACKS": "0",
+              "TFL": "0",
+              "PD": "0",
+              "QB HTS": "0",
+              "TD": "0"
+            }
+          }
+        },
+        {
+          "week": 9,
+          "event_id": "401873040",
+          "categories": {
+            "receiving": {
+              "REC": "2",
+              "YDS": "20",
+              "AVG": "10.0",
+              "TD": "0",
+              "LONG": "16",
+              "TGTS": "3"
+            },
+            "defensive": {
+              "TOT": "1",
+              "SOLO": "1",
+              "SACKS": "0",
+              "TFL": "0",
+              "PD": "0",
+              "QB HTS": "0",
+              "TD": "0"
+            }
+          }
+        },
+        {
+          "week": 10,
+          "event_id": "401873063",
+          "categories": {
+            "receiving": {
+              "REC": "1",
+              "YDS": "26",
+              "AVG": "26.0",
+              "TD": "0",
+              "LONG": "26",
+              "TGTS": "3"
+            }
+          }
+        },
+        {
+          "week": 11,
+          "event_id": "401873073",
+          "categories": {
+            "receiving": {
+              "REC": "2",
+              "YDS": "5",
+              "AVG": "2.5",
+              "TD": "1",
+              "LONG": "3",
+              "TGTS": "2"
+            }
+          }
+        },
+        {
+          "week": 12,
+          "event_id": "401873080",
+          "categories": {
+            "receiving": {
+              "REC": "1",
+              "YDS": "15",
+              "AVG": "15.0",
+              "TD": "0",
+              "LONG": "15",
+              "TGTS": "1"
+            }
+          }
+        },
+        {
+          "week": 13,
+          "event_id": "401873108",
+          "categories": {
+            "rushing": {
+              "CAR": "1",
+              "YDS": "1",
+              "AVG": "1.0",
+              "TD": "0",
+              "LONG": "1"
+            },
+            "receiving": {
+              "REC": "2",
+              "YDS": "25",
+              "AVG": "12.5",
+              "TD": "0",
+              "LONG": "14",
+              "TGTS": "3"
+            },
+            "defensive": {
+              "TOT": "1",
+              "SOLO": "1",
+              "SACKS": "0",
+              "TFL": "0",
+              "PD": "0",
+              "QB HTS": "0",
+              "TD": "0"
+            }
+          }
+        }
+      ],
+      "injury_records": [],
+      "missing_scoring_weeks": [],
+      "injury_absences_confirmed": null,
+      "games_missed_confirmed": null,
+      "2026_draft_pick": null,
+      "expert_rankings": [],
+      "average_expert_rank": null,
+      "average_adp": null,
+      "2027_projection": null,
+      "overall_rank": 243,
+      "position_rank": 36,
       "adp_value_gap": null
     },
     {
@@ -60326,8 +61079,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 242,
-      "position_rank": 36,
+      "overall_rank": 244,
+      "position_rank": 37,
       "adp_value_gap": null
     },
     {
@@ -60552,196 +61305,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 243,
+      "overall_rank": 245,
       "position_rank": 72,
-      "adp_value_gap": null
-    },
-    {
-      "player_id": "4599739",
-      "name": "Kendre Miller",
-      "position": "RB",
-      "team_id": 6,
-      "draft_score": 0.175,
-      "sample_confidence": 0.816,
-      "recorded_weeks": 8,
-      "total_points": 39.0,
-      "average": 4.88,
-      "median": 4.85,
-      "floor": 0.4,
-      "ceiling": 9.0,
-      "standard_deviation": 3.63,
-      "weekly_points": {
-        "1": 9.0,
-        "2": 0.0,
-        "3": 3.9,
-        "4": 1.9,
-        "5": 9.0,
-        "6": 9.0,
-        "7": 5.8,
-        "13": 0.4
-      },
-      "boxscore_listed_weeks": [
-        1,
-        3,
-        4,
-        5,
-        6,
-        7
-      ],
-      "boxscore_listed_games": 6,
-      "weekly_usage": [
-        {
-          "week": 1,
-          "event_id": "401872923",
-          "categories": {
-            "rushing": {
-              "CAR": "9",
-              "YDS": "30",
-              "AVG": "3.3",
-              "TD": "1",
-              "LONG": "8"
-            },
-            "kickReturns": {
-              "NO": "1",
-              "YDS": "19",
-              "AVG": "19.0",
-              "LONG": "19",
-              "TD": "0"
-            }
-          }
-        },
-        {
-          "week": 3,
-          "event_id": "401872961",
-          "categories": {
-            "rushing": {
-              "CAR": "4",
-              "YDS": "14",
-              "AVG": "3.5",
-              "TD": "0",
-              "LONG": "5"
-            },
-            "receiving": {
-              "REC": "2",
-              "YDS": "5",
-              "AVG": "2.5",
-              "TD": "0",
-              "LONG": "4",
-              "TGTS": "3"
-            },
-            "fumbles": {
-              "FUM": "1",
-              "LOST": "0",
-              "REC": "0"
-            },
-            "kickReturns": {
-              "NO": "1",
-              "YDS": "18",
-              "AVG": "18.0",
-              "LONG": "18",
-              "TD": "0"
-            }
-          }
-        },
-        {
-          "week": 4,
-          "event_id": "401872979",
-          "categories": {
-            "rushing": {
-              "CAR": "6",
-              "YDS": "9",
-              "AVG": "1.5",
-              "TD": "0",
-              "LONG": "4"
-            },
-            "receiving": {
-              "REC": "2",
-              "YDS": "10",
-              "AVG": "5.0",
-              "TD": "0",
-              "LONG": "7",
-              "TGTS": "3"
-            },
-            "fumbles": {
-              "FUM": "1",
-              "LOST": "1",
-              "REC": "0"
-            }
-          }
-        },
-        {
-          "week": 5,
-          "event_id": "401872987",
-          "categories": {
-            "rushing": {
-              "CAR": "10",
-              "YDS": "30",
-              "AVG": "3.0",
-              "TD": "1",
-              "LONG": "9"
-            }
-          }
-        },
-        {
-          "week": 6,
-          "event_id": "401873000",
-          "categories": {
-            "rushing": {
-              "CAR": "20",
-              "YDS": "70",
-              "AVG": "3.5",
-              "TD": "0",
-              "LONG": "11"
-            },
-            "receiving": {
-              "REC": "2",
-              "YDS": "0",
-              "AVG": "0.0",
-              "TD": "0",
-              "LONG": "0",
-              "TGTS": "2"
-            }
-          }
-        },
-        {
-          "week": 7,
-          "event_id": "401873011",
-          "categories": {
-            "rushing": {
-              "CAR": "8",
-              "YDS": "6",
-              "AVG": "0.8",
-              "TD": "0",
-              "LONG": "3"
-            },
-            "receiving": {
-              "REC": "3",
-              "YDS": "22",
-              "AVG": "7.3",
-              "TD": "0",
-              "LONG": "13",
-              "TGTS": "5"
-            }
-          }
-        }
-      ],
-      "injury_records": [],
-      "missing_scoring_weeks": [
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "injury_absences_confirmed": null,
-      "games_missed_confirmed": null,
-      "2026_draft_pick": null,
-      "expert_rankings": [],
-      "average_expert_rank": null,
-      "average_adp": null,
-      "2027_projection": null,
-      "overall_rank": 244,
-      "position_rank": 44,
       "adp_value_gap": null
     },
     {
@@ -60887,7 +61452,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 245,
+      "overall_rank": 246,
       "position_rank": 73,
       "adp_value_gap": null
     },
@@ -61095,7 +61660,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 246,
+      "overall_rank": 247,
       "position_rank": 45,
       "adp_value_gap": null
     },
@@ -61510,7 +62075,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 247,
+      "overall_rank": 248,
       "position_rank": 46,
       "adp_value_gap": null
     },
@@ -61556,7 +62121,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 248,
+      "overall_rank": 249,
       "position_rank": 28,
       "adp_value_gap": null
     },
@@ -61774,297 +62339,6 @@
       "injury_absences_confirmed": null,
       "games_missed_confirmed": null,
       "2026_draft_pick": 190,
-      "expert_rankings": [],
-      "average_expert_rank": null,
-      "average_adp": null,
-      "2027_projection": null,
-      "overall_rank": 249,
-      "position_rank": 37,
-      "adp_value_gap": null
-    },
-    {
-      "player_id": "4360967",
-      "name": "Brevyn Spann-Ford",
-      "position": "TE",
-      "team_id": 6,
-      "draft_score": 0.027,
-      "sample_confidence": 1.0,
-      "recorded_weeks": 13,
-      "total_points": 45.1,
-      "average": 3.47,
-      "median": 3.1,
-      "floor": 2.5,
-      "ceiling": 4.0,
-      "standard_deviation": 2.68,
-      "weekly_points": {
-        "1": 3.4,
-        "2": 0.0,
-        "3": 2.9,
-        "4": 0.0,
-        "5": 0.0,
-        "6": 7.5,
-        "7": 3.1,
-        "8": 7.1,
-        "9": 4.0,
-        "10": 3.6,
-        "11": 8.5,
-        "12": 2.5,
-        "13": 2.5
-      },
-      "boxscore_listed_weeks": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "boxscore_listed_games": 12,
-      "weekly_usage": [
-        {
-          "week": 1,
-          "event_id": "401872930",
-          "categories": {
-            "receiving": {
-              "REC": "2",
-              "YDS": "14",
-              "AVG": "7.0",
-              "TD": "0",
-              "LONG": "8",
-              "TGTS": "2"
-            },
-            "defensive": {
-              "TOT": "1",
-              "SOLO": "0",
-              "SACKS": "0",
-              "TFL": "0",
-              "PD": "0",
-              "QB HTS": "0",
-              "TD": "0"
-            }
-          }
-        },
-        {
-          "week": 2,
-          "event_id": "401872944",
-          "categories": {
-            "defensive": {
-              "TOT": "3",
-              "SOLO": "2",
-              "SACKS": "0",
-              "TFL": "0",
-              "PD": "0",
-              "QB HTS": "0",
-              "TD": "0"
-            }
-          }
-        },
-        {
-          "week": 3,
-          "event_id": "401872960",
-          "categories": {
-            "receiving": {
-              "REC": "1",
-              "YDS": "19",
-              "AVG": "19.0",
-              "TD": "0",
-              "LONG": "19",
-              "TGTS": "1"
-            },
-            "defensive": {
-              "TOT": "2",
-              "SOLO": "0",
-              "SACKS": "0",
-              "TFL": "0",
-              "PD": "0",
-              "QB HTS": "0",
-              "TD": "0"
-            }
-          }
-        },
-        {
-          "week": 4,
-          "event_id": "401872967",
-          "categories": {
-            "receiving": {
-              "REC": "0",
-              "YDS": "0",
-              "AVG": "0.0",
-              "TD": "0",
-              "LONG": "0",
-              "TGTS": "1"
-            },
-            "defensive": {
-              "TOT": "3",
-              "SOLO": "0",
-              "SACKS": "0",
-              "TFL": "0",
-              "PD": "0",
-              "QB HTS": "0",
-              "TD": "0"
-            }
-          }
-        },
-        {
-          "week": 5,
-          "event_id": "401872980",
-          "categories": {
-            "receiving": {
-              "REC": "0",
-              "YDS": "0",
-              "AVG": "0.0",
-              "TD": "0",
-              "LONG": "0",
-              "TGTS": "2"
-            },
-            "defensive": {
-              "TOT": "1",
-              "SOLO": "0",
-              "SACKS": "0",
-              "TFL": "0",
-              "PD": "0",
-              "QB HTS": "0",
-              "TD": "0"
-            }
-          }
-        },
-        {
-          "week": 6,
-          "event_id": "401873007",
-          "categories": {
-            "receiving": {
-              "REC": "4",
-              "YDS": "35",
-              "AVG": "8.8",
-              "TD": "0",
-              "LONG": "13",
-              "TGTS": "5"
-            }
-          }
-        },
-        {
-          "week": 7,
-          "event_id": "401873009",
-          "categories": {
-            "receiving": {
-              "REC": "2",
-              "YDS": "11",
-              "AVG": "5.5",
-              "TD": "0",
-              "LONG": "6",
-              "TGTS": "2"
-            },
-            "defensive": {
-              "TOT": "1",
-              "SOLO": "0",
-              "SACKS": "0",
-              "TFL": "0",
-              "PD": "0",
-              "QB HTS": "0",
-              "TD": "0"
-            }
-          }
-        },
-        {
-          "week": 8,
-          "event_id": "401873024",
-          "categories": {
-            "receiving": {
-              "REC": "4",
-              "YDS": "31",
-              "AVG": "7.8",
-              "TD": "0",
-              "LONG": "17",
-              "TGTS": "5"
-            },
-            "defensive": {
-              "TOT": "1",
-              "SOLO": "0",
-              "SACKS": "0",
-              "TFL": "0",
-              "PD": "0",
-              "QB HTS": "0",
-              "TD": "0"
-            }
-          }
-        },
-        {
-          "week": 9,
-          "event_id": "401873040",
-          "categories": {
-            "receiving": {
-              "REC": "2",
-              "YDS": "20",
-              "AVG": "10.0",
-              "TD": "0",
-              "LONG": "16",
-              "TGTS": "3"
-            },
-            "defensive": {
-              "TOT": "1",
-              "SOLO": "1",
-              "SACKS": "0",
-              "TFL": "0",
-              "PD": "0",
-              "QB HTS": "0",
-              "TD": "0"
-            }
-          }
-        },
-        {
-          "week": 10,
-          "event_id": "401873063",
-          "categories": {
-            "receiving": {
-              "REC": "1",
-              "YDS": "26",
-              "AVG": "26.0",
-              "TD": "0",
-              "LONG": "26",
-              "TGTS": "3"
-            }
-          }
-        },
-        {
-          "week": 11,
-          "event_id": "401873073",
-          "categories": {
-            "receiving": {
-              "REC": "2",
-              "YDS": "5",
-              "AVG": "2.5",
-              "TD": "1",
-              "LONG": "3",
-              "TGTS": "2"
-            }
-          }
-        },
-        {
-          "week": 12,
-          "event_id": "401873080",
-          "categories": {
-            "receiving": {
-              "REC": "1",
-              "YDS": "15",
-              "AVG": "15.0",
-              "TD": "0",
-              "LONG": "15",
-              "TGTS": "1"
-            }
-          }
-        }
-      ],
-      "injury_records": [],
-      "missing_scoring_weeks": [],
-      "injury_absences_confirmed": null,
-      "games_missed_confirmed": null,
-      "2026_draft_pick": null,
       "expert_rankings": [],
       "average_expert_rank": null,
       "average_adp": null,
@@ -62457,51 +62731,6 @@
       "adp_value_gap": null
     },
     {
-      "player_id": "-16022",
-      "name": "Cardinals D/ST",
-      "position": "D/ST",
-      "team_id": 22,
-      "draft_score": -0.064,
-      "sample_confidence": 1.0,
-      "recorded_weeks": 13,
-      "total_points": 41.0,
-      "average": 3.15,
-      "median": 3.0,
-      "floor": -1.0,
-      "ceiling": 7.0,
-      "standard_deviation": 5.02,
-      "weekly_points": {
-        "1": 12.0,
-        "2": 1.0,
-        "3": -4.0,
-        "4": 9.0,
-        "5": -3.0,
-        "6": 7.0,
-        "7": -1.0,
-        "8": 5.0,
-        "9": 3.0,
-        "10": 0.0,
-        "11": -3.0,
-        "12": 7.0,
-        "13": 8.0
-      },
-      "boxscore_listed_weeks": [],
-      "boxscore_listed_games": 0,
-      "weekly_usage": [],
-      "injury_records": [],
-      "missing_scoring_weeks": [],
-      "injury_absences_confirmed": null,
-      "games_missed_confirmed": null,
-      "2026_draft_pick": null,
-      "expert_rankings": [],
-      "average_expert_rank": null,
-      "average_adp": null,
-      "2027_projection": null,
-      "overall_rank": 252,
-      "position_rank": 29,
-      "adp_value_gap": null
-    },
-    {
       "player_id": "4241985",
       "name": "J.K. Dobbins",
       "position": "RB",
@@ -62730,8 +62959,53 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 253,
+      "overall_rank": 252,
       "position_rank": 48,
+      "adp_value_gap": null
+    },
+    {
+      "player_id": "-16022",
+      "name": "Cardinals D/ST",
+      "position": "D/ST",
+      "team_id": 22,
+      "draft_score": -0.083,
+      "sample_confidence": 1.0,
+      "recorded_weeks": 13,
+      "total_points": 39.0,
+      "average": 3.0,
+      "median": 3.0,
+      "floor": -1.0,
+      "ceiling": 7.0,
+      "standard_deviation": 4.9,
+      "weekly_points": {
+        "1": 12.0,
+        "2": 1.0,
+        "3": -4.0,
+        "4": 9.0,
+        "5": -3.0,
+        "6": 7.0,
+        "7": -1.0,
+        "8": 5.0,
+        "9": 3.0,
+        "10": 0.0,
+        "11": -3.0,
+        "12": 7.0,
+        "13": 6.0
+      },
+      "boxscore_listed_weeks": [],
+      "boxscore_listed_games": 0,
+      "weekly_usage": [],
+      "injury_records": [],
+      "missing_scoring_weeks": [],
+      "injury_absences_confirmed": null,
+      "games_missed_confirmed": null,
+      "2026_draft_pick": null,
+      "expert_rankings": [],
+      "average_expert_rank": null,
+      "average_adp": null,
+      "2027_projection": null,
+      "overall_rank": 253,
+      "position_rank": 29,
       "adp_value_gap": null
     },
     {
@@ -65166,6 +65440,28 @@
           },
           "source": "ESPN game injury data",
           "event_id": "401873080"
+        },
+        {
+          "player_id": "4242355",
+          "name": "Jake Ferguson",
+          "week": 13,
+          "team_id": "6",
+          "status": "Out",
+          "type": "out",
+          "details": {
+            "fantasyStatus": {
+              "description": "QUESTIONABLE",
+              "abbreviation": "QUESTIONABLE",
+              "displayDescription": "Questionable"
+            },
+            "type": "Knee",
+            "location": "Leg",
+            "detail": "Not Specified",
+            "side": "Not Specified",
+            "returnDate": "2026-12-20"
+          },
+          "source": "ESPN game injury data",
+          "event_id": "401873108"
         }
       ],
       "missing_scoring_weeks": [],
@@ -67373,51 +67669,6 @@
       "adp_value_gap": null
     },
     {
-      "player_id": "-16006",
-      "name": "Cowboys D/ST",
-      "position": "D/ST",
-      "team_id": 6,
-      "draft_score": -0.429,
-      "sample_confidence": 1.0,
-      "recorded_weeks": 13,
-      "total_points": 21.0,
-      "average": 1.62,
-      "median": 2.0,
-      "floor": 0.0,
-      "ceiling": 4.0,
-      "standard_deviation": 3.79,
-      "weekly_points": {
-        "1": 2.0,
-        "2": 1.0,
-        "3": -2.0,
-        "4": 0.0,
-        "5": -2.0,
-        "6": 5.0,
-        "7": 4.0,
-        "8": 3.0,
-        "9": 8.0,
-        "10": -7.0,
-        "11": 6.0,
-        "12": 3.0,
-        "13": 0.0
-      },
-      "boxscore_listed_weeks": [],
-      "boxscore_listed_games": 0,
-      "weekly_usage": [],
-      "injury_records": [],
-      "missing_scoring_weeks": [],
-      "injury_absences_confirmed": null,
-      "games_missed_confirmed": null,
-      "2026_draft_pick": null,
-      "expert_rankings": [],
-      "average_expert_rank": null,
-      "average_adp": null,
-      "2027_projection": null,
-      "overall_rank": 273,
-      "position_rank": 31,
-      "adp_value_gap": null
-    },
-    {
       "player_id": "4426553",
       "name": "Davis Allen",
       "position": "TE",
@@ -67642,7 +67893,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 274,
+      "overall_rank": 273,
       "position_rank": 44,
       "adp_value_gap": null
     },
@@ -67914,7 +68165,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 275,
+      "overall_rank": 274,
       "position_rank": 80,
       "adp_value_gap": null
     },
@@ -67953,6 +68204,51 @@
       "missing_scoring_weeks": [
         9
       ],
+      "injury_absences_confirmed": null,
+      "games_missed_confirmed": null,
+      "2026_draft_pick": null,
+      "expert_rankings": [],
+      "average_expert_rank": null,
+      "average_adp": null,
+      "2027_projection": null,
+      "overall_rank": 275,
+      "position_rank": 31,
+      "adp_value_gap": null
+    },
+    {
+      "player_id": "-16006",
+      "name": "Cowboys D/ST",
+      "position": "D/ST",
+      "team_id": 6,
+      "draft_score": -0.601,
+      "sample_confidence": 1.0,
+      "recorded_weeks": 13,
+      "total_points": 19.0,
+      "average": 1.46,
+      "median": 2.0,
+      "floor": -2.0,
+      "ceiling": 4.0,
+      "standard_deviation": 3.9,
+      "weekly_points": {
+        "1": 2.0,
+        "2": 1.0,
+        "3": -2.0,
+        "4": 0.0,
+        "5": -2.0,
+        "6": 5.0,
+        "7": 4.0,
+        "8": 3.0,
+        "9": 8.0,
+        "10": -7.0,
+        "11": 6.0,
+        "12": 3.0,
+        "13": -2.0
+      },
+      "boxscore_listed_weeks": [],
+      "boxscore_listed_games": 0,
+      "weekly_usage": [],
+      "injury_records": [],
+      "missing_scoring_weeks": [],
       "injury_absences_confirmed": null,
       "games_missed_confirmed": null,
       "2026_draft_pick": null,
@@ -74767,7 +75063,30 @@
           }
         }
       ],
-      "injury_records": [],
+      "injury_records": [
+        {
+          "player_id": "4685512",
+          "name": "Jadarian Price",
+          "week": 13,
+          "team_id": "26",
+          "status": "Out",
+          "type": "out",
+          "details": {
+            "fantasyStatus": {
+              "description": "OUT",
+              "abbreviation": "OUT",
+              "displayDescription": "Out"
+            },
+            "type": "Knee - ACL",
+            "location": "Leg",
+            "detail": "Surgery",
+            "side": "Not Specified",
+            "returnDate": "2027-02-15"
+          },
+          "source": "ESPN game injury data",
+          "event_id": "401873108"
+        }
+      ],
       "missing_scoring_weeks": [
         11
       ],
@@ -75571,9 +75890,10 @@
         6,
         7,
         10,
-        12
+        12,
+        13
       ],
-      "boxscore_listed_games": 9,
+      "boxscore_listed_games": 10,
       "weekly_usage": [
         {
           "week": 1,
@@ -75850,6 +76170,34 @@
               "YDS": "45",
               "AVG": "11.3",
               "LONG": "20",
+              "TD": "0"
+            }
+          }
+        },
+        {
+          "week": 13,
+          "event_id": "401873108",
+          "categories": {
+            "receiving": {
+              "REC": "2",
+              "YDS": "22",
+              "AVG": "11.0",
+              "TD": "0",
+              "LONG": "19",
+              "TGTS": "3"
+            },
+            "kickReturns": {
+              "NO": "1",
+              "YDS": "68",
+              "AVG": "68.0",
+              "LONG": "68",
+              "TD": "0"
+            },
+            "puntReturns": {
+              "NO": "1",
+              "YDS": "12",
+              "AVG": "12.0",
+              "LONG": "12",
               "TD": "0"
             }
           }
@@ -76254,9 +76602,10 @@
         8,
         9,
         10,
-        12
+        12,
+        13
       ],
-      "boxscore_listed_games": 4,
+      "boxscore_listed_games": 5,
       "weekly_usage": [
         {
           "week": 8,
@@ -76331,6 +76680,32 @@
               "TD": "0",
               "LONG": "6",
               "TGTS": "3"
+            }
+          }
+        },
+        {
+          "week": 13,
+          "event_id": "401873108",
+          "categories": {
+            "rushing": {
+              "CAR": "23",
+              "YDS": "111",
+              "AVG": "4.8",
+              "TD": "2",
+              "LONG": "34"
+            },
+            "receiving": {
+              "REC": "2",
+              "YDS": "14",
+              "AVG": "7.0",
+              "TD": "0",
+              "LONG": "20",
+              "TGTS": "2"
+            },
+            "fumbles": {
+              "FUM": "1",
+              "LOST": "0",
+              "REC": "0"
             }
           }
         }
@@ -88775,9 +89150,10 @@
         3,
         5,
         10,
-        11
+        11,
+        13
       ],
-      "boxscore_listed_games": 5,
+      "boxscore_listed_games": 6,
       "weekly_usage": [
         {
           "week": 1,
@@ -88863,6 +89239,20 @@
               "AVG": "6.0",
               "TD": "0",
               "LONG": "6",
+              "TGTS": "1"
+            }
+          }
+        },
+        {
+          "week": 13,
+          "event_id": "401873108",
+          "categories": {
+            "receiving": {
+              "REC": "1",
+              "YDS": "19",
+              "AVG": "19.0",
+              "TD": "0",
+              "LONG": "19",
               "TGTS": "1"
             }
           }
@@ -92080,7 +92470,30 @@
           }
         }
       ],
-      "injury_records": [],
+      "injury_records": [
+        {
+          "player_id": "3924327",
+          "name": "Drew Lock",
+          "week": 13,
+          "team_id": "26",
+          "status": "Injured Reserve",
+          "type": "Injured Reserve",
+          "details": {
+            "fantasyStatus": {
+              "description": "IR",
+              "abbreviation": "IR",
+              "displayDescription": "IR"
+            },
+            "type": "Elbow",
+            "location": "Arm",
+            "detail": "Surgery",
+            "side": "Right",
+            "returnDate": "2027-02-15"
+          },
+          "source": "ESPN game injury data",
+          "event_id": "401873108"
+        }
+      ],
       "missing_scoring_weeks": [
         11
       ],
@@ -94383,7 +94796,30 @@
           }
         }
       ],
-      "injury_records": [],
+      "injury_records": [
+        {
+          "player_id": "3676833",
+          "name": "KaVontae Turpin",
+          "week": 13,
+          "team_id": "6",
+          "status": "Out",
+          "type": "out",
+          "details": {
+            "fantasyStatus": {
+              "description": "QUESTIONABLE",
+              "abbreviation": "QUESTIONABLE",
+              "displayDescription": "Questionable"
+            },
+            "type": "Toe",
+            "location": "Leg",
+            "detail": "Not Specified",
+            "side": "Left",
+            "returnDate": "2026-12-20"
+          },
+          "source": "ESPN game injury data",
+          "event_id": "401873108"
+        }
+      ],
       "missing_scoring_weeks": [],
       "injury_absences_confirmed": null,
       "games_missed_confirmed": null,
@@ -112848,9 +113284,23 @@
         "12": 0.0,
         "13": 0.0
       },
-      "boxscore_listed_weeks": [],
-      "boxscore_listed_games": 0,
-      "weekly_usage": [],
+      "boxscore_listed_weeks": [
+        13
+      ],
+      "boxscore_listed_games": 1,
+      "weekly_usage": [
+        {
+          "week": 13,
+          "event_id": "401873108",
+          "categories": {
+            "fumbles": {
+              "FUM": "0",
+              "LOST": "0",
+              "REC": "1"
+            }
+          }
+        }
+      ],
       "injury_records": [],
       "missing_scoring_weeks": [
         11
@@ -115468,9 +115918,10 @@
         8,
         10,
         11,
-        12
+        12,
+        13
       ],
-      "boxscore_listed_games": 10,
+      "boxscore_listed_games": 11,
       "weekly_usage": [
         {
           "week": 1,
@@ -115650,6 +116101,19 @@
               "TD": "0",
               "LONG": "3",
               "TGTS": "1"
+            }
+          }
+        },
+        {
+          "week": 13,
+          "event_id": "401873108",
+          "categories": {
+            "rushing": {
+              "CAR": "1",
+              "YDS": "4",
+              "AVG": "4.0",
+              "TD": "0",
+              "LONG": "4"
             }
           }
         }
@@ -117372,6 +117836,28 @@
           },
           "source": "ESPN game injury data",
           "event_id": "401873073"
+        },
+        {
+          "player_id": "4426485",
+          "name": "Jonathan Mingo",
+          "week": 13,
+          "team_id": "6",
+          "status": "Out",
+          "type": "out",
+          "details": {
+            "fantasyStatus": {
+              "description": "QUESTIONABLE",
+              "abbreviation": "QUESTIONABLE",
+              "displayDescription": "Questionable"
+            },
+            "type": "Ankle",
+            "location": "Leg",
+            "detail": "Not Specified",
+            "side": "Not Specified",
+            "returnDate": "2026-12-20"
+          },
+          "source": "ESPN game injury data",
+          "event_id": "401873108"
         }
       ],
       "missing_scoring_weeks": [],
@@ -117596,9 +118082,10 @@
         5,
         6,
         7,
-        8
+        8,
+        13
       ],
-      "boxscore_listed_games": 6,
+      "boxscore_listed_games": 7,
       "weekly_usage": [
         {
           "week": 1,
@@ -117698,6 +118185,21 @@
             "defensive": {
               "TOT": "1",
               "SOLO": "0",
+              "SACKS": "0",
+              "TFL": "0",
+              "PD": "0",
+              "QB HTS": "0",
+              "TD": "0"
+            }
+          }
+        },
+        {
+          "week": 13,
+          "event_id": "401873108",
+          "categories": {
+            "defensive": {
+              "TOT": "2",
+              "SOLO": "2",
               "SACKS": "0",
               "TFL": "0",
               "PD": "0",
@@ -121614,9 +122116,10 @@
       "boxscore_listed_weeks": [
         5,
         6,
-        7
+        7,
+        13
       ],
-      "boxscore_listed_games": 3,
+      "boxscore_listed_games": 4,
       "weekly_usage": [
         {
           "week": 5,
@@ -121671,6 +122174,27 @@
               "AVG": "1.6",
               "TD": "0",
               "LONG": "11"
+            }
+          }
+        },
+        {
+          "week": 13,
+          "event_id": "401873108",
+          "categories": {
+            "receiving": {
+              "REC": "1",
+              "YDS": "8",
+              "AVG": "8.0",
+              "TD": "0",
+              "LONG": "8",
+              "TGTS": "1"
+            },
+            "kickReturns": {
+              "NO": "2",
+              "YDS": "28",
+              "AVG": "14.0",
+              "LONG": "16",
+              "TD": "0"
             }
           }
         }
@@ -123768,9 +124292,10 @@
       "boxscore_listed_weeks": [
         9,
         10,
-        12
+        12,
+        13
       ],
-      "boxscore_listed_games": 3,
+      "boxscore_listed_games": 4,
       "weekly_usage": [
         {
           "week": 9,
@@ -123814,6 +124339,27 @@
               "TD": "0",
               "LONG": "19",
               "TGTS": "1"
+            }
+          }
+        },
+        {
+          "week": 13,
+          "event_id": "401873108",
+          "categories": {
+            "receiving": {
+              "REC": "0",
+              "YDS": "0",
+              "AVG": "0.0",
+              "TD": "0",
+              "LONG": "0",
+              "TGTS": "1"
+            },
+            "kickReturns": {
+              "NO": "5",
+              "YDS": "122",
+              "AVG": "24.4",
+              "LONG": "32",
+              "TD": "0"
             }
           }
         }
@@ -137921,6 +138467,70 @@
       "adp_value_gap": null
     },
     {
+      "player_id": "4426875",
+      "name": "Sam Howell",
+      "position": "QB",
+      "team_id": 6,
+      "draft_score": -5.473,
+      "sample_confidence": 1.0,
+      "recorded_weeks": 13,
+      "total_points": 0.8,
+      "average": 0.06,
+      "median": 0.0,
+      "floor": 0.0,
+      "ceiling": 0.0,
+      "standard_deviation": 0.21,
+      "weekly_points": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0,
+        "13": 0.8
+      },
+      "boxscore_listed_weeks": [
+        13
+      ],
+      "boxscore_listed_games": 1,
+      "weekly_usage": [
+        {
+          "week": 13,
+          "event_id": "401873108",
+          "categories": {
+            "passing": {
+              "C/ATT": "2/3",
+              "YDS": "20",
+              "AVG": "6.7",
+              "TD": "0",
+              "INT": "0",
+              "SACKS": "0-0",
+              "QBR": "95.4",
+              "RTG": "85.4"
+            }
+          }
+        }
+      ],
+      "injury_records": [],
+      "missing_scoring_weeks": [],
+      "injury_absences_confirmed": null,
+      "games_missed_confirmed": null,
+      "2026_draft_pick": null,
+      "expert_rankings": [],
+      "average_expert_rank": null,
+      "average_adp": null,
+      "2027_projection": null,
+      "overall_rank": 747,
+      "position_rank": 65,
+      "adp_value_gap": null
+    },
+    {
       "player_id": "4241479",
       "name": "Tua Tagovailoa",
       "position": "QB",
@@ -137981,8 +138591,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 747,
-      "position_rank": 65,
+      "overall_rank": 748,
+      "position_rank": 66,
       "adp_value_gap": null
     },
     {
@@ -138057,8 +138667,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 748,
-      "position_rank": 66,
+      "overall_rank": 749,
+      "position_rank": 67,
       "adp_value_gap": null
     },
     {
@@ -138129,8 +138739,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 749,
-      "position_rank": 67,
+      "overall_rank": 750,
+      "position_rank": 68,
       "adp_value_gap": null
     },
     {
@@ -138194,8 +138804,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 750,
-      "position_rank": 68,
+      "overall_rank": 751,
+      "position_rank": 69,
       "adp_value_gap": null
     },
     {
@@ -138256,8 +138866,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 751,
-      "position_rank": 69,
+      "overall_rank": 752,
+      "position_rank": 70,
       "adp_value_gap": null
     },
     {
@@ -138318,8 +138928,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 752,
-      "position_rank": 70,
+      "overall_rank": 753,
+      "position_rank": 71,
       "adp_value_gap": null
     },
     {
@@ -138424,8 +139034,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 753,
-      "position_rank": 71,
+      "overall_rank": 754,
+      "position_rank": 72,
       "adp_value_gap": null
     },
     {
@@ -138503,8 +139113,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 754,
-      "position_rank": 72,
+      "overall_rank": 755,
+      "position_rank": 73,
       "adp_value_gap": null
     },
     {
@@ -138607,8 +139217,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 755,
-      "position_rank": 73,
+      "overall_rank": 756,
+      "position_rank": 74,
       "adp_value_gap": null
     },
     {
@@ -138679,8 +139289,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 756,
-      "position_rank": 74,
+      "overall_rank": 757,
+      "position_rank": 75,
       "adp_value_gap": null
     },
     {
@@ -138751,8 +139361,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 757,
-      "position_rank": 75,
+      "overall_rank": 758,
+      "position_rank": 76,
       "adp_value_gap": null
     },
     {
@@ -139093,8 +139703,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 758,
-      "position_rank": 76,
+      "overall_rank": 759,
+      "position_rank": 77,
       "adp_value_gap": null
     },
     {
@@ -139139,8 +139749,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 759,
-      "position_rank": 77,
+      "overall_rank": 760,
+      "position_rank": 78,
       "adp_value_gap": null
     },
     {
@@ -139185,8 +139795,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 760,
-      "position_rank": 78,
+      "overall_rank": 761,
+      "position_rank": 79,
       "adp_value_gap": null
     },
     {
@@ -139231,8 +139841,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 761,
-      "position_rank": 79,
+      "overall_rank": 762,
+      "position_rank": 80,
       "adp_value_gap": null
     },
     {
@@ -139277,8 +139887,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 762,
-      "position_rank": 80,
+      "overall_rank": 763,
+      "position_rank": 81,
       "adp_value_gap": null
     },
     {
@@ -139323,8 +139933,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 763,
-      "position_rank": 81,
+      "overall_rank": 764,
+      "position_rank": 82,
       "adp_value_gap": null
     },
     {
@@ -139436,8 +140046,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 764,
-      "position_rank": 82,
+      "overall_rank": 765,
+      "position_rank": 83,
       "adp_value_gap": null
     },
     {
@@ -139505,8 +140115,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 765,
-      "position_rank": 83,
+      "overall_rank": 766,
+      "position_rank": 84,
       "adp_value_gap": null
     },
     {
@@ -139551,8 +140161,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 766,
-      "position_rank": 84,
+      "overall_rank": 767,
+      "position_rank": 85,
       "adp_value_gap": null
     },
     {
@@ -139620,8 +140230,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 767,
-      "position_rank": 85,
+      "overall_rank": 768,
+      "position_rank": 86,
       "adp_value_gap": null
     },
     {
@@ -139733,8 +140343,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 768,
-      "position_rank": 86,
+      "overall_rank": 769,
+      "position_rank": 87,
       "adp_value_gap": null
     },
     {
@@ -139779,8 +140389,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 769,
-      "position_rank": 87,
+      "overall_rank": 770,
+      "position_rank": 88,
       "adp_value_gap": null
     },
     {
@@ -139825,8 +140435,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 770,
-      "position_rank": 88,
+      "overall_rank": 771,
+      "position_rank": 89,
       "adp_value_gap": null
     },
     {
@@ -139871,8 +140481,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 771,
-      "position_rank": 89,
+      "overall_rank": 772,
+      "position_rank": 90,
       "adp_value_gap": null
     },
     {
@@ -140160,8 +140770,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 772,
-      "position_rank": 90,
+      "overall_rank": 773,
+      "position_rank": 91,
       "adp_value_gap": null
     },
     {
@@ -140206,8 +140816,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 773,
-      "position_rank": 91,
+      "overall_rank": 774,
+      "position_rank": 92,
       "adp_value_gap": null
     },
     {
@@ -140252,8 +140862,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 774,
-      "position_rank": 92,
+      "overall_rank": 775,
+      "position_rank": 93,
       "adp_value_gap": null
     },
     {
@@ -140291,51 +140901,6 @@
       "missing_scoring_weeks": [
         8
       ],
-      "injury_absences_confirmed": null,
-      "games_missed_confirmed": null,
-      "2026_draft_pick": null,
-      "expert_rankings": [],
-      "average_expert_rank": null,
-      "average_adp": null,
-      "2027_projection": null,
-      "overall_rank": 775,
-      "position_rank": 93,
-      "adp_value_gap": null
-    },
-    {
-      "player_id": "4426875",
-      "name": "Sam Howell",
-      "position": "QB",
-      "team_id": 6,
-      "draft_score": -5.67,
-      "sample_confidence": 1.0,
-      "recorded_weeks": 13,
-      "total_points": 0.0,
-      "average": 0.0,
-      "median": 0.0,
-      "floor": 0.0,
-      "ceiling": 0.0,
-      "standard_deviation": 0.0,
-      "weekly_points": {
-        "1": 0.0,
-        "2": 0.0,
-        "3": 0.0,
-        "4": 0.0,
-        "5": 0.0,
-        "6": 0.0,
-        "7": 0.0,
-        "8": 0.0,
-        "9": 0.0,
-        "10": 0.0,
-        "11": 0.0,
-        "12": 0.0,
-        "13": 0.0
-      },
-      "boxscore_listed_weeks": [],
-      "boxscore_listed_games": 0,
-      "weekly_usage": [],
-      "injury_records": [],
-      "missing_scoring_weeks": [],
       "injury_absences_confirmed": null,
       "games_missed_confirmed": null,
       "2026_draft_pick": null,

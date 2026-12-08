@@ -1,6 +1,6 @@
 {
   "season": "2026",
-  "updated_at_utc": "2026-12-08T03:41:09.613357+00:00",
+  "updated_at_utc": "2026-12-08T15:40:26.454706+00:00",
   "status": "requires_independent_verification",
   "note": "Missing fantasy scoring records are not proof of injury, inactivity, or a missed NFL game.",
   "players": [
@@ -1503,6 +1503,19 @@
       "review_priority": "normal"
     },
     {
+      "player_id": -16026,
+      "name": "Seahawks D/ST",
+      "position": "D/ST",
+      "recorded_weeks": 12,
+      "missing_scoring_weeks": [
+        11
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
       "player_id": 3046439,
       "name": "Hunter Henry",
       "position": "TE",
@@ -1561,19 +1574,6 @@
       "recorded_weeks": 12,
       "missing_scoring_weeks": [
         5
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": -16026,
-      "name": "Seahawks D/ST",
-      "position": "D/ST",
-      "recorded_weeks": 12,
-      "missing_scoring_weeks": [
-        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1789,6 +1789,19 @@
       "review_priority": "normal"
     },
     {
+      "player_id": 2473037,
+      "name": "Jason Myers",
+      "position": "K",
+      "recorded_weeks": 12,
+      "missing_scoring_weeks": [
+        11
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
       "player_id": 2985659,
       "name": "Wil Lutz",
       "position": "K",
@@ -1945,19 +1958,6 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 2473037,
-      "name": "Jason Myers",
-      "position": "K",
-      "recorded_weeks": 12,
-      "missing_scoring_weeks": [
-        11
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
       "player_id": 4433970,
       "name": "J.J. McCarthy",
       "position": "QB",
@@ -2077,12 +2077,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4685261,
-      "name": "Germie Bernard",
-      "position": "WR",
+      "player_id": 4887558,
+      "name": "Emanuel Wilson",
+      "position": "RB",
       "recorded_weeks": 12,
       "missing_scoring_weeks": [
-        9
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2090,12 +2090,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4887558,
-      "name": "Emanuel Wilson",
-      "position": "RB",
+      "player_id": 4685261,
+      "name": "Germie Bernard",
+      "position": "WR",
       "recorded_weeks": 12,
       "missing_scoring_weeks": [
-        11
+        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2714,19 +2714,6 @@
       "review_priority": "normal"
     },
     {
-      "player_id": -16019,
-      "name": "Giants D/ST",
-      "position": "D/ST",
-      "recorded_weeks": 12,
-      "missing_scoring_weeks": [
-        8
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
       "player_id": -16004,
       "name": "Bengals D/ST",
       "position": "D/ST",
@@ -2798,6 +2785,19 @@
     {
       "player_id": -16034,
       "name": "Texans D/ST",
+      "position": "D/ST",
+      "recorded_weeks": 12,
+      "missing_scoring_weeks": [
+        8
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": -16019,
+      "name": "Giants D/ST",
       "position": "D/ST",
       "recorded_weeks": 12,
       "missing_scoring_weeks": [
@@ -3848,19 +3848,6 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4430656,
-      "name": "Myles Price",
-      "position": "WR",
-      "recorded_weeks": 12,
-      "missing_scoring_weeks": [
-        6
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
       "player_id": 4599739,
       "name": "Kendre Miller",
       "position": "RB",
@@ -3871,6 +3858,19 @@
         10,
         11,
         12
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4430656,
+      "name": "Myles Price",
+      "position": "WR",
+      "recorded_weeks": 12,
+      "missing_scoring_weeks": [
+        6
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
