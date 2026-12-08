@@ -913,6 +913,43 @@
     {
       "bidAmount": 0,
       "executionType": "EXECUTE",
+      "id": "65879199-8572-4d2a-85f7-483d38997fc7",
+      "isActingAsTeamOwner": false,
+      "isLeagueManager": false,
+      "isPending": false,
+      "items": [
+        {
+          "fromLineupSlotId": 20,
+          "fromTeamId": 0,
+          "isKeeper": false,
+          "overallPickNumber": 0,
+          "playerId": -16021,
+          "toLineupSlotId": 16,
+          "toTeamId": 0,
+          "type": "LINEUP"
+        },
+        {
+          "fromLineupSlotId": 16,
+          "fromTeamId": 0,
+          "isKeeper": false,
+          "overallPickNumber": 0,
+          "playerId": -16019,
+          "toLineupSlotId": 20,
+          "toTeamId": 0,
+          "type": "LINEUP"
+        }
+      ],
+      "memberId": "{926F67AE-FEC3-4D8E-ABE8-B244555FE241}",
+      "proposedDate": 1796667599588,
+      "rating": 0,
+      "scoringPeriodId": 14,
+      "status": "EXECUTED",
+      "teamId": 5,
+      "type": "FUTURE_ROSTER"
+    },
+    {
+      "bidAmount": 0,
+      "executionType": "EXECUTE",
       "id": "71c8016e-acf4-47a6-87ca-e48ca53dd3bd",
       "isActingAsTeamOwner": false,
       "isLeagueManager": false,
@@ -1267,6 +1304,43 @@
     {
       "bidAmount": 0,
       "executionType": "EXECUTE",
+      "id": "a704777a-b128-4e51-b187-bdaf290583ad",
+      "isActingAsTeamOwner": false,
+      "isLeagueManager": false,
+      "isPending": false,
+      "items": [
+        {
+          "fromLineupSlotId": 20,
+          "fromTeamId": 0,
+          "isKeeper": false,
+          "overallPickNumber": 0,
+          "playerId": 4431299,
+          "toLineupSlotId": 23,
+          "toTeamId": 0,
+          "type": "LINEUP"
+        },
+        {
+          "fromLineupSlotId": 23,
+          "fromTeamId": 0,
+          "isKeeper": false,
+          "overallPickNumber": 0,
+          "playerId": 4688813,
+          "toLineupSlotId": 20,
+          "toTeamId": 0,
+          "type": "LINEUP"
+        }
+      ],
+      "memberId": "{926F67AE-FEC3-4D8E-ABE8-B244555FE241}",
+      "proposedDate": 1796667634008,
+      "rating": 0,
+      "scoringPeriodId": 14,
+      "status": "EXECUTED",
+      "teamId": 5,
+      "type": "FUTURE_ROSTER"
+    },
+    {
+      "bidAmount": 0,
+      "executionType": "EXECUTE",
       "id": "f7b3385c-62f1-46f5-a294-9bec820f2130",
       "isActingAsTeamOwner": false,
       "isLeagueManager": false,
@@ -1300,6 +1374,33 @@
       "status": "EXECUTED",
       "teamId": 8,
       "type": "ROSTER"
+    },
+    {
+      "bidAmount": 0,
+      "executionType": "EXECUTE",
+      "id": "4edf87c8-8d9d-4406-8eac-a269fbb07cd2",
+      "isActingAsTeamOwner": false,
+      "isLeagueManager": false,
+      "isPending": false,
+      "items": [
+        {
+          "fromLineupSlotId": 20,
+          "fromTeamId": 0,
+          "isKeeper": false,
+          "overallPickNumber": 0,
+          "playerId": 4361050,
+          "toLineupSlotId": 6,
+          "toTeamId": 0,
+          "type": "LINEUP"
+        }
+      ],
+      "memberId": "{926F67AE-FEC3-4D8E-ABE8-B244555FE241}",
+      "proposedDate": 1796688893921,
+      "rating": 0,
+      "scoringPeriodId": 15,
+      "status": "EXECUTED",
+      "teamId": 5,
+      "type": "FUTURE_ROSTER"
     },
     {
       "bidAmount": 0,
@@ -2534,6 +2635,43 @@
     {
       "bidAmount": 0,
       "executionType": "EXECUTE",
+      "id": "a380408e-6871-4642-b8ec-ebe6a7a1ea4f",
+      "isActingAsTeamOwner": false,
+      "isLeagueManager": false,
+      "isPending": false,
+      "items": [
+        {
+          "fromLineupSlotId": 20,
+          "fromTeamId": 0,
+          "isKeeper": false,
+          "overallPickNumber": 0,
+          "playerId": 4688813,
+          "toLineupSlotId": 4,
+          "toTeamId": 0,
+          "type": "LINEUP"
+        },
+        {
+          "fromLineupSlotId": 4,
+          "fromTeamId": 0,
+          "isKeeper": false,
+          "overallPickNumber": 0,
+          "playerId": 16737,
+          "toLineupSlotId": 20,
+          "toTeamId": 0,
+          "type": "LINEUP"
+        }
+      ],
+      "memberId": "{926F67AE-FEC3-4D8E-ABE8-B244555FE241}",
+      "proposedDate": 1796697105025,
+      "rating": 0,
+      "scoringPeriodId": 14,
+      "status": "EXECUTED",
+      "teamId": 5,
+      "type": "FUTURE_ROSTER"
+    },
+    {
+      "bidAmount": 0,
+      "executionType": "EXECUTE",
       "id": "3d8d2727-0b8e-4af8-b89e-8dd4432dd968",
       "isActingAsTeamOwner": false,
       "isLeagueManager": false,
@@ -3214,6 +3352,33 @@
       "status": "EXECUTED",
       "teamId": 7,
       "type": "WAIVER"
+    },
+    {
+      "bidAmount": 0,
+      "executionType": "EXECUTE",
+      "id": "5a0af6d9-8aba-48de-9539-217bdc9b5786",
+      "isActingAsTeamOwner": false,
+      "isLeagueManager": false,
+      "isPending": false,
+      "items": [
+        {
+          "fromLineupSlotId": 20,
+          "fromTeamId": 0,
+          "isKeeper": false,
+          "overallPickNumber": 0,
+          "playerId": -16016,
+          "toLineupSlotId": 16,
+          "toTeamId": 0,
+          "type": "LINEUP"
+        }
+      ],
+      "memberId": "{6BBD4090-20CC-496D-B7B7-51DC200D9570}",
+      "proposedDate": 1796677080446,
+      "rating": 0,
+      "scoringPeriodId": 14,
+      "status": "EXECUTED",
+      "teamId": 7,
+      "type": "FUTURE_ROSTER"
     }
   ]
 }
