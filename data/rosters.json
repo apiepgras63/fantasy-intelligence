@@ -170,7 +170,7 @@
           "player_id": 4242335,
           "name": "Jonathan Taylor",
           "position_id": 2,
-          "lineup_slot_id": 20,
+          "lineup_slot_id": 2,
           "injury_status": "ACTIVE",
           "pro_team_id": 11,
           "acquisition_type": "DRAFT"
@@ -179,7 +179,7 @@
           "player_id": 4431459,
           "name": "Tyler Warren",
           "position_id": 4,
-          "lineup_slot_id": 20,
+          "lineup_slot_id": 23,
           "injury_status": "ACTIVE",
           "pro_team_id": 11,
           "acquisition_type": "DRAFT"
@@ -206,7 +206,7 @@
           "player_id": 4685702,
           "name": "Quinshon Judkins",
           "position_id": 2,
-          "lineup_slot_id": 2,
+          "lineup_slot_id": 20,
           "injury_status": "ACTIVE",
           "pro_team_id": 5,
           "acquisition_type": "DRAFT"
@@ -251,7 +251,7 @@
           "player_id": -16008,
           "name": "Lions D/ST",
           "position_id": 16,
-          "lineup_slot_id": 16,
+          "lineup_slot_id": 20,
           "injury_status": null,
           "pro_team_id": 8,
           "acquisition_type": "DRAFT"
@@ -287,7 +287,7 @@
           "player_id": -16005,
           "name": "Browns D/ST",
           "position_id": 16,
-          "lineup_slot_id": 20,
+          "lineup_slot_id": 16,
           "injury_status": null,
           "pro_team_id": 5,
           "acquisition_type": "ADD"
@@ -314,7 +314,7 @@
           "player_id": 2991662,
           "name": "Mack Hollins",
           "position_id": 3,
-          "lineup_slot_id": 23,
+          "lineup_slot_id": 20,
           "injury_status": "ACTIVE",
           "pro_team_id": 17,
           "acquisition_type": "TRADE"
@@ -347,7 +347,7 @@
           "player_id": 4241416,
           "name": "Chuba Hubbard",
           "position_id": 2,
-          "lineup_slot_id": 23,
+          "lineup_slot_id": 2,
           "injury_status": "ACTIVE",
           "pro_team_id": 29,
           "acquisition_type": "DRAFT"
@@ -356,7 +356,7 @@
           "player_id": 4568490,
           "name": "RJ Harvey",
           "position_id": 2,
-          "lineup_slot_id": 21,
+          "lineup_slot_id": 20,
           "injury_status": "ACTIVE",
           "pro_team_id": 7,
           "acquisition_type": "DRAFT"
@@ -374,7 +374,7 @@
           "player_id": 4366031,
           "name": "Tank Dell",
           "position_id": 3,
-          "lineup_slot_id": 20,
+          "lineup_slot_id": 23,
           "injury_status": "ACTIVE",
           "pro_team_id": 34,
           "acquisition_type": "ADD"
@@ -392,7 +392,7 @@
           "player_id": 4869645,
           "name": "Caleb Douglas",
           "position_id": 3,
-          "lineup_slot_id": 20,
+          "lineup_slot_id": 4,
           "injury_status": "ACTIVE",
           "pro_team_id": 15,
           "acquisition_type": "ADD"
@@ -425,15 +425,6 @@
           "acquisition_type": "ADD"
         },
         {
-          "player_id": 4362619,
-          "name": "Chris Rodriguez Jr.",
-          "position_id": 2,
-          "lineup_slot_id": 2,
-          "injury_status": "ACTIVE",
-          "pro_team_id": 30,
-          "acquisition_type": "TRADE"
-        },
-        {
           "player_id": 4360698,
           "name": "Joe Milton III",
           "position_id": 1,
@@ -446,18 +437,9 @@
           "player_id": 4879194,
           "name": "Josh Cameron",
           "position_id": 3,
-          "lineup_slot_id": 4,
-          "injury_status": "ACTIVE",
-          "pro_team_id": 30,
-          "acquisition_type": "ADD"
-        },
-        {
-          "player_id": 4685504,
-          "name": "Sam Roush",
-          "position_id": 4,
           "lineup_slot_id": 20,
           "injury_status": "ACTIVE",
-          "pro_team_id": 3,
+          "pro_team_id": 30,
           "acquisition_type": "ADD"
         },
         {
@@ -543,7 +525,7 @@
           "name": "Jordan Addison",
           "position_id": 3,
           "lineup_slot_id": 4,
-          "injury_status": "QUESTIONABLE",
+          "injury_status": "ACTIVE",
           "pro_team_id": 16,
           "acquisition_type": "DRAFT"
         },
@@ -666,7 +648,7 @@
           "name": "Javonte Williams",
           "position_id": 2,
           "lineup_slot_id": 20,
-          "injury_status": "ACTIVE",
+          "injury_status": "QUESTIONABLE",
           "pro_team_id": 6,
           "acquisition_type": "DRAFT"
         },
@@ -806,8 +788,8 @@
           "player_id": 4241389,
           "name": "CeeDee Lamb",
           "position_id": 3,
-          "lineup_slot_id": 4,
-          "injury_status": "ACTIVE",
+          "lineup_slot_id": 23,
+          "injury_status": "QUESTIONABLE",
           "pro_team_id": 6,
           "acquisition_type": "DRAFT"
         },
@@ -851,7 +833,7 @@
           "player_id": 3916433,
           "name": "Jakobi Meyers",
           "position_id": 3,
-          "lineup_slot_id": 23,
+          "lineup_slot_id": 4,
           "injury_status": "ACTIVE",
           "pro_team_id": 30,
           "acquisition_type": "DRAFT"
@@ -1292,7 +1274,7 @@
           "player_id": 4361307,
           "name": "Trey McBride",
           "position_id": 4,
-          "lineup_slot_id": 6,
+          "lineup_slot_id": 20,
           "injury_status": "ACTIVE",
           "pro_team_id": 22,
           "acquisition_type": "DRAFT"
@@ -1328,7 +1310,7 @@
           "player_id": 3953687,
           "name": "Brandon Aubrey",
           "position_id": 5,
-          "lineup_slot_id": 17,
+          "lineup_slot_id": 20,
           "injury_status": "ACTIVE",
           "pro_team_id": 6,
           "acquisition_type": "DRAFT"
@@ -1355,7 +1337,7 @@
           "player_id": 4869461,
           "name": "Trey Smack",
           "position_id": 5,
-          "lineup_slot_id": 20,
+          "lineup_slot_id": 17,
           "injury_status": "ACTIVE",
           "pro_team_id": 9,
           "acquisition_type": "DRAFT"
@@ -1391,7 +1373,7 @@
           "player_id": 2576925,
           "name": "Darren Waller",
           "position_id": 4,
-          "lineup_slot_id": 20,
+          "lineup_slot_id": 6,
           "injury_status": "ACTIVE",
           "pro_team_id": 29,
           "acquisition_type": "DRAFT"
@@ -1404,15 +1386,6 @@
           "injury_status": "ACTIVE",
           "pro_team_id": 4,
           "acquisition_type": "ADD"
-        },
-        {
-          "player_id": 3122840,
-          "name": "Deshaun Watson",
-          "position_id": 1,
-          "lineup_slot_id": 21,
-          "injury_status": "INJURY_RESERVE",
-          "pro_team_id": 5,
-          "acquisition_type": "TRADE"
         },
         {
           "player_id": 4241478,
