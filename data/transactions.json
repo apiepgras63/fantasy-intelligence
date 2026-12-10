@@ -32,10 +32,10 @@
       2024,
       2025
     ],
-    "standingsUpdateDate": 1796804086358,
+    "standingsUpdateDate": 1796890219948,
     "teamsJoined": 14,
     "transactionScoringPeriod": 14,
-    "waiverLastExecutionDate": 1796804085851,
+    "waiverLastExecutionDate": 1796890219625,
     "waiverProcessStatus": {
       "2026-08-23T07:03:06.755+00:00": 2,
       "2026-09-16T07:17:44.258+00:00": 4,
@@ -64,7 +64,8 @@
       "2026-11-25T08:51:52.868+00:00": 8,
       "2026-11-26T08:01:52.180+00:00": 1,
       "2026-12-02T08:36:56.117+00:00": 5,
-      "2026-12-09T08:14:45.851+00:00": 6
+      "2026-12-09T08:14:45.851+00:00": 6,
+      "2026-12-10T08:10:19.625+00:00": 1
     }
   },
   "transactions": [
@@ -635,6 +636,45 @@
       "status": "EXECUTED",
       "teamId": 3,
       "type": "ROSTER"
+    },
+    {
+      "bidAmount": 0,
+      "executionType": "PROCESS",
+      "id": "a5dfb816-636a-45ef-9f71-39ea0422ebd9",
+      "isActingAsTeamOwner": false,
+      "isLeagueManager": false,
+      "isPending": false,
+      "items": [
+        {
+          "fromLineupSlotId": -1,
+          "fromTeamId": 0,
+          "isKeeper": false,
+          "overallPickNumber": 0,
+          "playerId": 4362619,
+          "toLineupSlotId": 2,
+          "toTeamId": 6,
+          "type": "ADD"
+        },
+        {
+          "fromLineupSlotId": 2,
+          "fromTeamId": 6,
+          "isKeeper": false,
+          "overallPickNumber": 0,
+          "playerId": 2576336,
+          "toLineupSlotId": -1,
+          "toTeamId": 0,
+          "type": "DROP"
+        }
+      ],
+      "memberId": "NightlyLeagueUpdateTaskProcessor",
+      "processDate": 1796890219624,
+      "proposedDate": 1796890219546,
+      "rating": 0,
+      "relatedTransactionId": "9e8ca105-ad67-42af-90db-38349603b543",
+      "scoringPeriodId": 14,
+      "status": "EXECUTED",
+      "teamId": 6,
+      "type": "WAIVER"
     },
     {
       "bidAmount": 0,
