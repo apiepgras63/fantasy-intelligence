@@ -1,6 +1,6 @@
 {
   "season": "2026",
-  "updated_at_utc": "2026-12-09T16:18:53.667850+00:00",
+  "updated_at_utc": "2026-12-10T04:21:43.834678+00:00",
   "total_players": 1068,
   "total_stored_stat_entries": 12712,
   "valid_weekly_scoring_entries": 8599,
@@ -67,11 +67,6 @@
     {
       "player_id": 16140,
       "name": "Ryan Griffin",
-      "team_id": "0"
-    },
-    {
-      "player_id": 16731,
-      "name": "Brandin Cooks",
       "team_id": "0"
     },
     {
@@ -1632,9 +1627,9 @@
     "duplicate_player_week_count": 0,
     "scores_on_scheduled_byes_count": 0,
     "nonfinal_game_score_count": 0,
-    "unknown_team_id_count": 322,
+    "unknown_team_id_count": 321,
     "other_stat_entry_count": 4113,
-    "original_bye_flags_before_correction": 273,
+    "original_bye_flags_before_correction": 267,
     "scoring_team_conflicts_needing_review": 16
   },
   "limitations": [
@@ -1796,48 +1791,6 @@
       "team_id": "25",
       "week": 8,
       "points": 13.7
-    },
-    {
-      "player_id": 16731,
-      "name": "Brandin Cooks",
-      "team_id": "0",
-      "week": 4,
-      "points": 0.0
-    },
-    {
-      "player_id": 16731,
-      "name": "Brandin Cooks",
-      "team_id": "0",
-      "week": 5,
-      "points": 7.7
-    },
-    {
-      "player_id": 16731,
-      "name": "Brandin Cooks",
-      "team_id": "0",
-      "week": 6,
-      "points": 2.3
-    },
-    {
-      "player_id": 16731,
-      "name": "Brandin Cooks",
-      "team_id": "0",
-      "week": 7,
-      "points": 2.3
-    },
-    {
-      "player_id": 16731,
-      "name": "Brandin Cooks",
-      "team_id": "0",
-      "week": 9,
-      "points": 4.5
-    },
-    {
-      "player_id": 16731,
-      "name": "Brandin Cooks",
-      "team_id": "0",
-      "week": 10,
-      "points": 0.0
     },
     {
       "player_id": 16760,
@@ -3557,10 +3510,10 @@
   ],
   "bye_classification_correction": {
     "season": "2026",
-    "updated_at_utc": "2026-12-09T16:18:53.667850+00:00",
+    "updated_at_utc": "2026-12-10T04:21:43.834678+00:00",
     "method": "Confirmed team byes are assigned only to D/ST entries with verified NFL team IDs. Individual player byes remain unverified without historical team assignments.",
-    "unknown_team_weeks": 4186,
-    "historical_team_unverified_weeks": 9282,
+    "unknown_team_weeks": 4173,
+    "historical_team_unverified_weeks": 9295,
     "confirmed_dst_byes": 30,
     "scoring_team_conflicts": 16
   }
