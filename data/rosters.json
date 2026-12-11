@@ -189,7 +189,7 @@
           "name": "Joe Burrow",
           "position_id": 1,
           "lineup_slot_id": 0,
-          "injury_status": "QUESTIONABLE",
+          "injury_status": "ACTIVE",
           "pro_team_id": 4,
           "acquisition_type": "DRAFT"
         },
@@ -356,7 +356,7 @@
           "player_id": 4568490,
           "name": "RJ Harvey",
           "position_id": 2,
-          "lineup_slot_id": 23,
+          "lineup_slot_id": 2,
           "injury_status": "ACTIVE",
           "pro_team_id": 7,
           "acquisition_type": "DRAFT"
@@ -365,7 +365,7 @@
           "player_id": 4711533,
           "name": "Ollie Gordon II",
           "position_id": 2,
-          "lineup_slot_id": 2,
+          "lineup_slot_id": 20,
           "injury_status": "QUESTIONABLE",
           "pro_team_id": 15,
           "acquisition_type": "ADD"
@@ -434,15 +434,6 @@
           "acquisition_type": "ADD"
         },
         {
-          "player_id": 4879194,
-          "name": "Josh Cameron",
-          "position_id": 3,
-          "lineup_slot_id": 20,
-          "injury_status": "ACTIVE",
-          "pro_team_id": 30,
-          "acquisition_type": "ADD"
-        },
-        {
           "player_id": 4887558,
           "name": "Emanuel Wilson",
           "position_id": 2,
@@ -464,9 +455,18 @@
           "player_id": 4597500,
           "name": "Adonai Mitchell",
           "position_id": 3,
-          "lineup_slot_id": 20,
+          "lineup_slot_id": 23,
           "injury_status": "ACTIVE",
           "pro_team_id": 20,
+          "acquisition_type": "ADD"
+        },
+        {
+          "player_id": 4682745,
+          "name": "Jaylen Wright",
+          "position_id": 2,
+          "lineup_slot_id": 20,
+          "injury_status": "ACTIVE",
+          "pro_team_id": 15,
           "acquisition_type": "ADD"
         }
       ]
@@ -843,7 +843,7 @@
           "name": "Jakobi Meyers",
           "position_id": 3,
           "lineup_slot_id": 4,
-          "injury_status": "ACTIVE",
+          "injury_status": "QUESTIONABLE",
           "pro_team_id": 30,
           "acquisition_type": "DRAFT"
         },
@@ -1116,7 +1116,7 @@
           "name": "Jayden Daniels",
           "position_id": 1,
           "lineup_slot_id": 20,
-          "injury_status": "QUESTIONABLE",
+          "injury_status": "ACTIVE",
           "pro_team_id": 28,
           "acquisition_type": "DRAFT"
         },
@@ -1134,7 +1134,7 @@
           "name": "Tee Higgins",
           "position_id": 3,
           "lineup_slot_id": 20,
-          "injury_status": "QUESTIONABLE",
+          "injury_status": "ACTIVE",
           "pro_team_id": 4,
           "acquisition_type": "DRAFT"
         },
@@ -1674,7 +1674,7 @@
           "name": "Darnell Washington",
           "position_id": 4,
           "lineup_slot_id": 20,
-          "injury_status": "ACTIVE",
+          "injury_status": "QUESTIONABLE",
           "pro_team_id": 23,
           "acquisition_type": "ADD"
         },
@@ -1938,7 +1938,7 @@
           "name": "Brenton Strange",
           "position_id": 4,
           "lineup_slot_id": 20,
-          "injury_status": "QUESTIONABLE",
+          "injury_status": "ACTIVE",
           "pro_team_id": 30,
           "acquisition_type": "DRAFT"
         },
