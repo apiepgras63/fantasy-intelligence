@@ -1,7 +1,7 @@
 {
   "draft_year": 2027,
   "source_season": "2026",
-  "updated_at_utc": "2026-12-11T04:18:07.870693+00:00",
+  "updated_at_utc": "2026-12-12T07:14:52.696053+00:00",
   "status": "preliminary historical rankings",
   "methodology": "Historical fantasy scoring and consistency. Injuries are reported separately. Future performance is not guaranteed.",
   "players": [
@@ -10842,9 +10842,10 @@
         10,
         11,
         12,
-        13
+        13,
+        14
       ],
-      "boxscore_listed_games": 11,
+      "boxscore_listed_games": 12,
       "weekly_usage": [
         {
           "week": 1,
@@ -11021,6 +11022,29 @@
               "TD": "1",
               "LONG": "64",
               "TGTS": "19"
+            },
+            "defensive": {
+              "TOT": "1",
+              "SOLO": "1",
+              "SACKS": "0",
+              "TFL": "0",
+              "PD": "0",
+              "QB HTS": "0",
+              "TD": "0"
+            }
+          }
+        },
+        {
+          "week": 14,
+          "event_id": "401873109",
+          "categories": {
+            "receiving": {
+              "REC": "7",
+              "YDS": "83",
+              "AVG": "11.9",
+              "TD": "0",
+              "LONG": "27",
+              "TGTS": "14"
             },
             "defensive": {
               "TOT": "1",
@@ -11699,9 +11723,10 @@
         9,
         10,
         12,
-        13
+        13,
+        14
       ],
-      "boxscore_listed_games": 12,
+      "boxscore_listed_games": 13,
       "weekly_usage": [
         {
           "week": 1,
@@ -11961,6 +11986,27 @@
               "TGTS": "5"
             }
           }
+        },
+        {
+          "week": 14,
+          "event_id": "401873109",
+          "categories": {
+            "rushing": {
+              "CAR": "13",
+              "YDS": "34",
+              "AVG": "2.6",
+              "TD": "0",
+              "LONG": "5"
+            },
+            "receiving": {
+              "REC": "4",
+              "YDS": "1",
+              "AVG": "0.3",
+              "TD": "0",
+              "LONG": "6",
+              "TGTS": "5"
+            }
+          }
         }
       ],
       "injury_records": [],
@@ -11983,15 +12029,15 @@
       "name": "Kirk Cousins",
       "position": "QB",
       "team_id": 16,
-      "draft_score": 8.467,
+      "draft_score": 8.464,
       "sample_confidence": 1.0,
       "recorded_weeks": 14,
-      "total_points": 230.64,
+      "total_points": 230.54,
       "average": 16.47,
       "median": 16.95,
       "floor": 12.64,
       "ceiling": 20.4,
-      "standard_deviation": 6.4,
+      "standard_deviation": 6.41,
       "weekly_points": {
         "1": 13.8,
         "2": 20.22,
@@ -12006,7 +12052,7 @@
         "11": 7.4,
         "12": 9.24,
         "13": 21.68,
-        "14": 4.64
+        "14": 4.54
       },
       "boxscore_listed_weeks": [
         1,
@@ -12021,9 +12067,10 @@
         10,
         11,
         12,
-        13
+        13,
+        14
       ],
-      "boxscore_listed_games": 13,
+      "boxscore_listed_games": 14,
       "weekly_usage": [
         {
           "week": 1,
@@ -12320,6 +12367,34 @@
               "AVG": "0.7",
               "TD": "0",
               "LONG": "4"
+            }
+          }
+        },
+        {
+          "week": 14,
+          "event_id": "401873109",
+          "categories": {
+            "passing": {
+              "C/ATT": "24/38",
+              "YDS": "266",
+              "AVG": "7.0",
+              "TD": "0",
+              "INT": "2",
+              "SACKS": "2-14",
+              "QBR": "20.0",
+              "RTG": "62.0"
+            },
+            "rushing": {
+              "CAR": "2",
+              "YDS": "-1",
+              "AVG": "-0.5",
+              "TD": "0",
+              "LONG": "0"
+            },
+            "fumbles": {
+              "FUM": "1",
+              "LOST": "1",
+              "REC": "0"
             }
           }
         }
@@ -15717,9 +15792,10 @@
         10,
         11,
         12,
-        13
+        13,
+        14
       ],
-      "boxscore_listed_games": 12,
+      "boxscore_listed_games": 13,
       "weekly_usage": [
         {
           "week": 1,
@@ -15977,6 +16053,27 @@
               "TD": "1",
               "LONG": "23",
               "TGTS": "3"
+            }
+          }
+        },
+        {
+          "week": 14,
+          "event_id": "401873109",
+          "categories": {
+            "rushing": {
+              "CAR": "10",
+              "YDS": "34",
+              "AVG": "3.4",
+              "TD": "0",
+              "LONG": "9"
+            },
+            "receiving": {
+              "REC": "3",
+              "YDS": "33",
+              "AVG": "11.0",
+              "TD": "0",
+              "LONG": "16",
+              "TGTS": "4"
             }
           }
         }
@@ -19618,9 +19715,10 @@
         9,
         11,
         12,
-        13
+        13,
+        14
       ],
-      "boxscore_listed_games": 11,
+      "boxscore_listed_games": 12,
       "weekly_usage": [
         {
           "week": 1,
@@ -19791,6 +19889,29 @@
               "TD": "0",
               "LONG": "24",
               "TGTS": "4"
+            }
+          }
+        },
+        {
+          "week": 14,
+          "event_id": "401873109",
+          "categories": {
+            "receiving": {
+              "REC": "5",
+              "YDS": "48",
+              "AVG": "9.6",
+              "TD": "0",
+              "LONG": "28",
+              "TGTS": "8"
+            },
+            "defensive": {
+              "TOT": "1",
+              "SOLO": "1",
+              "SACKS": "0",
+              "TFL": "0",
+              "PD": "0",
+              "QB HTS": "0",
+              "TD": "0"
             }
           }
         }
@@ -26881,9 +27002,10 @@
         9,
         10,
         12,
-        13
+        13,
+        14
       ],
-      "boxscore_listed_games": 12,
+      "boxscore_listed_games": 13,
       "weekly_usage": [
         {
           "week": 1,
@@ -27077,6 +27199,20 @@
               "TD": "1",
               "LONG": "25",
               "TGTS": "2"
+            }
+          }
+        },
+        {
+          "week": 14,
+          "event_id": "401873109",
+          "categories": {
+            "receiving": {
+              "REC": "3",
+              "YDS": "43",
+              "AVG": "14.3",
+              "TD": "0",
+              "LONG": "23",
+              "TGTS": "6"
             }
           }
         }
@@ -29567,6 +29703,53 @@
       "adp_value_gap": null
     },
     {
+      "player_id": "-16016",
+      "name": "Vikings D/ST",
+      "position": "D/ST",
+      "team_id": 16,
+      "draft_score": 3.871,
+      "sample_confidence": 1.0,
+      "recorded_weeks": 13,
+      "total_points": 142.0,
+      "average": 10.92,
+      "median": 11.0,
+      "floor": 6.0,
+      "ceiling": 16.0,
+      "standard_deviation": 6.06,
+      "weekly_points": {
+        "1": 5.0,
+        "2": 16.0,
+        "3": 19.0,
+        "4": 10.0,
+        "5": 13.0,
+        "7": 11.0,
+        "8": 5.0,
+        "9": 6.0,
+        "10": 21.0,
+        "11": 0.0,
+        "12": 17.0,
+        "13": 6.0,
+        "14": 13.0
+      },
+      "boxscore_listed_weeks": [],
+      "boxscore_listed_games": 0,
+      "weekly_usage": [],
+      "injury_records": [],
+      "missing_scoring_weeks": [
+        6
+      ],
+      "injury_absences_confirmed": null,
+      "games_missed_confirmed": null,
+      "2026_draft_pick": null,
+      "expert_rankings": [],
+      "average_expert_rank": null,
+      "average_adp": null,
+      "2027_projection": null,
+      "overall_rank": 97,
+      "position_rank": 1,
+      "adp_value_gap": null
+    },
+    {
       "player_id": "4241478",
       "name": "DeVonta Smith",
       "position": "WR",
@@ -29955,7 +30138,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 97,
+      "overall_rank": 98,
       "position_rank": 34,
       "adp_value_gap": null
     },
@@ -30238,55 +30421,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 98,
-      "position_rank": 15,
-      "adp_value_gap": null
-    },
-    {
-      "player_id": "-16016",
-      "name": "Vikings D/ST",
-      "position": "D/ST",
-      "team_id": 16,
-      "draft_score": 3.845,
-      "sample_confidence": 1.0,
-      "recorded_weeks": 13,
-      "total_points": 140.0,
-      "average": 10.77,
-      "median": 11.0,
-      "floor": 6.0,
-      "ceiling": 16.0,
-      "standard_deviation": 6.03,
-      "weekly_points": {
-        "1": 5.0,
-        "2": 16.0,
-        "3": 19.0,
-        "4": 10.0,
-        "5": 13.0,
-        "7": 11.0,
-        "8": 5.0,
-        "9": 6.0,
-        "10": 21.0,
-        "11": 0.0,
-        "12": 17.0,
-        "13": 6.0,
-        "14": 11.0
-      },
-      "boxscore_listed_weeks": [],
-      "boxscore_listed_games": 0,
-      "weekly_usage": [],
-      "injury_records": [],
-      "missing_scoring_weeks": [
-        6
-      ],
-      "injury_absences_confirmed": null,
-      "games_missed_confirmed": null,
-      "2026_draft_pick": null,
-      "expert_rankings": [],
-      "average_expert_rank": null,
-      "average_adp": null,
-      "2027_projection": null,
       "overall_rank": 99,
-      "position_rank": 1,
+      "position_rank": 15,
       "adp_value_gap": null
     },
     {
@@ -31337,6 +31473,28 @@
           },
           "source": "ESPN game injury data",
           "event_id": "401873105"
+        },
+        {
+          "player_id": "4431452",
+          "name": "Drake Maye",
+          "week": 14,
+          "team_id": "17",
+          "status": "Out",
+          "type": "out",
+          "details": {
+            "fantasyStatus": {
+              "description": "INACTIVE",
+              "abbreviation": "INACTIVE",
+              "displayDescription": "Inactive"
+            },
+            "type": "Lower Leg",
+            "location": "Leg",
+            "detail": "Fracture",
+            "side": "Right",
+            "returnDate": "2027-01-03"
+          },
+          "source": "ESPN game injury data",
+          "event_id": "401873109"
         }
       ],
       "missing_scoring_weeks": [
@@ -31864,9 +32022,10 @@
         9,
         10,
         12,
-        13
+        13,
+        14
       ],
-      "boxscore_listed_games": 12,
+      "boxscore_listed_games": 13,
       "weekly_usage": [
         {
           "week": 1,
@@ -32059,6 +32218,20 @@
               "TD": "0",
               "LONG": "40",
               "TGTS": "7"
+            }
+          }
+        },
+        {
+          "week": 14,
+          "event_id": "401873109",
+          "categories": {
+            "receiving": {
+              "REC": "3",
+              "YDS": "51",
+              "AVG": "17.0",
+              "TD": "0",
+              "LONG": "27",
+              "TGTS": "4"
             }
           }
         }
@@ -34182,9 +34355,10 @@
         10,
         11,
         12,
-        13
+        13,
+        14
       ],
-      "boxscore_listed_games": 12,
+      "boxscore_listed_games": 13,
       "weekly_usage": [
         {
           "week": 1,
@@ -34348,6 +34522,19 @@
               "LONG": "45",
               "XP": "3/3",
               "PTS": "12"
+            }
+          }
+        },
+        {
+          "week": 14,
+          "event_id": "401873109",
+          "categories": {
+            "kicking": {
+              "FG": "1/1",
+              "PCT": "100.0",
+              "LONG": "57",
+              "XP": "1/1",
+              "PTS": "4"
             }
           }
         }
@@ -45610,9 +45797,10 @@
         9,
         10,
         12,
-        13
+        13,
+        14
       ],
-      "boxscore_listed_games": 8,
+      "boxscore_listed_games": 9,
       "weekly_usage": [
         {
           "week": 1,
@@ -45723,6 +45911,20 @@
               "TD": "0",
               "LONG": "13",
               "TGTS": "5"
+            }
+          }
+        },
+        {
+          "week": 14,
+          "event_id": "401873109",
+          "categories": {
+            "receiving": {
+              "REC": "2",
+              "YDS": "14",
+              "AVG": "7.0",
+              "TD": "0",
+              "LONG": "9",
+              "TGTS": "9"
             }
           }
         }
@@ -47234,9 +47436,10 @@
         9,
         10,
         12,
-        13
+        13,
+        14
       ],
-      "boxscore_listed_games": 12,
+      "boxscore_listed_games": 13,
       "weekly_usage": [
         {
           "week": 1,
@@ -47409,6 +47612,19 @@
               "LONG": "54",
               "XP": "2/2",
               "PTS": "14"
+            }
+          }
+        },
+        {
+          "week": 14,
+          "event_id": "401873109",
+          "categories": {
+            "kicking": {
+              "FG": "3/3",
+              "PCT": "100.0",
+              "LONG": "60",
+              "XP": "0/0",
+              "PTS": "9"
             }
           }
         }
@@ -54943,9 +55159,10 @@
         10,
         11,
         12,
-        13
+        13,
+        14
       ],
-      "boxscore_listed_games": 8,
+      "boxscore_listed_games": 9,
       "weekly_usage": [
         {
           "week": 1,
@@ -55096,6 +55313,27 @@
               "TD": "0",
               "LONG": "0",
               "TGTS": "2"
+            }
+          }
+        },
+        {
+          "week": 14,
+          "event_id": "401873109",
+          "categories": {
+            "rushing": {
+              "CAR": "12",
+              "YDS": "38",
+              "AVG": "3.2",
+              "TD": "1",
+              "LONG": "12"
+            },
+            "receiving": {
+              "REC": "1",
+              "YDS": "2",
+              "AVG": "2.0",
+              "TD": "0",
+              "LONG": "2",
+              "TGTS": "1"
             }
           }
         }
@@ -62647,9 +62885,10 @@
         7,
         8,
         9,
-        13
+        13,
+        14
       ],
-      "boxscore_listed_games": 8,
+      "boxscore_listed_games": 9,
       "weekly_usage": [
         {
           "week": 1,
@@ -62782,6 +63021,27 @@
               "AVG": "5.3",
               "TD": "0",
               "LONG": "10",
+              "TGTS": "5"
+            }
+          }
+        },
+        {
+          "week": 14,
+          "event_id": "401873109",
+          "categories": {
+            "rushing": {
+              "CAR": "1",
+              "YDS": "0",
+              "AVG": "0.0",
+              "TD": "0",
+              "LONG": "0"
+            },
+            "receiving": {
+              "REC": "4",
+              "YDS": "60",
+              "AVG": "15.0",
+              "TD": "0",
+              "LONG": "23",
               "TGTS": "5"
             }
           }
@@ -68495,9 +68755,10 @@
         4,
         5,
         6,
-        13
+        13,
+        14
       ],
-      "boxscore_listed_games": 7,
+      "boxscore_listed_games": 8,
       "weekly_usage": [
         {
           "week": 1,
@@ -68599,6 +68860,29 @@
               "TD": "0",
               "LONG": "29",
               "TGTS": "2"
+            }
+          }
+        },
+        {
+          "week": 14,
+          "event_id": "401873109",
+          "categories": {
+            "receiving": {
+              "REC": "4",
+              "YDS": "54",
+              "AVG": "13.5",
+              "TD": "0",
+              "LONG": "21",
+              "TGTS": "7"
+            },
+            "defensive": {
+              "TOT": "1",
+              "SOLO": "1",
+              "SACKS": "0",
+              "TFL": "0",
+              "PD": "0",
+              "QB HTS": "0",
+              "TD": "0"
             }
           }
         }
@@ -78032,9 +78316,10 @@
         9,
         10,
         12,
-        13
+        13,
+        14
       ],
-      "boxscore_listed_games": 12,
+      "boxscore_listed_games": 13,
       "weekly_usage": [
         {
           "week": 1,
@@ -78276,6 +78561,26 @@
               "YDS": "25",
               "AVG": "25.0",
               "LONG": "25",
+              "TD": "0"
+            }
+          }
+        },
+        {
+          "week": 14,
+          "event_id": "401873109",
+          "categories": {
+            "rushing": {
+              "CAR": "5",
+              "YDS": "11",
+              "AVG": "2.2",
+              "TD": "0",
+              "LONG": "4"
+            },
+            "kickReturns": {
+              "NO": "1",
+              "YDS": "21",
+              "AVG": "21.0",
+              "LONG": "21",
               "TD": "0"
             }
           }
@@ -80243,7 +80548,30 @@
           }
         }
       ],
-      "injury_records": [],
+      "injury_records": [
+        {
+          "player_id": "4708049",
+          "name": "Gavin Bartholomew",
+          "week": 14,
+          "team_id": "16",
+          "status": "Out",
+          "type": "out",
+          "details": {
+            "fantasyStatus": {
+              "description": "OUT",
+              "abbreviation": "OUT",
+              "displayDescription": "Out"
+            },
+            "type": "Knee - MCL",
+            "location": "Leg",
+            "detail": "Sprain",
+            "side": "Not Specified",
+            "returnDate": "2026-12-27"
+          },
+          "source": "ESPN game injury data",
+          "event_id": "401873109"
+        }
+      ],
       "missing_scoring_weeks": [
         6
       ],
@@ -80450,9 +80778,10 @@
         7,
         8,
         9,
-        10
+        10,
+        14
       ],
-      "boxscore_listed_games": 9,
+      "boxscore_listed_games": 10,
       "weekly_usage": [
         {
           "week": 2,
@@ -80615,6 +80944,27 @@
               "TD": "0",
               "LONG": "0",
               "TGTS": "1"
+            }
+          }
+        },
+        {
+          "week": 14,
+          "event_id": "401873109",
+          "categories": {
+            "receiving": {
+              "REC": "0",
+              "YDS": "0",
+              "AVG": "0.0",
+              "TD": "0",
+              "LONG": "0",
+              "TGTS": "1"
+            },
+            "puntReturns": {
+              "NO": "1",
+              "YDS": "3",
+              "AVG": "3.0",
+              "LONG": "3",
+              "TD": "0"
             }
           }
         }
@@ -82272,6 +82622,28 @@
           },
           "source": "ESPN game injury data",
           "event_id": "401873106"
+        },
+        {
+          "player_id": "4430656",
+          "name": "Myles Price",
+          "week": 14,
+          "team_id": "16",
+          "status": "Out",
+          "type": "out",
+          "details": {
+            "fantasyStatus": {
+              "description": "INACTIVE",
+              "abbreviation": "INACTIVE",
+              "displayDescription": "Inactive"
+            },
+            "type": "Groin",
+            "location": "Groin",
+            "detail": "Not Specified",
+            "side": "Not Specified",
+            "returnDate": "2026-12-20"
+          },
+          "source": "ESPN game injury data",
+          "event_id": "401873109"
         }
       ],
       "missing_scoring_weeks": [
@@ -85667,9 +86039,10 @@
         8,
         9,
         10,
-        12
+        12,
+        14
       ],
-      "boxscore_listed_games": 5,
+      "boxscore_listed_games": 6,
       "weekly_usage": [
         {
           "week": 5,
@@ -85735,6 +86108,20 @@
               "TD": "0",
               "LONG": "12",
               "TGTS": "1"
+            }
+          }
+        },
+        {
+          "week": 14,
+          "event_id": "401873109",
+          "categories": {
+            "receiving": {
+              "REC": "3",
+              "YDS": "28",
+              "AVG": "9.3",
+              "TD": "0",
+              "LONG": "16",
+              "TGTS": "3"
             }
           }
         }
@@ -90157,7 +90544,30 @@
           }
         }
       ],
-      "injury_records": [],
+      "injury_records": [
+        {
+          "player_id": "3921690",
+          "name": "Josh Oliver",
+          "week": 14,
+          "team_id": "16",
+          "status": "Injured Reserve",
+          "type": "Injured Reserve",
+          "details": {
+            "fantasyStatus": {
+              "description": "IR",
+              "abbreviation": "IR",
+              "displayDescription": "IR"
+            },
+            "type": "Biceps",
+            "location": "Arm",
+            "detail": "Surgery",
+            "side": "Not Specified",
+            "returnDate": "2027-01-17"
+          },
+          "source": "ESPN game injury data",
+          "event_id": "401873109"
+        }
+      ],
       "missing_scoring_weeks": [
         6
       ],
@@ -91936,7 +92346,30 @@
           }
         }
       ],
-      "injury_records": [],
+      "injury_records": [
+        {
+          "player_id": "4613202",
+          "name": "Kyle Williams",
+          "week": 14,
+          "team_id": "17",
+          "status": "Out",
+          "type": "out",
+          "details": {
+            "fantasyStatus": {
+              "description": "INACTIVE",
+              "abbreviation": "INACTIVE",
+              "displayDescription": "Inactive"
+            },
+            "type": "Coach's Decision",
+            "location": "Other",
+            "detail": "Not Specified",
+            "side": "Not Specified",
+            "returnDate": "2026-12-21"
+          },
+          "source": "ESPN game injury data",
+          "event_id": "401873109"
+        }
+      ],
       "missing_scoring_weeks": [
         11
       ],
@@ -92362,9 +92795,10 @@
         6,
         7,
         10,
-        13
+        13,
+        14
       ],
-      "boxscore_listed_games": 9,
+      "boxscore_listed_games": 10,
       "weekly_usage": [
         {
           "week": 1,
@@ -92515,6 +92949,20 @@
               "AVG": "22.0",
               "LONG": "24",
               "TD": "0"
+            }
+          }
+        },
+        {
+          "week": 14,
+          "event_id": "401873109",
+          "categories": {
+            "receiving": {
+              "REC": "0",
+              "YDS": "0",
+              "AVG": "0.0",
+              "TD": "0",
+              "LONG": "0",
+              "TGTS": "1"
             }
           }
         }
@@ -94076,9 +94524,10 @@
         10,
         11,
         12,
-        13
+        13,
+        14
       ],
-      "boxscore_listed_games": 8,
+      "boxscore_listed_games": 9,
       "weekly_usage": [
         {
           "week": 3,
@@ -94222,6 +94671,31 @@
             },
             "puntReturns": {
               "NO": "1",
+              "YDS": "0",
+              "AVG": "0.0",
+              "LONG": "0",
+              "TD": "0"
+            }
+          }
+        },
+        {
+          "week": 14,
+          "event_id": "401873109",
+          "categories": {
+            "fumbles": {
+              "FUM": "1",
+              "LOST": "0",
+              "REC": "1"
+            },
+            "kickReturns": {
+              "NO": "4",
+              "YDS": "90",
+              "AVG": "22.5",
+              "LONG": "25",
+              "TD": "0"
+            },
+            "puntReturns": {
+              "NO": "2",
               "YDS": "0",
               "AVG": "0.0",
               "LONG": "0",
@@ -94496,7 +94970,30 @@
           }
         }
       ],
-      "injury_records": [],
+      "injury_records": [
+        {
+          "player_id": "4432710",
+          "name": "TreVeyon Henderson",
+          "week": 14,
+          "team_id": "17",
+          "status": "Injured Reserve",
+          "type": "Injured Reserve",
+          "details": {
+            "fantasyStatus": {
+              "description": "IR",
+              "abbreviation": "IR",
+              "displayDescription": "IR"
+            },
+            "type": "Illness",
+            "location": "Other",
+            "detail": "Not Specified",
+            "side": "Not Specified",
+            "returnDate": "2026-12-21"
+          },
+          "source": "ESPN game injury data",
+          "event_id": "401873109"
+        }
+      ],
       "missing_scoring_weeks": [
         11
       ],
@@ -103369,9 +103866,10 @@
         9,
         10,
         12,
-        13
+        13,
+        14
       ],
-      "boxscore_listed_games": 6,
+      "boxscore_listed_games": 7,
       "weekly_usage": [
         {
           "week": 1,
@@ -103514,6 +104012,26 @@
               "YDS": "77",
               "AVG": "38.5",
               "LONG": "43",
+              "TD": "0"
+            }
+          }
+        },
+        {
+          "week": 14,
+          "event_id": "401873109",
+          "categories": {
+            "rushing": {
+              "CAR": "2",
+              "YDS": "6",
+              "AVG": "3.0",
+              "TD": "0",
+              "LONG": "4"
+            },
+            "kickReturns": {
+              "NO": "2",
+              "YDS": "54",
+              "AVG": "27.0",
+              "LONG": "29",
               "TD": "0"
             }
           }
@@ -106097,9 +106615,10 @@
         9,
         11,
         12,
-        13
+        13,
+        14
       ],
-      "boxscore_listed_games": 11,
+      "boxscore_listed_games": 12,
       "weekly_usage": [
         {
           "week": 1,
@@ -106295,6 +106814,29 @@
               "TD": "0",
               "LONG": "9",
               "TGTS": "1"
+            }
+          }
+        },
+        {
+          "week": 14,
+          "event_id": "401873109",
+          "categories": {
+            "receiving": {
+              "REC": "1",
+              "YDS": "12",
+              "AVG": "12.0",
+              "TD": "0",
+              "LONG": "12",
+              "TGTS": "1"
+            },
+            "defensive": {
+              "TOT": "1",
+              "SOLO": "1",
+              "SACKS": "0",
+              "TFL": "0",
+              "PD": "0",
+              "QB HTS": "0",
+              "TD": "0"
             }
           }
         }
@@ -110868,178 +111410,6 @@
       "adp_value_gap": null
     },
     {
-      "player_id": "4240391",
-      "name": "Tommy DeVito",
-      "position": "QB",
-      "team_id": 17,
-      "draft_score": -3.12,
-      "sample_confidence": 1.0,
-      "recorded_weeks": 13,
-      "total_points": 50.62,
-      "average": 3.89,
-      "median": 0.0,
-      "floor": 0.0,
-      "ceiling": 4.82,
-      "standard_deviation": 6.61,
-      "weekly_points": {
-        "1": 0.0,
-        "2": 0.0,
-        "3": 1.4,
-        "4": 0.0,
-        "5": 0.0,
-        "6": 0.0,
-        "7": 0.0,
-        "8": 0.0,
-        "9": 0.84,
-        "10": 7.14,
-        "12": 14.72,
-        "13": 21.7,
-        "14": 4.82
-      },
-      "boxscore_listed_weeks": [
-        3,
-        9,
-        10,
-        12,
-        13
-      ],
-      "boxscore_listed_games": 5,
-      "weekly_usage": [
-        {
-          "week": 3,
-          "event_id": "401872957",
-          "categories": {
-            "passing": {
-              "C/ATT": "3/5",
-              "YDS": "30",
-              "AVG": "6.0",
-              "TD": "0",
-              "INT": "0",
-              "SACKS": "0-0",
-              "QBR": "10.2",
-              "RTG": "77.1"
-            },
-            "rushing": {
-              "CAR": "1",
-              "YDS": "2",
-              "AVG": "2.0",
-              "TD": "0",
-              "LONG": "2"
-            }
-          }
-        },
-        {
-          "week": 9,
-          "event_id": "401873049",
-          "categories": {
-            "passing": {
-              "C/ATT": "1/3",
-              "YDS": "21",
-              "AVG": "7.0",
-              "TD": "0",
-              "INT": "0",
-              "SACKS": "0-0",
-              "QBR": "44.7",
-              "RTG": "59.0"
-            }
-          }
-        },
-        {
-          "week": 10,
-          "event_id": "401873053",
-          "categories": {
-            "passing": {
-              "C/ATT": "12/24",
-              "YDS": "81",
-              "AVG": "3.4",
-              "TD": "1",
-              "INT": "1",
-              "SACKS": "4-37",
-              "QBR": "12.6",
-              "RTG": "54.3"
-            },
-            "rushing": {
-              "CAR": "4",
-              "YDS": "19",
-              "AVG": "4.8",
-              "TD": "0",
-              "LONG": "11"
-            }
-          }
-        },
-        {
-          "week": 12,
-          "event_id": "401873093",
-          "categories": {
-            "passing": {
-              "C/ATT": "17/22",
-              "YDS": "188",
-              "AVG": "8.5",
-              "TD": "2",
-              "INT": "1",
-              "SACKS": "2-14",
-              "QBR": "53.9",
-              "RTG": "113.4"
-            },
-            "rushing": {
-              "CAR": "2",
-              "YDS": "12",
-              "AVG": "6.0",
-              "TD": "0",
-              "LONG": "12"
-            },
-            "fumbles": {
-              "FUM": "1",
-              "LOST": "0",
-              "REC": "0"
-            }
-          }
-        },
-        {
-          "week": 13,
-          "event_id": "401873105",
-          "categories": {
-            "passing": {
-              "C/ATT": "19/25",
-              "YDS": "265",
-              "AVG": "10.6",
-              "TD": "2",
-              "INT": "0",
-              "SACKS": "6-43",
-              "QBR": "70.4",
-              "RTG": "136.2"
-            },
-            "rushing": {
-              "CAR": "6",
-              "YDS": "31",
-              "AVG": "5.2",
-              "TD": "0",
-              "LONG": "16"
-            },
-            "fumbles": {
-              "FUM": "1",
-              "LOST": "0",
-              "REC": "0"
-            }
-          }
-        }
-      ],
-      "injury_records": [],
-      "missing_scoring_weeks": [
-        11
-      ],
-      "injury_absences_confirmed": null,
-      "games_missed_confirmed": null,
-      "2026_draft_pick": null,
-      "expert_rankings": [],
-      "average_expert_rank": null,
-      "average_adp": null,
-      "2027_projection": null,
-      "overall_rank": 499,
-      "position_rank": 39,
-      "adp_value_gap": null
-    },
-    {
       "player_id": "4613104",
       "name": "Malachi Corley",
       "position": "WR",
@@ -111365,7 +111735,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 500,
+      "overall_rank": 499,
       "position_rank": 171,
       "adp_value_gap": null
     },
@@ -111412,7 +111782,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 501,
+      "overall_rank": 500,
       "position_rank": 114,
       "adp_value_gap": null
     },
@@ -111459,7 +111829,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 502,
+      "overall_rank": 501,
       "position_rank": 115,
       "adp_value_gap": null
     },
@@ -111506,7 +111876,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 503,
+      "overall_rank": 502,
       "position_rank": 116,
       "adp_value_gap": null
     },
@@ -111631,7 +112001,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 504,
+      "overall_rank": 503,
       "position_rank": 117,
       "adp_value_gap": null
     },
@@ -111678,7 +112048,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 505,
+      "overall_rank": 504,
       "position_rank": 118,
       "adp_value_gap": null
     },
@@ -111823,7 +112193,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 506,
+      "overall_rank": 505,
       "position_rank": 119,
       "adp_value_gap": null
     },
@@ -111870,7 +112240,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 507,
+      "overall_rank": 506,
       "position_rank": 120,
       "adp_value_gap": null
     },
@@ -111943,7 +112313,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 508,
+      "overall_rank": 507,
       "position_rank": 121,
       "adp_value_gap": null
     },
@@ -112008,7 +112378,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 509,
+      "overall_rank": 508,
       "position_rank": 122,
       "adp_value_gap": null
     },
@@ -112088,7 +112458,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 510,
+      "overall_rank": 509,
       "position_rank": 123,
       "adp_value_gap": null
     },
@@ -112135,7 +112505,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 511,
+      "overall_rank": 510,
       "position_rank": 124,
       "adp_value_gap": null
     },
@@ -112216,7 +112586,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 512,
+      "overall_rank": 511,
       "position_rank": 125,
       "adp_value_gap": null
     },
@@ -112263,7 +112633,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 513,
+      "overall_rank": 512,
       "position_rank": 126,
       "adp_value_gap": null
     },
@@ -112310,7 +112680,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 514,
+      "overall_rank": 513,
       "position_rank": 127,
       "adp_value_gap": null
     },
@@ -112499,7 +112869,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 515,
+      "overall_rank": 514,
       "position_rank": 128,
       "adp_value_gap": null
     },
@@ -112564,7 +112934,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 516,
+      "overall_rank": 515,
       "position_rank": 129,
       "adp_value_gap": null
     },
@@ -112611,7 +112981,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 517,
+      "overall_rank": 516,
       "position_rank": 130,
       "adp_value_gap": null
     },
@@ -112658,7 +113028,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 518,
+      "overall_rank": 517,
       "position_rank": 131,
       "adp_value_gap": null
     },
@@ -112705,7 +113075,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 519,
+      "overall_rank": 518,
       "position_rank": 132,
       "adp_value_gap": null
     },
@@ -112752,7 +113122,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 520,
+      "overall_rank": 519,
       "position_rank": 133,
       "adp_value_gap": null
     },
@@ -112799,7 +113169,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 521,
+      "overall_rank": 520,
       "position_rank": 134,
       "adp_value_gap": null
     },
@@ -112837,9 +113207,10 @@
         4,
         5,
         6,
-        13
+        13,
+        14
       ],
-      "boxscore_listed_games": 5,
+      "boxscore_listed_games": 6,
       "weekly_usage": [
         {
           "week": 2,
@@ -112915,6 +113286,21 @@
               "TD": "0"
             }
           }
+        },
+        {
+          "week": 14,
+          "event_id": "401873109",
+          "categories": {
+            "defensive": {
+              "TOT": "1",
+              "SOLO": "1",
+              "SACKS": "0",
+              "TFL": "0",
+              "PD": "0",
+              "QB HTS": "0",
+              "TD": "0"
+            }
+          }
         }
       ],
       "injury_records": [],
@@ -112928,7 +113314,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 522,
+      "overall_rank": 521,
       "position_rank": 135,
       "adp_value_gap": null
     },
@@ -112975,7 +113361,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 523,
+      "overall_rank": 522,
       "position_rank": 136,
       "adp_value_gap": null
     },
@@ -113039,7 +113425,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 524,
+      "overall_rank": 523,
       "position_rank": 137,
       "adp_value_gap": null
     },
@@ -113086,7 +113472,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 525,
+      "overall_rank": 524,
       "position_rank": 138,
       "adp_value_gap": null
     },
@@ -113133,7 +113519,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 526,
+      "overall_rank": 525,
       "position_rank": 139,
       "adp_value_gap": null
     },
@@ -113180,7 +113566,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 527,
+      "overall_rank": 526,
       "position_rank": 140,
       "adp_value_gap": null
     },
@@ -113260,7 +113646,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 528,
+      "overall_rank": 527,
       "position_rank": 141,
       "adp_value_gap": null
     },
@@ -113506,7 +113892,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 529,
+      "overall_rank": 528,
       "position_rank": 142,
       "adp_value_gap": null
     },
@@ -113796,7 +114182,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 530,
+      "overall_rank": 529,
       "position_rank": 143,
       "adp_value_gap": null
     },
@@ -113843,7 +114229,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 531,
+      "overall_rank": 530,
       "position_rank": 144,
       "adp_value_gap": null
     },
@@ -113890,7 +114276,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 532,
+      "overall_rank": 531,
       "position_rank": 145,
       "adp_value_gap": null
     },
@@ -113937,7 +114323,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 533,
+      "overall_rank": 532,
       "position_rank": 146,
       "adp_value_gap": null
     },
@@ -113984,7 +114370,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 534,
+      "overall_rank": 533,
       "position_rank": 147,
       "adp_value_gap": null
     },
@@ -114045,7 +114431,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 535,
+      "overall_rank": 534,
       "position_rank": 148,
       "adp_value_gap": null
     },
@@ -114092,7 +114478,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 536,
+      "overall_rank": 535,
       "position_rank": 149,
       "adp_value_gap": null
     },
@@ -114173,7 +114559,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 537,
+      "overall_rank": 536,
       "position_rank": 150,
       "adp_value_gap": null
     },
@@ -114220,7 +114606,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 538,
+      "overall_rank": 537,
       "position_rank": 151,
       "adp_value_gap": null
     },
@@ -114267,7 +114653,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 539,
+      "overall_rank": 538,
       "position_rank": 152,
       "adp_value_gap": null
     },
@@ -114418,7 +114804,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 540,
+      "overall_rank": 539,
       "position_rank": 153,
       "adp_value_gap": null
     },
@@ -114511,7 +114897,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 541,
+      "overall_rank": 540,
       "position_rank": 154,
       "adp_value_gap": null
     },
@@ -114558,7 +114944,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 542,
+      "overall_rank": 541,
       "position_rank": 155,
       "adp_value_gap": null
     },
@@ -114628,7 +115014,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 543,
+      "overall_rank": 542,
       "position_rank": 156,
       "adp_value_gap": null
     },
@@ -114675,7 +115061,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 544,
+      "overall_rank": 543,
       "position_rank": 157,
       "adp_value_gap": null
     },
@@ -114740,7 +115126,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 545,
+      "overall_rank": 544,
       "position_rank": 158,
       "adp_value_gap": null
     },
@@ -114810,7 +115196,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 546,
+      "overall_rank": 545,
       "position_rank": 159,
       "adp_value_gap": null
     },
@@ -115109,7 +115495,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 547,
+      "overall_rank": 546,
       "position_rank": 105,
       "adp_value_gap": null
     },
@@ -115189,7 +115575,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 548,
+      "overall_rank": 547,
       "position_rank": 106,
       "adp_value_gap": null
     },
@@ -115348,7 +115734,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 549,
+      "overall_rank": 548,
       "position_rank": 107,
       "adp_value_gap": null
     },
@@ -115663,7 +116049,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 550,
+      "overall_rank": 549,
       "position_rank": 172,
       "adp_value_gap": null
     },
@@ -115808,8 +116194,8 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 551,
-      "position_rank": 40,
+      "overall_rank": 550,
+      "position_rank": 39,
       "adp_value_gap": null
     },
     {
@@ -115981,7 +116367,7 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 552,
+      "overall_rank": 551,
       "position_rank": 108,
       "adp_value_gap": null
     },
@@ -116075,8 +116461,204 @@
       "average_expert_rank": null,
       "average_adp": null,
       "2027_projection": null,
-      "overall_rank": 553,
+      "overall_rank": 552,
       "position_rank": 173,
+      "adp_value_gap": null
+    },
+    {
+      "player_id": "4240391",
+      "name": "Tommy DeVito",
+      "position": "QB",
+      "team_id": 17,
+      "draft_score": -3.239,
+      "sample_confidence": 1.0,
+      "recorded_weeks": 13,
+      "total_points": 48.62,
+      "average": 3.74,
+      "median": 0.0,
+      "floor": 0.0,
+      "ceiling": 2.82,
+      "standard_deviation": 6.61,
+      "weekly_points": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 1.4,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.84,
+        "10": 7.14,
+        "12": 14.72,
+        "13": 21.7,
+        "14": 2.82
+      },
+      "boxscore_listed_weeks": [
+        3,
+        9,
+        10,
+        12,
+        13,
+        14
+      ],
+      "boxscore_listed_games": 6,
+      "weekly_usage": [
+        {
+          "week": 3,
+          "event_id": "401872957",
+          "categories": {
+            "passing": {
+              "C/ATT": "3/5",
+              "YDS": "30",
+              "AVG": "6.0",
+              "TD": "0",
+              "INT": "0",
+              "SACKS": "0-0",
+              "QBR": "10.2",
+              "RTG": "77.1"
+            },
+            "rushing": {
+              "CAR": "1",
+              "YDS": "2",
+              "AVG": "2.0",
+              "TD": "0",
+              "LONG": "2"
+            }
+          }
+        },
+        {
+          "week": 9,
+          "event_id": "401873049",
+          "categories": {
+            "passing": {
+              "C/ATT": "1/3",
+              "YDS": "21",
+              "AVG": "7.0",
+              "TD": "0",
+              "INT": "0",
+              "SACKS": "0-0",
+              "QBR": "44.7",
+              "RTG": "59.0"
+            }
+          }
+        },
+        {
+          "week": 10,
+          "event_id": "401873053",
+          "categories": {
+            "passing": {
+              "C/ATT": "12/24",
+              "YDS": "81",
+              "AVG": "3.4",
+              "TD": "1",
+              "INT": "1",
+              "SACKS": "4-37",
+              "QBR": "12.6",
+              "RTG": "54.3"
+            },
+            "rushing": {
+              "CAR": "4",
+              "YDS": "19",
+              "AVG": "4.8",
+              "TD": "0",
+              "LONG": "11"
+            }
+          }
+        },
+        {
+          "week": 12,
+          "event_id": "401873093",
+          "categories": {
+            "passing": {
+              "C/ATT": "17/22",
+              "YDS": "188",
+              "AVG": "8.5",
+              "TD": "2",
+              "INT": "1",
+              "SACKS": "2-14",
+              "QBR": "53.9",
+              "RTG": "113.4"
+            },
+            "rushing": {
+              "CAR": "2",
+              "YDS": "12",
+              "AVG": "6.0",
+              "TD": "0",
+              "LONG": "12"
+            },
+            "fumbles": {
+              "FUM": "1",
+              "LOST": "0",
+              "REC": "0"
+            }
+          }
+        },
+        {
+          "week": 13,
+          "event_id": "401873105",
+          "categories": {
+            "passing": {
+              "C/ATT": "19/25",
+              "YDS": "265",
+              "AVG": "10.6",
+              "TD": "2",
+              "INT": "0",
+              "SACKS": "6-43",
+              "QBR": "70.4",
+              "RTG": "136.2"
+            },
+            "rushing": {
+              "CAR": "6",
+              "YDS": "31",
+              "AVG": "5.2",
+              "TD": "0",
+              "LONG": "16"
+            },
+            "fumbles": {
+              "FUM": "1",
+              "LOST": "0",
+              "REC": "0"
+            }
+          }
+        },
+        {
+          "week": 14,
+          "event_id": "401873109",
+          "categories": {
+            "passing": {
+              "C/ATT": "16/33",
+              "YDS": "163",
+              "AVG": "4.9",
+              "TD": "0",
+              "INT": "2",
+              "SACKS": "3-24",
+              "QBR": "35.2",
+              "RTG": "37.8"
+            },
+            "rushing": {
+              "CAR": "3",
+              "YDS": "3",
+              "AVG": "1.0",
+              "TD": "0",
+              "LONG": "3"
+            }
+          }
+        }
+      ],
+      "injury_records": [],
+      "missing_scoring_weeks": [
+        11
+      ],
+      "injury_absences_confirmed": null,
+      "games_missed_confirmed": null,
+      "2026_draft_pick": null,
+      "expert_rankings": [],
+      "average_expert_rank": null,
+      "average_adp": null,
+      "2027_projection": null,
+      "overall_rank": 553,
+      "position_rank": 40,
       "adp_value_gap": null
     },
     {
@@ -121085,6 +121667,28 @@
           },
           "source": "ESPN game injury data",
           "event_id": "401873106"
+        },
+        {
+          "player_id": "2573079",
+          "name": "Carson Wentz",
+          "week": 14,
+          "team_id": "16",
+          "status": "Out",
+          "type": "out",
+          "details": {
+            "fantasyStatus": {
+              "description": "INACTIVE",
+              "abbreviation": "INACTIVE",
+              "displayDescription": "Inactive"
+            },
+            "type": "Coach's Decision",
+            "location": "Other",
+            "detail": "Not Specified",
+            "side": "Not Specified",
+            "returnDate": "2026-12-20"
+          },
+          "source": "ESPN game injury data",
+          "event_id": "401873109"
         }
       ],
       "missing_scoring_weeks": [
@@ -126744,9 +127348,10 @@
       },
       "boxscore_listed_weeks": [
         2,
-        10
+        10,
+        14
       ],
-      "boxscore_listed_games": 2,
+      "boxscore_listed_games": 3,
       "weekly_usage": [
         {
           "week": 2,
@@ -126788,6 +127393,21 @@
               "LOST": "0",
               "REC": "0"
             },
+            "defensive": {
+              "TOT": "1",
+              "SOLO": "1",
+              "SACKS": "0",
+              "TFL": "0",
+              "PD": "0",
+              "QB HTS": "0",
+              "TD": "0"
+            }
+          }
+        },
+        {
+          "week": 14,
+          "event_id": "401873109",
+          "categories": {
             "defensive": {
               "TOT": "1",
               "SOLO": "1",

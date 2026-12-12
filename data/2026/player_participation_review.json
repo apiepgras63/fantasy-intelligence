@@ -1,6 +1,6 @@
 {
   "season": "2026",
-  "updated_at_utc": "2026-12-11T04:17:53.868351+00:00",
+  "updated_at_utc": "2026-12-12T07:14:38.537586+00:00",
   "status": "requires_independent_verification",
   "note": "Missing fantasy scoring records are not proof of injury, inactivity, or a missed NFL game.",
   "players": [
@@ -978,13 +978,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 5083076,
-      "name": "Harold Fannin Jr.",
-      "position": "TE",
-      "recorded_weeks": 12,
+      "player_id": -16016,
+      "name": "Vikings D/ST",
+      "position": "D/ST",
+      "recorded_weeks": 13,
       "missing_scoring_weeks": [
-        11,
-        14
+        6
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -992,12 +991,13 @@
       "review_priority": "normal"
     },
     {
-      "player_id": -16016,
-      "name": "Vikings D/ST",
-      "position": "D/ST",
-      "recorded_weeks": 13,
+      "player_id": 5083076,
+      "name": "Harold Fannin Jr.",
+      "position": "TE",
+      "recorded_weeks": 12,
       "missing_scoring_weeks": [
-        6
+        11,
+        14
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3860,19 +3860,6 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4240391,
-      "name": "Tommy DeVito",
-      "position": "QB",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        11
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
       "player_id": 4608810,
       "name": "Tez Johnson",
       "position": "WR",
@@ -3946,6 +3933,19 @@
       "missing_scoring_weeks": [
         8,
         14
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4240391,
+      "name": "Tommy DeVito",
+      "position": "QB",
+      "recorded_weeks": 13,
+      "missing_scoring_weeks": [
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",

@@ -1,6 +1,6 @@
 {
   "season": "2026",
-  "updated_at_utc": "2026-12-11T04:17:53.868351+00:00",
+  "updated_at_utc": "2026-12-12T07:14:38.537586+00:00",
   "player_count": 788,
   "methodology": {
     "sample": "Weeks with recorded fantasy points",
@@ -778,11 +778,11 @@
       "position_id": 1,
       "team_id": 16,
       "weeks_with_records": 14,
-      "total_points": 230.64,
+      "total_points": 230.54,
       "average": 16.47,
       "median": 16.95,
-      "standard_deviation": 6.4,
-      "lowest_recorded_week": 4.64,
+      "standard_deviation": 6.41,
+      "lowest_recorded_week": 4.54,
       "highest_recorded_week": 28.18,
       "lower_quartile_score": 12.64,
       "upper_quartile_score": 20.4,
@@ -803,7 +803,7 @@
         "11": 7.4,
         "12": 9.24,
         "13": 21.68,
-        "14": 4.64
+        "14": 4.54
       }
     },
     {
@@ -2366,10 +2366,10 @@
       "position_id": 16,
       "team_id": 16,
       "weeks_with_records": 13,
-      "total_points": 140.0,
-      "average": 10.77,
+      "total_points": 142.0,
+      "average": 10.92,
       "median": 11.0,
-      "standard_deviation": 6.03,
+      "standard_deviation": 6.06,
       "lowest_recorded_week": 0.0,
       "highest_recorded_week": 21.0,
       "lower_quartile_score": 6.0,
@@ -2390,7 +2390,7 @@
         "11": 0.0,
         "12": 17.0,
         "13": 6.0,
-        "14": 11.0
+        "14": 13.0
       }
     },
     {
@@ -12421,40 +12421,6 @@
       }
     },
     {
-      "player_id": 4240391,
-      "name": "Tommy DeVito",
-      "position": "QB",
-      "position_id": 1,
-      "team_id": 17,
-      "weeks_with_records": 13,
-      "total_points": 50.62,
-      "average": 3.89,
-      "median": 0.0,
-      "standard_deviation": 6.61,
-      "lowest_recorded_week": 0.0,
-      "highest_recorded_week": 21.7,
-      "lower_quartile_score": 0.0,
-      "upper_quartile_score": 4.82,
-      "position_threshold": 20,
-      "weeks_meeting_threshold": 1,
-      "threshold_hit_rate_pct": 7.7,
-      "weekly_points": {
-        "1": 0.0,
-        "2": 0.0,
-        "3": 1.4,
-        "4": 0.0,
-        "5": 0.0,
-        "6": 0.0,
-        "7": 0.0,
-        "8": 0.0,
-        "9": 0.84,
-        "10": 7.14,
-        "12": 14.72,
-        "13": 21.7,
-        "14": 4.82
-      }
-    },
-    {
       "player_id": 3121422,
       "name": "Terry McLaurin",
       "position": "WR",
@@ -12514,6 +12480,40 @@
         "11": 0.0,
         "12": 0.0,
         "13": 0.0
+      }
+    },
+    {
+      "player_id": 4240391,
+      "name": "Tommy DeVito",
+      "position": "QB",
+      "position_id": 1,
+      "team_id": 17,
+      "weeks_with_records": 13,
+      "total_points": 48.62,
+      "average": 3.74,
+      "median": 0.0,
+      "standard_deviation": 6.61,
+      "lowest_recorded_week": 0.0,
+      "highest_recorded_week": 21.7,
+      "lower_quartile_score": 0.0,
+      "upper_quartile_score": 2.82,
+      "position_threshold": 20,
+      "weeks_meeting_threshold": 1,
+      "threshold_hit_rate_pct": 7.7,
+      "weekly_points": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 1.4,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.84,
+        "10": 7.14,
+        "12": 14.72,
+        "13": 21.7,
+        "14": 2.82
       }
     },
     {
