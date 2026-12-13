@@ -1,6 +1,6 @@
 {
   "season": "2026",
-  "updated_at_utc": "2026-12-12T07:14:38.537586+00:00",
+  "updated_at_utc": "2026-12-13T05:43:55.984011+00:00",
   "total_players": 1068,
   "total_stored_stat_entries": 12757,
   "valid_weekly_scoring_entries": 8644,
@@ -1425,11 +1425,6 @@
       "team_id": "0"
     },
     {
-      "player_id": 4578436,
-      "name": "Coleman Owen",
-      "team_id": "0"
-    },
-    {
       "player_id": 4589248,
       "name": "Tyreik McAllister",
       "team_id": "0"
@@ -1527,6 +1522,11 @@
     {
       "player_id": 4690143,
       "name": "LaJohntay Wester",
+      "team_id": "0"
+    },
+    {
+      "player_id": 4691889,
+      "name": "Greg Desrosiers Jr.",
       "team_id": "0"
     },
     {
@@ -1634,7 +1634,7 @@
     "nonfinal_game_score_count": 0,
     "unknown_team_id_count": 322,
     "other_stat_entry_count": 4113,
-    "original_bye_flags_before_correction": 278,
+    "original_bye_flags_before_correction": 279,
     "scoring_team_conflicts_needing_review": 16
   },
   "limitations": [
@@ -3205,34 +3205,6 @@
       "points": 2.0
     },
     {
-      "player_id": 4578436,
-      "name": "Coleman Owen",
-      "team_id": "0",
-      "week": 6,
-      "points": 0.0
-    },
-    {
-      "player_id": 4578436,
-      "name": "Coleman Owen",
-      "team_id": "0",
-      "week": 7,
-      "points": 0.0
-    },
-    {
-      "player_id": 4578436,
-      "name": "Coleman Owen",
-      "team_id": "0",
-      "week": 8,
-      "points": -2.0
-    },
-    {
-      "player_id": 4578436,
-      "name": "Coleman Owen",
-      "team_id": "0",
-      "week": 9,
-      "points": 0.0
-    },
-    {
       "player_id": 4602788,
       "name": "Jackson Meeks",
       "team_id": "0",
@@ -3478,6 +3450,41 @@
       "points": -2.0
     },
     {
+      "player_id": 4691889,
+      "name": "Greg Desrosiers Jr.",
+      "team_id": "0",
+      "week": 9,
+      "points": 2.0
+    },
+    {
+      "player_id": 4691889,
+      "name": "Greg Desrosiers Jr.",
+      "team_id": "0",
+      "week": 10,
+      "points": 0.0
+    },
+    {
+      "player_id": 4691889,
+      "name": "Greg Desrosiers Jr.",
+      "team_id": "0",
+      "week": 11,
+      "points": 0.0
+    },
+    {
+      "player_id": 4691889,
+      "name": "Greg Desrosiers Jr.",
+      "team_id": "0",
+      "week": 12,
+      "points": 0.0
+    },
+    {
+      "player_id": 4691889,
+      "name": "Greg Desrosiers Jr.",
+      "team_id": "0",
+      "week": 13,
+      "points": 1.7
+    },
+    {
       "player_id": 4698191,
       "name": "Chris Collier",
       "team_id": "0",
@@ -3592,7 +3599,7 @@
   ],
   "bye_classification_correction": {
     "season": "2026",
-    "updated_at_utc": "2026-12-12T07:14:38.537586+00:00",
+    "updated_at_utc": "2026-12-13T05:43:55.984011+00:00",
     "method": "Confirmed team byes are assigned only to D/ST entries with verified NFL team IDs. Individual player byes remain unverified without historical team assignments.",
     "unknown_team_weeks": 4508,
     "historical_team_unverified_weeks": 9996,
