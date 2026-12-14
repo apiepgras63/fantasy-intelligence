@@ -156,7 +156,7 @@
           "name": "Sione Vaki",
           "position_id": 2,
           "lineup_slot_id": 20,
-          "injury_status": "ACTIVE",
+          "injury_status": "QUESTIONABLE",
           "pro_team_id": 8,
           "acquisition_type": "ADD"
         }
@@ -366,7 +366,7 @@
           "name": "Ollie Gordon II",
           "position_id": 2,
           "lineup_slot_id": 20,
-          "injury_status": "DOUBTFUL",
+          "injury_status": "OUT",
           "pro_team_id": 15,
           "acquisition_type": "ADD"
         },
@@ -375,7 +375,7 @@
           "name": "Tank Dell",
           "position_id": 3,
           "lineup_slot_id": 20,
-          "injury_status": "QUESTIONABLE",
+          "injury_status": "ACTIVE",
           "pro_team_id": 34,
           "acquisition_type": "ADD"
         },
@@ -393,7 +393,7 @@
           "name": "Caleb Douglas",
           "position_id": 3,
           "lineup_slot_id": 4,
-          "injury_status": "ACTIVE",
+          "injury_status": "QUESTIONABLE",
           "pro_team_id": 15,
           "acquisition_type": "ADD"
         },
@@ -434,15 +434,6 @@
           "acquisition_type": "ADD"
         },
         {
-          "player_id": 4887558,
-          "name": "Emanuel Wilson",
-          "position_id": 2,
-          "lineup_slot_id": 20,
-          "injury_status": "ACTIVE",
-          "pro_team_id": 26,
-          "acquisition_type": "ADD"
-        },
-        {
           "player_id": 3124679,
           "name": "Jason Sanders",
           "position_id": 5,
@@ -480,7 +471,7 @@
           "name": "Jahmyr Gibbs",
           "position_id": 2,
           "lineup_slot_id": 2,
-          "injury_status": "QUESTIONABLE",
+          "injury_status": "OUT",
           "pro_team_id": 8,
           "acquisition_type": "DRAFT"
         },
@@ -543,7 +534,7 @@
           "name": "Patrick Mahomes",
           "position_id": 1,
           "lineup_slot_id": 0,
-          "injury_status": "ACTIVE",
+          "injury_status": "QUESTIONABLE",
           "pro_team_id": 12,
           "acquisition_type": "DRAFT"
         },
@@ -684,7 +675,7 @@
           "name": "Mike Evans",
           "position_id": 3,
           "lineup_slot_id": 23,
-          "injury_status": "QUESTIONABLE",
+          "injury_status": "ACTIVE",
           "pro_team_id": 25,
           "acquisition_type": "DRAFT"
         },
@@ -816,7 +807,7 @@
           "name": "Josh Jacobs",
           "position_id": 2,
           "lineup_slot_id": 2,
-          "injury_status": "QUESTIONABLE",
+          "injury_status": "ACTIVE",
           "pro_team_id": 9,
           "acquisition_type": "DRAFT"
         },
@@ -993,7 +984,7 @@
           "name": "Tucker Kraft",
           "position_id": 4,
           "lineup_slot_id": 20,
-          "injury_status": "ACTIVE",
+          "injury_status": "OUT",
           "pro_team_id": 9,
           "acquisition_type": "DRAFT"
         },
@@ -1206,7 +1197,7 @@
           "name": "Tre' Harris",
           "position_id": 3,
           "lineup_slot_id": 20,
-          "injury_status": "QUESTIONABLE",
+          "injury_status": "OUT",
           "pro_team_id": 24,
           "acquisition_type": "ADD"
         },
@@ -1301,7 +1292,7 @@
           "player_id": -16034,
           "name": "Texans D/ST",
           "position_id": 16,
-          "lineup_slot_id": 20,
+          "lineup_slot_id": 16,
           "injury_status": null,
           "pro_team_id": 34,
           "acquisition_type": "DRAFT"
@@ -1356,7 +1347,7 @@
           "name": "Denzel Boston",
           "position_id": 3,
           "lineup_slot_id": 20,
-          "injury_status": "ACTIVE",
+          "injury_status": "QUESTIONABLE",
           "pro_team_id": 5,
           "acquisition_type": "DRAFT"
         },
@@ -1373,18 +1364,9 @@
           "player_id": -16009,
           "name": "Packers D/ST",
           "position_id": 16,
-          "lineup_slot_id": 16,
+          "lineup_slot_id": 20,
           "injury_status": null,
           "pro_team_id": 9,
-          "acquisition_type": "DRAFT"
-        },
-        {
-          "player_id": 2576925,
-          "name": "Darren Waller",
-          "position_id": 4,
-          "lineup_slot_id": 6,
-          "injury_status": "QUESTIONABLE",
-          "pro_team_id": 29,
           "acquisition_type": "DRAFT"
         },
         {
@@ -1410,8 +1392,17 @@
           "name": "Darnell Mooney",
           "position_id": 3,
           "lineup_slot_id": 20,
-          "injury_status": "ACTIVE",
+          "injury_status": "QUESTIONABLE",
           "pro_team_id": 19,
+          "acquisition_type": "ADD"
+        },
+        {
+          "player_id": 4242557,
+          "name": "Colby Parkinson",
+          "position_id": 4,
+          "lineup_slot_id": 6,
+          "injury_status": "ACTIVE",
+          "pro_team_id": 14,
           "acquisition_type": "ADD"
         }
       ]
@@ -1442,8 +1433,8 @@
           "player_id": 4259545,
           "name": "D'Andre Swift",
           "position_id": 2,
-          "lineup_slot_id": 23,
-          "injury_status": "QUESTIONABLE",
+          "lineup_slot_id": 20,
+          "injury_status": "OUT",
           "pro_team_id": 3,
           "acquisition_type": "DRAFT"
         },
@@ -1515,7 +1506,7 @@
           "name": "Harrison Butker",
           "position_id": 5,
           "lineup_slot_id": 20,
-          "injury_status": "ACTIVE",
+          "injury_status": "OUT",
           "pro_team_id": 12,
           "acquisition_type": "ADD"
         },
@@ -1532,8 +1523,8 @@
           "player_id": 3126486,
           "name": "Deebo Samuel Sr.",
           "position_id": 3,
-          "lineup_slot_id": 20,
-          "injury_status": "QUESTIONABLE",
+          "lineup_slot_id": 23,
+          "injury_status": "ACTIVE",
           "pro_team_id": 25,
           "acquisition_type": "ADD"
         },
@@ -1797,7 +1788,7 @@
           "name": "Isiah Pacheco",
           "position_id": 2,
           "lineup_slot_id": 21,
-          "injury_status": "QUESTIONABLE",
+          "injury_status": "ACTIVE",
           "pro_team_id": 8,
           "acquisition_type": "DRAFT"
         },
@@ -1851,7 +1842,7 @@
           "name": "Chris Godwin Jr.",
           "position_id": 3,
           "lineup_slot_id": 20,
-          "injury_status": "QUESTIONABLE",
+          "injury_status": "OUT",
           "pro_team_id": 27,
           "acquisition_type": "ADD"
         },
@@ -1911,7 +1902,7 @@
           "name": "Brock Bowers",
           "position_id": 4,
           "lineup_slot_id": 21,
-          "injury_status": "QUESTIONABLE",
+          "injury_status": "ACTIVE",
           "pro_team_id": 13,
           "acquisition_type": "DRAFT"
         },
@@ -1956,7 +1947,7 @@
           "name": "Rashod Bateman",
           "position_id": 3,
           "lineup_slot_id": 20,
-          "injury_status": "DOUBTFUL",
+          "injury_status": "OUT",
           "pro_team_id": 33,
           "acquisition_type": "DRAFT"
         },
@@ -1982,7 +1973,7 @@
           "player_id": 4837248,
           "name": "Fernando Mendoza",
           "position_id": 1,
-          "lineup_slot_id": 20,
+          "lineup_slot_id": 0,
           "injury_status": "ACTIVE",
           "pro_team_id": 13,
           "acquisition_type": "ADD"
@@ -2000,7 +1991,7 @@
           "player_id": -16013,
           "name": "Raiders D/ST",
           "position_id": 16,
-          "lineup_slot_id": 20,
+          "lineup_slot_id": 16,
           "injury_status": null,
           "pro_team_id": 13,
           "acquisition_type": "ADD"
@@ -2009,7 +2000,7 @@
           "player_id": 3912547,
           "name": "Sam Darnold",
           "position_id": 1,
-          "lineup_slot_id": 0,
+          "lineup_slot_id": 20,
           "injury_status": "ACTIVE",
           "pro_team_id": 26,
           "acquisition_type": "ADD"
@@ -2019,18 +2010,9 @@
           "name": "Kyle Pitts Sr.",
           "position_id": 4,
           "lineup_slot_id": 6,
-          "injury_status": "QUESTIONABLE",
+          "injury_status": "ACTIVE",
           "pro_team_id": 1,
           "acquisition_type": "ADD"
-        },
-        {
-          "player_id": 4038815,
-          "name": "Rico Dowdle",
-          "position_id": 2,
-          "lineup_slot_id": 2,
-          "injury_status": "QUESTIONABLE",
-          "pro_team_id": 23,
-          "acquisition_type": "TRADE"
         },
         {
           "player_id": 4831959,
@@ -2045,9 +2027,18 @@
           "player_id": -16022,
           "name": "Cardinals D/ST",
           "position_id": 16,
-          "lineup_slot_id": 16,
+          "lineup_slot_id": 20,
           "injury_status": null,
           "pro_team_id": 22,
+          "acquisition_type": "ADD"
+        },
+        {
+          "player_id": 4596334,
+          "name": "Keaton Mitchell",
+          "position_id": 2,
+          "lineup_slot_id": 2,
+          "injury_status": "ACTIVE",
+          "pro_team_id": 24,
           "acquisition_type": "ADD"
         }
       ]

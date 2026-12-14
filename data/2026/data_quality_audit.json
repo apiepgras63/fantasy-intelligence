@@ -1,9 +1,9 @@
 {
   "season": "2026",
-  "updated_at_utc": "2026-12-13T05:43:55.984011+00:00",
-  "total_players": 1068,
-  "total_stored_stat_entries": 12757,
-  "valid_weekly_scoring_entries": 8644,
+  "updated_at_utc": "2026-12-14T05:19:04.233311+00:00",
+  "total_players": 1069,
+  "total_stored_stat_entries": 13364,
+  "valid_weekly_scoring_entries": 9251,
   "other_stat_entries": 4113,
   "duplicate_player_week_records": [],
   "scores_on_scheduled_byes": [],
@@ -690,11 +690,6 @@
       "team_id": "0"
     },
     {
-      "player_id": 4040774,
-      "name": "Harrison Bryant",
-      "team_id": "0"
-    },
-    {
       "player_id": 4040980,
       "name": "Irv Smith Jr.",
       "team_id": "0"
@@ -772,11 +767,6 @@
     {
       "player_id": 4240350,
       "name": "Xazavian Valladay",
-      "team_id": "0"
-    },
-    {
-      "player_id": 4240573,
-      "name": "Ihmir Smith-Marsette",
       "team_id": "0"
     },
     {
@@ -1140,11 +1130,6 @@
       "team_id": "0"
     },
     {
-      "player_id": 4372071,
-      "name": "Hassan Haskins",
-      "team_id": "0"
-    },
-    {
       "player_id": 4372526,
       "name": "Deneric Prince",
       "team_id": "0"
@@ -1435,11 +1420,6 @@
       "team_id": "0"
     },
     {
-      "player_id": 4596439,
-      "name": "Dominic Lovett",
-      "team_id": "0"
-    },
-    {
       "player_id": 4596545,
       "name": "CJ Dippre",
       "team_id": "0"
@@ -1625,14 +1605,14 @@
     "source_0_split_0": 2004,
     "source_1_split_0": 1592,
     "source_1_split_2": 467,
-    "source_0_split_1": 8644,
+    "source_0_split_1": 9251,
     "source_1_split_1": 50
   },
   "summary": {
     "duplicate_player_week_count": 0,
     "scores_on_scheduled_byes_count": 0,
     "nonfinal_game_score_count": 0,
-    "unknown_team_id_count": 322,
+    "unknown_team_id_count": 318,
     "other_stat_entry_count": 4113,
     "original_bye_flags_before_correction": 279,
     "scoring_team_conflicts_needing_review": 16
@@ -3599,10 +3579,10 @@
   ],
   "bye_classification_correction": {
     "season": "2026",
-    "updated_at_utc": "2026-12-13T05:43:55.984011+00:00",
+    "updated_at_utc": "2026-12-14T05:19:04.233311+00:00",
     "method": "Confirmed team byes are assigned only to D/ST entries with verified NFL team IDs. Individual player byes remain unverified without historical team assignments.",
-    "unknown_team_weeks": 4508,
-    "historical_team_unverified_weeks": 9996,
+    "unknown_team_weeks": 4452,
+    "historical_team_unverified_weeks": 10066,
     "confirmed_dst_byes": 32,
     "scoring_team_conflicts": 16
   }
