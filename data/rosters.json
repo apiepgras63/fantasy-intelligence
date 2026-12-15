@@ -1,7 +1,7 @@
 {
   "league_id": "924923029",
   "season": 2026,
-  "scoring_period": 14,
+  "scoring_period": 15,
   "teams": [
     {
       "team_id": 1,
@@ -234,7 +234,7 @@
           "name": "Trevor Lawrence",
           "position_id": 1,
           "lineup_slot_id": 20,
-          "injury_status": "ACTIVE",
+          "injury_status": "QUESTIONABLE",
           "pro_team_id": 30,
           "acquisition_type": "DRAFT"
         },
@@ -638,7 +638,7 @@
           "player_id": 4685382,
           "name": "Omarion Hampton",
           "position_id": 2,
-          "lineup_slot_id": 2,
+          "lineup_slot_id": 20,
           "injury_status": "ACTIVE",
           "pro_team_id": 24,
           "acquisition_type": "DRAFT"
@@ -647,7 +647,7 @@
           "player_id": 4361579,
           "name": "Javonte Williams",
           "position_id": 2,
-          "lineup_slot_id": 20,
+          "lineup_slot_id": 2,
           "injury_status": "QUESTIONABLE",
           "pro_team_id": 6,
           "acquisition_type": "DRAFT"
@@ -665,7 +665,7 @@
           "player_id": 4431299,
           "name": "Rome Odunze",
           "position_id": 3,
-          "lineup_slot_id": 4,
+          "lineup_slot_id": 23,
           "injury_status": "ACTIVE",
           "pro_team_id": 3,
           "acquisition_type": "DRAFT"
@@ -674,8 +674,8 @@
           "player_id": 16737,
           "name": "Mike Evans",
           "position_id": 3,
-          "lineup_slot_id": 23,
-          "injury_status": "ACTIVE",
+          "lineup_slot_id": 4,
+          "injury_status": "QUESTIONABLE",
           "pro_team_id": 25,
           "acquisition_type": "DRAFT"
         },
@@ -815,8 +815,8 @@
           "player_id": 4882093,
           "name": "Bhayshul Tuten",
           "position_id": 2,
-          "lineup_slot_id": 21,
-          "injury_status": "QUESTIONABLE",
+          "lineup_slot_id": 2,
+          "injury_status": "ACTIVE",
           "pro_team_id": 30,
           "acquisition_type": "DRAFT"
         },
@@ -932,8 +932,8 @@
           "player_id": 4362619,
           "name": "Chris Rodriguez Jr.",
           "position_id": 2,
-          "lineup_slot_id": 2,
-          "injury_status": "ACTIVE",
+          "lineup_slot_id": 21,
+          "injury_status": "OUT",
           "pro_team_id": 30,
           "acquisition_type": "ADD"
         }
@@ -1506,7 +1506,7 @@
           "name": "Harrison Butker",
           "position_id": 5,
           "lineup_slot_id": 20,
-          "injury_status": "OUT",
+          "injury_status": "ACTIVE",
           "pro_team_id": 12,
           "acquisition_type": "ADD"
         },
@@ -1524,7 +1524,7 @@
           "name": "Deebo Samuel Sr.",
           "position_id": 3,
           "lineup_slot_id": 23,
-          "injury_status": "ACTIVE",
+          "injury_status": "QUESTIONABLE",
           "pro_team_id": 25,
           "acquisition_type": "ADD"
         },
