@@ -20,7 +20,7 @@
           "player_id": 4429615,
           "name": "Zay Flowers",
           "position_id": 3,
-          "lineup_slot_id": 4,
+          "lineup_slot_id": 23,
           "injury_status": "QUESTIONABLE",
           "pro_team_id": 33,
           "acquisition_type": "DRAFT"
@@ -74,7 +74,7 @@
           "player_id": 4374302,
           "name": "Amon-Ra St. Brown",
           "position_id": 3,
-          "lineup_slot_id": 23,
+          "lineup_slot_id": 4,
           "injury_status": "ACTIVE",
           "pro_team_id": 8,
           "acquisition_type": "TRADE"
@@ -86,15 +86,6 @@
           "lineup_slot_id": 20,
           "injury_status": "ACTIVE",
           "pro_team_id": 16,
-          "acquisition_type": "ADD"
-        },
-        {
-          "player_id": -16014,
-          "name": "Rams D/ST",
-          "position_id": 16,
-          "lineup_slot_id": 20,
-          "injury_status": null,
-          "pro_team_id": 14,
           "acquisition_type": "ADD"
         },
         {
@@ -158,6 +149,15 @@
           "lineup_slot_id": 20,
           "injury_status": "QUESTIONABLE",
           "pro_team_id": 8,
+          "acquisition_type": "ADD"
+        },
+        {
+          "player_id": -16004,
+          "name": "Bengals D/ST",
+          "position_id": 16,
+          "lineup_slot_id": 20,
+          "injury_status": null,
+          "pro_team_id": 4,
           "acquisition_type": "ADD"
         }
       ]
@@ -429,7 +429,7 @@
           "name": "Adonai Mitchell",
           "position_id": 3,
           "lineup_slot_id": 20,
-          "injury_status": "ACTIVE",
+          "injury_status": "QUESTIONABLE",
           "pro_team_id": 20,
           "acquisition_type": "ADD"
         },
@@ -719,7 +719,7 @@
           "player_id": 4696044,
           "name": "Kaelon Black",
           "position_id": 2,
-          "lineup_slot_id": 2,
+          "lineup_slot_id": 20,
           "injury_status": "ACTIVE",
           "pro_team_id": 25,
           "acquisition_type": "ADD"
@@ -747,17 +747,8 @@
           "name": "Xavier Hutchinson",
           "position_id": 3,
           "lineup_slot_id": 20,
-          "injury_status": "ACTIVE",
+          "injury_status": "QUESTIONABLE",
           "pro_team_id": 34,
-          "acquisition_type": "ADD"
-        },
-        {
-          "player_id": -16021,
-          "name": "Eagles D/ST",
-          "position_id": 16,
-          "lineup_slot_id": 20,
-          "injury_status": null,
-          "pro_team_id": 21,
           "acquisition_type": "ADD"
         },
         {
@@ -779,12 +770,21 @@
           "acquisition_type": "ADD"
         },
         {
-          "player_id": -16003,
-          "name": "Bears D/ST",
+          "player_id": -16019,
+          "name": "Giants D/ST",
           "position_id": 16,
           "lineup_slot_id": 16,
           "injury_status": null,
-          "pro_team_id": 3,
+          "pro_team_id": 19,
+          "acquisition_type": "ADD"
+        },
+        {
+          "player_id": 4568024,
+          "name": "Josh Williams",
+          "position_id": 2,
+          "lineup_slot_id": 2,
+          "injury_status": "ACTIVE",
+          "pro_team_id": 27,
           "acquisition_type": "ADD"
         }
       ]
@@ -798,7 +798,7 @@
           "name": "CeeDee Lamb",
           "position_id": 3,
           "lineup_slot_id": 4,
-          "injury_status": "QUESTIONABLE",
+          "injury_status": "ACTIVE",
           "pro_team_id": 6,
           "acquisition_type": "DRAFT"
         },
@@ -825,7 +825,7 @@
           "name": "Bhayshul Tuten",
           "position_id": 2,
           "lineup_slot_id": 2,
-          "injury_status": "ACTIVE",
+          "injury_status": "QUESTIONABLE",
           "pro_team_id": 30,
           "acquisition_type": "DRAFT"
         },
@@ -956,7 +956,7 @@
           "player_id": 4567048,
           "name": "Kenneth Walker III",
           "position_id": 2,
-          "lineup_slot_id": 2,
+          "lineup_slot_id": 23,
           "injury_status": "ACTIVE",
           "pro_team_id": 12,
           "acquisition_type": "DRAFT"
@@ -1082,7 +1082,7 @@
           "player_id": 4430871,
           "name": "Sean Tucker",
           "position_id": 2,
-          "lineup_slot_id": 23,
+          "lineup_slot_id": 2,
           "injury_status": "ACTIVE",
           "pro_team_id": 27,
           "acquisition_type": "ADD"
@@ -1106,7 +1106,7 @@
           "player_id": 4426348,
           "name": "Jayden Daniels",
           "position_id": 1,
-          "lineup_slot_id": 0,
+          "lineup_slot_id": 20,
           "injury_status": "ACTIVE",
           "pro_team_id": 28,
           "acquisition_type": "DRAFT"
@@ -1250,7 +1250,7 @@
           "player_id": 4429084,
           "name": "Anthony Richardson Sr.",
           "position_id": 1,
-          "lineup_slot_id": 20,
+          "lineup_slot_id": 0,
           "injury_status": "ACTIVE",
           "pro_team_id": 11,
           "acquisition_type": "ADD"
@@ -1583,7 +1583,7 @@
           "player_id": 4426354,
           "name": "George Pickens",
           "position_id": 3,
-          "lineup_slot_id": 20,
+          "lineup_slot_id": 4,
           "injury_status": "ACTIVE",
           "pro_team_id": 6,
           "acquisition_type": "DRAFT"
@@ -1718,7 +1718,7 @@
           "player_id": 2977187,
           "name": "Cooper Kupp",
           "position_id": 3,
-          "lineup_slot_id": 4,
+          "lineup_slot_id": 20,
           "injury_status": "ACTIVE",
           "pro_team_id": 26,
           "acquisition_type": "ADD"
@@ -1902,7 +1902,7 @@
           "name": "Brock Bowers",
           "position_id": 4,
           "lineup_slot_id": 21,
-          "injury_status": "ACTIVE",
+          "injury_status": "QUESTIONABLE",
           "pro_team_id": 13,
           "acquisition_type": "DRAFT"
         },
@@ -2124,7 +2124,7 @@
           "name": "Chris Boswell",
           "position_id": 5,
           "lineup_slot_id": 17,
-          "injury_status": "ACTIVE",
+          "injury_status": "QUESTIONABLE",
           "pro_team_id": 23,
           "acquisition_type": "DRAFT"
         },
