@@ -20,7 +20,7 @@
           "player_id": 4429615,
           "name": "Zay Flowers",
           "position_id": 3,
-          "lineup_slot_id": 20,
+          "lineup_slot_id": 23,
           "injury_status": "QUESTIONABLE",
           "pro_team_id": 33,
           "acquisition_type": "DRAFT"
@@ -38,7 +38,7 @@
           "player_id": 4432620,
           "name": "Parker Washington",
           "position_id": 3,
-          "lineup_slot_id": 23,
+          "lineup_slot_id": 20,
           "injury_status": "ACTIVE",
           "pro_team_id": 30,
           "acquisition_type": "DRAFT"
@@ -180,7 +180,7 @@
           "name": "Joe Burrow",
           "position_id": 1,
           "lineup_slot_id": 0,
-          "injury_status": "QUESTIONABLE",
+          "injury_status": "ACTIVE",
           "pro_team_id": 4,
           "acquisition_type": "DRAFT"
         },
@@ -198,7 +198,7 @@
           "name": "Quinshon Judkins",
           "position_id": 2,
           "lineup_slot_id": 20,
-          "injury_status": "QUESTIONABLE",
+          "injury_status": "OUT",
           "pro_team_id": 5,
           "acquisition_type": "DRAFT"
         },
@@ -225,7 +225,7 @@
           "name": "Trevor Lawrence",
           "position_id": 1,
           "lineup_slot_id": 20,
-          "injury_status": "QUESTIONABLE",
+          "injury_status": "OUT",
           "pro_team_id": 30,
           "acquisition_type": "DRAFT"
         },
@@ -374,7 +374,7 @@
           "player_id": 4360635,
           "name": "Chig Okonkwo",
           "position_id": 4,
-          "lineup_slot_id": 6,
+          "lineup_slot_id": 20,
           "injury_status": "ACTIVE",
           "pro_team_id": 28,
           "acquisition_type": "ADD"
@@ -446,7 +446,7 @@
           "player_id": 4372780,
           "name": "Tommy Tremble",
           "position_id": 4,
-          "lineup_slot_id": 20,
+          "lineup_slot_id": 6,
           "injury_status": "ACTIVE",
           "pro_team_id": 29,
           "acquisition_type": "ADD"
@@ -657,7 +657,7 @@
           "name": "Bucky Irving",
           "position_id": 2,
           "lineup_slot_id": 20,
-          "injury_status": "QUESTIONABLE",
+          "injury_status": "OUT",
           "pro_team_id": 27,
           "acquisition_type": "DRAFT"
         },
@@ -897,7 +897,7 @@
           "name": "Alvin Kamara",
           "position_id": 2,
           "lineup_slot_id": 20,
-          "injury_status": "QUESTIONABLE",
+          "injury_status": "ACTIVE",
           "pro_team_id": 18,
           "acquisition_type": "TRADE"
         },
@@ -1052,15 +1052,6 @@
           "acquisition_type": "TRADE"
         },
         {
-          "player_id": 4360438,
-          "name": "Brandon Aiyuk",
-          "position_id": 3,
-          "lineup_slot_id": 20,
-          "injury_status": "ACTIVE",
-          "pro_team_id": 0,
-          "acquisition_type": "ADD"
-        },
-        {
           "player_id": 4361432,
           "name": "Romeo Doubs",
           "position_id": 3,
@@ -1085,6 +1076,15 @@
           "lineup_slot_id": 16,
           "injury_status": null,
           "pro_team_id": 20,
+          "acquisition_type": "ADD"
+        },
+        {
+          "player_id": 2573401,
+          "name": "Tyler Higbee",
+          "position_id": 4,
+          "lineup_slot_id": 20,
+          "injury_status": "ACTIVE",
+          "pro_team_id": 14,
           "acquisition_type": "ADD"
         }
       ]
@@ -2001,7 +2001,7 @@
           "name": "Kyle Pitts Sr.",
           "position_id": 4,
           "lineup_slot_id": 6,
-          "injury_status": "QUESTIONABLE",
+          "injury_status": "ACTIVE",
           "pro_team_id": 1,
           "acquisition_type": "ADD"
         },
