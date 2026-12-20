@@ -1,6 +1,6 @@
 {
   "season": "2026",
-  "updated_at_utc": "2026-12-20T08:45:00.451489+00:00",
+  "updated_at_utc": "2026-12-20T18:49:18.479813+00:00",
   "status": "requires_independent_verification",
   "note": "Missing fantasy scoring records are not proof of injury, inactivity, or a missed NFL game.",
   "players": [
@@ -61,10 +61,22 @@
       "player_id": 4241416,
       "name": "Chuba Hubbard",
       "position": "RB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        5,
-        15
+        5
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 3915511,
+      "name": "Joe Burrow",
+      "position": "QB",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        6
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -78,20 +90,6 @@
       "recorded_weeks": 14,
       "missing_scoring_weeks": [
         8
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 3915511,
-      "name": "Joe Burrow",
-      "position": "QB",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        6,
-        15
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -127,12 +125,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4379399,
-      "name": "James Cook III",
-      "position": "RB",
+      "player_id": 4036378,
+      "name": "Jordan Love",
+      "position": "QB",
       "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        7
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -140,13 +138,25 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4036378,
-      "name": "Jordan Love",
-      "position": "QB",
-      "recorded_weeks": 13,
+      "player_id": 4430807,
+      "name": "Bijan Robinson",
+      "position": "RB",
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        11,
-        15
+        11
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4379399,
+      "name": "James Cook III",
+      "position": "RB",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        7
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -171,10 +181,9 @@
       "player_id": 4432577,
       "name": "C.J. Stroud",
       "position": "QB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -182,13 +191,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4430807,
-      "name": "Bijan Robinson",
-      "position": "RB",
-      "recorded_weeks": 13,
+      "player_id": 4685720,
+      "name": "Bryce Young",
+      "position": "QB",
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        11,
-        15
+        5
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -199,10 +207,9 @@
       "player_id": 4362628,
       "name": "Ja'Marr Chase",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        6,
-        15
+        6
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -224,13 +231,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4685720,
-      "name": "Bryce Young",
-      "position": "QB",
-      "recorded_weeks": 13,
+      "player_id": 4248528,
+      "name": "Christian Watson",
+      "position": "WR",
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        5,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -241,24 +247,9 @@
       "player_id": 4596448,
       "name": "Bucky Irving",
       "position": "RB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        10,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4248528,
-      "name": "Christian Watson",
-      "position": "WR",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        11,
-        15
+        10
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -280,13 +271,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4361579,
-      "name": "Javonte Williams",
-      "position": "RB",
-      "recorded_weeks": 13,
+      "player_id": 4685472,
+      "name": "Tetairoa McMillan",
+      "position": "WR",
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        14,
-        15
+        5
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -297,9 +287,22 @@
       "player_id": 4701936,
       "name": "Matthew Golden",
       "position": "WR",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        11
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4361579,
+      "name": "Javonte Williams",
+      "position": "RB",
       "recorded_weeks": 13,
       "missing_scoring_weeks": [
-        11,
+        14,
         15
       ],
       "scoring_team_conflicts": [],
@@ -326,10 +329,22 @@
       "player_id": 4242335,
       "name": "Jonathan Taylor",
       "position": "RB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        13,
-        15
+        13
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4688380,
+      "name": "Cam Ward",
+      "position": "QB",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -354,10 +369,9 @@
       "player_id": 4360310,
       "name": "Trevor Lawrence",
       "position": "QB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        7,
-        15
+        7
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -371,6 +385,19 @@
       "recorded_weeks": 14,
       "missing_scoring_weeks": [
         10
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4361370,
+      "name": "Chris Olave",
+      "position": "WR",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -392,20 +419,6 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4361370,
-      "name": "Chris Olave",
-      "position": "WR",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        8,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
       "player_id": 4259545,
       "name": "D'Andre Swift",
       "position": "RB",
@@ -419,13 +432,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4688380,
-      "name": "Cam Ward",
-      "position": "QB",
-      "recorded_weeks": 13,
+      "player_id": 3916148,
+      "name": "Tony Pollard",
+      "position": "RB",
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        9,
-        15
+        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -436,10 +448,9 @@
       "player_id": 4426502,
       "name": "Drake London",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        11,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -447,13 +458,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4685472,
-      "name": "Tetairoa McMillan",
+      "player_id": 4239993,
+      "name": "Tee Higgins",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        5,
-        15
+        6
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -478,10 +488,9 @@
       "player_id": 4361050,
       "name": "Isaiah Likely",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -489,13 +498,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 3916148,
-      "name": "Tony Pollard",
+      "player_id": 3043078,
+      "name": "Derrick Henry",
       "position": "RB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        9,
-        15
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -516,13 +524,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 3043078,
-      "name": "Derrick Henry",
-      "position": "RB",
-      "recorded_weeks": 13,
+      "player_id": 4429615,
+      "name": "Zay Flowers",
+      "position": "WR",
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        13,
-        15
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -532,34 +539,6 @@
     {
       "player_id": 4262921,
       "name": "Justin Jefferson",
-      "position": "WR",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        6,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4429615,
-      "name": "Zay Flowers",
-      "position": "WR",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        13,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4239993,
-      "name": "Tee Higgins",
       "position": "WR",
       "recorded_weeks": 13,
       "missing_scoring_weeks": [
@@ -616,10 +595,9 @@
       "player_id": 4595348,
       "name": "Malik Nabers",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -644,10 +622,9 @@
       "player_id": 4360689,
       "name": "Tyler Shough",
       "position": "QB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -683,6 +660,19 @@
       "review_priority": "normal"
     },
     {
+      "player_id": 4569987,
+      "name": "Jaylen Warren",
+      "position": "RB",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        9
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
       "player_id": 4431452,
       "name": "Drake Maye",
       "position": "QB",
@@ -703,20 +693,6 @@
       "recorded_weeks": 13,
       "missing_scoring_weeks": [
         11,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4569987,
-      "name": "Jaylen Warren",
-      "position": "RB",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        9,
         15
       ],
       "scoring_team_conflicts": [],
@@ -765,13 +741,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4426348,
-      "name": "Jayden Daniels",
-      "position": "QB",
-      "recorded_weeks": 13,
+      "player_id": 4362238,
+      "name": "Chase Brown",
+      "position": "RB",
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        7,
-        15
+        6
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -779,13 +754,26 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4362238,
-      "name": "Chase Brown",
-      "position": "RB",
+      "player_id": 4426348,
+      "name": "Jayden Daniels",
+      "position": "QB",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        7
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 2578570,
+      "name": "Jacoby Brissett",
+      "position": "QB",
       "recorded_weeks": 13,
       "missing_scoring_weeks": [
-        6,
-        15
+        9,
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -807,14 +795,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 2578570,
-      "name": "Jacoby Brissett",
-      "position": "QB",
-      "recorded_weeks": 12,
+      "player_id": 4871023,
+      "name": "Carnell Tate",
+      "position": "WR",
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        9,
-        13,
-        15
+        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -825,6 +811,19 @@
       "player_id": 4373678,
       "name": "Khalil Shakir",
       "position": "WR",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        7
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4882093,
+      "name": "Bhayshul Tuten",
+      "position": "RB",
       "recorded_weeks": 14,
       "missing_scoring_weeks": [
         7
@@ -849,20 +848,6 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4882093,
-      "name": "Bhayshul Tuten",
-      "position": "RB",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        7,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
       "player_id": 4429096,
       "name": "Blake Corum",
       "position": "RB",
@@ -877,13 +862,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4871023,
-      "name": "Carnell Tate",
+      "player_id": 4258173,
+      "name": "Nico Collins",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        9,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -891,13 +875,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4258173,
-      "name": "Nico Collins",
-      "position": "WR",
-      "recorded_weeks": 13,
+      "player_id": 5083076,
+      "name": "Harold Fannin Jr.",
+      "position": "TE",
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -972,27 +955,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 5083076,
-      "name": "Harold Fannin Jr.",
-      "position": "TE",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        11,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
       "player_id": 3122840,
       "name": "Deshaun Watson",
       "position": "QB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        11,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1003,10 +971,22 @@
       "player_id": 4432620,
       "name": "Parker Washington",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        7,
-        15
+        7
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 2976212,
+      "name": "Stefon Diggs",
+      "position": "WR",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        7
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1034,24 +1014,9 @@
       "player_id": 3916433,
       "name": "Jakobi Meyers",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        7,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 2976212,
-      "name": "Stefon Diggs",
-      "position": "WR",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        7,
-        15
+        7
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1103,10 +1068,9 @@
       "player_id": 4870653,
       "name": "KC Concepcion",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        11,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1127,12 +1091,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4685382,
-      "name": "Omarion Hampton",
-      "position": "RB",
+      "player_id": 4695883,
+      "name": "Jalen Coker",
+      "position": "WR",
       "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        7
+        5
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1140,13 +1104,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4695883,
-      "name": "Jalen Coker",
-      "position": "WR",
-      "recorded_weeks": 13,
+      "player_id": 4685382,
+      "name": "Omarion Hampton",
+      "position": "RB",
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        5,
-        15
+        7
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1161,6 +1124,19 @@
       "missing_scoring_weeks": [
         6,
         15
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4686361,
+      "name": "Cam Little",
+      "position": "K",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        7
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1199,10 +1175,9 @@
       "player_id": 2971573,
       "name": "Ka'imi Fairbairn",
       "position": "K",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1224,27 +1199,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4686361,
-      "name": "Cam Little",
-      "position": "K",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        7,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
       "player_id": 4569559,
       "name": "Devaughn Vele",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1273,6 +1233,19 @@
       "missing_scoring_weeks": [
         6,
         15
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 3052587,
+      "name": "Baker Mayfield",
+      "position": "QB",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        10
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1309,10 +1282,9 @@
       "player_id": 4571557,
       "name": "Spencer Shrader",
       "position": "K",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        13,
-        15
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1334,13 +1306,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 3052587,
-      "name": "Baker Mayfield",
-      "position": "QB",
-      "recorded_weeks": 13,
+      "player_id": 4047650,
+      "name": "DK Metcalf",
+      "position": "WR",
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        10,
-        15
+        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1354,20 +1325,6 @@
       "recorded_weeks": 13,
       "missing_scoring_weeks": [
         6,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4047650,
-      "name": "DK Metcalf",
-      "position": "WR",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        9,
         15
       ],
       "scoring_team_conflicts": [],
@@ -1406,10 +1363,9 @@
       "player_id": 4711533,
       "name": "Ollie Gordon II",
       "position": "RB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        6,
-        15
+        6
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1420,10 +1376,9 @@
       "player_id": 4685702,
       "name": "Quinshon Judkins",
       "position": "RB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        11,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1448,10 +1403,35 @@
       "player_id": 5081335,
       "name": "Drew Stevens",
       "position": "K",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        7,
-        15
+        7
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4360234,
+      "name": "Evan McPherson",
+      "position": "K",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        6
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4361411,
+      "name": "Pat Freiermuth",
+      "position": "TE",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1475,10 +1455,9 @@
       "player_id": 17372,
       "name": "Chris Boswell",
       "position": "K",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        9,
-        15
+        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1486,13 +1465,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4360234,
-      "name": "Evan McPherson",
-      "position": "K",
-      "recorded_weeks": 13,
+      "player_id": 4567750,
+      "name": "Emeka Egbuka",
+      "position": "WR",
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        6,
-        15
+        10
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1515,20 +1493,6 @@
       "review_priority": "high"
     },
     {
-      "player_id": 4361411,
-      "name": "Pat Freiermuth",
-      "position": "TE",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        9,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
       "player_id": 4427095,
       "name": "DeMario Douglas",
       "position": "WR",
@@ -1543,13 +1507,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4567750,
-      "name": "Emeka Egbuka",
-      "position": "WR",
-      "recorded_weeks": 13,
+      "player_id": -16023,
+      "name": "Steelers D/ST",
+      "position": "D/ST",
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        10,
-        15
+        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1598,6 +1561,32 @@
       "review_priority": "normal"
     },
     {
+      "player_id": -16027,
+      "name": "Buccaneers D/ST",
+      "position": "D/ST",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        10
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4258620,
+      "name": "Andre Szmyt",
+      "position": "K",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        11
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
       "player_id": 4385690,
       "name": "Dalton Kincaid",
       "position": "TE",
@@ -1624,6 +1613,19 @@
       "review_priority": "normal"
     },
     {
+      "player_id": 4686422,
+      "name": "Xavier Hutchinson",
+      "position": "WR",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        8
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
       "player_id": 4689936,
       "name": "Jake Bates",
       "position": "K",
@@ -1631,6 +1633,19 @@
       "missing_scoring_weeks": [
         6,
         15
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4696981,
+      "name": "Cam Skattebo",
+      "position": "RB",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1651,27 +1666,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4258620,
-      "name": "Andre Szmyt",
-      "position": "K",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        11,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4696981,
-      "name": "Cam Skattebo",
+      "player_id": 4038441,
+      "name": "Justice Hill",
       "position": "RB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1679,13 +1679,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4686422,
-      "name": "Xavier Hutchinson",
-      "position": "WR",
-      "recorded_weeks": 13,
+      "player_id": 3150744,
+      "name": "Chase McLaughlin",
+      "position": "K",
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        10
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1696,10 +1695,9 @@
       "player_id": 4360423,
       "name": "Michael Penix Jr.",
       "position": "QB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        11,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1713,20 +1711,6 @@
       "recorded_weeks": 14,
       "missing_scoring_weeks": [
         10
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 3150744,
-      "name": "Chase McLaughlin",
-      "position": "K",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        10,
-        15
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1748,12 +1732,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4038441,
-      "name": "Justice Hill",
-      "position": "RB",
+      "player_id": 4363538,
+      "name": "Chad Ryland",
+      "position": "K",
       "recorded_weeks": 13,
       "missing_scoring_weeks": [
-        13,
+        14,
         15
       ],
       "scoring_team_conflicts": [],
@@ -1762,13 +1746,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4363538,
-      "name": "Chad Ryland",
-      "position": "K",
-      "recorded_weeks": 13,
+      "player_id": 4832800,
+      "name": "Denzel Boston",
+      "position": "WR",
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        14,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1803,13 +1786,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 3046439,
-      "name": "Hunter Henry",
-      "position": "TE",
-      "recorded_weeks": 13,
+      "player_id": 4568263,
+      "name": "Ryan Fitzgerald",
+      "position": "K",
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        11,
-        15
+        5
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1817,9 +1799,9 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4832800,
-      "name": "Denzel Boston",
-      "position": "WR",
+      "player_id": 3046439,
+      "name": "Hunter Henry",
+      "position": "TE",
       "recorded_weeks": 13,
       "missing_scoring_weeks": [
         11,
@@ -1837,20 +1819,6 @@
       "recorded_weeks": 13,
       "missing_scoring_weeks": [
         10,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": -16023,
-      "name": "Steelers D/ST",
-      "position": "D/ST",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        9,
         15
       ],
       "scoring_team_conflicts": [],
@@ -1903,10 +1871,9 @@
       "player_id": 4572680,
       "name": "Tucker Kraft",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        11,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1917,10 +1884,9 @@
       "player_id": 5082424,
       "name": "Dominic Zvada",
       "position": "K",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1931,24 +1897,9 @@
       "player_id": 4431459,
       "name": "Tyler Warren",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        13,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": -16027,
-      "name": "Buccaneers D/ST",
-      "position": "D/ST",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        10,
-        15
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1969,13 +1920,38 @@
       "review_priority": "normal"
     },
     {
+      "player_id": 3124084,
+      "name": "Joey Slye",
+      "position": "K",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        9
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4242512,
+      "name": "Malik Willis",
+      "position": "QB",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        6
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
       "player_id": 4869645,
       "name": "Caleb Douglas",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        6,
-        15
+        6
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1997,13 +1973,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 3124084,
-      "name": "Joey Slye",
+      "player_id": 4869461,
+      "name": "Trey Smack",
       "position": "K",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        9,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2011,13 +1986,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4568263,
-      "name": "Ryan Fitzgerald",
-      "position": "K",
-      "recorded_weeks": 13,
+      "player_id": 4372780,
+      "name": "Tommy Tremble",
+      "position": "TE",
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        5,
-        15
+        5
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2025,13 +1999,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4242512,
-      "name": "Malik Willis",
-      "position": "QB",
-      "recorded_weeks": 13,
+      "player_id": 4429059,
+      "name": "Woody Marks",
+      "position": "RB",
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        6,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2042,24 +2015,9 @@
       "player_id": 3116164,
       "name": "Mike Gesicki",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        6,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4869461,
-      "name": "Trey Smack",
-      "position": "K",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        11,
-        15
+        6
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2083,10 +2041,22 @@
       "player_id": 4433970,
       "name": "J.J. McCarthy",
       "position": "QB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        8
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 5081432,
+      "name": "Antonio Williams",
+      "position": "WR",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        7
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2107,13 +2077,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4372780,
-      "name": "Tommy Tremble",
+      "player_id": 3117256,
+      "name": "Dalton Schultz",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        5,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2121,13 +2090,25 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4429059,
-      "name": "Woody Marks",
+      "player_id": 4575131,
+      "name": "Jacory Croskey-Merritt",
       "position": "RB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        7
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4883647,
+      "name": "Elic Ayomanor",
+      "position": "WR",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2138,10 +2119,9 @@
       "player_id": 2576925,
       "name": "Darren Waller",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        5,
-        15
+        5
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2155,34 +2135,6 @@
       "recorded_weeks": 14,
       "missing_scoring_weeks": [
         7
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 3054850,
-      "name": "Alvin Kamara",
-      "position": "RB",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        8,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4575131,
-      "name": "Jacory Croskey-Merritt",
-      "position": "RB",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        7,
-        15
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2204,27 +2156,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 5081432,
-      "name": "Antonio Williams",
-      "position": "WR",
-      "recorded_weeks": 13,
+      "player_id": 3054850,
+      "name": "Alvin Kamara",
+      "position": "RB",
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        7,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 3117256,
-      "name": "Dalton Schultz",
-      "position": "TE",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2239,6 +2176,19 @@
       "missing_scoring_weeks": [
         10,
         15
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4430539,
+      "name": "Brenton Strange",
+      "position": "TE",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        7
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2262,10 +2212,9 @@
       "player_id": 4569603,
       "name": "Malik Washington",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        6,
-        15
+        6
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2287,13 +2236,25 @@
       "review_priority": "normal"
     },
     {
+      "player_id": -16030,
+      "name": "Jaguars D/ST",
+      "position": "D/ST",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        7
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
       "player_id": 3929645,
       "name": "Juwan Johnson",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2304,38 +2265,9 @@
       "player_id": 4360248,
       "name": "Kyle Pitts Sr.",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        11,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4430539,
-      "name": "Brenton Strange",
-      "position": "TE",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        7,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4682648,
-      "name": "Malachi Fields",
-      "position": "WR",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        8,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2346,10 +2278,35 @@
       "player_id": 5220680,
       "name": "Ted Hurst III",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        10,
-        15
+        10
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4682648,
+      "name": "Malachi Fields",
+      "position": "WR",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        8
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": -16005,
+      "name": "Browns D/ST",
+      "position": "D/ST",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2363,6 +2320,19 @@
       "recorded_weeks": 14,
       "missing_scoring_weeks": [
         10
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4685261,
+      "name": "Germie Bernard",
+      "position": "WR",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2423,13 +2393,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4685261,
-      "name": "Germie Bernard",
-      "position": "WR",
-      "recorded_weeks": 13,
+      "player_id": -16009,
+      "name": "Packers D/ST",
+      "position": "D/ST",
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        9,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2453,10 +2422,9 @@
       "player_id": 3917792,
       "name": "Daniel Jones",
       "position": "QB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        12,
-        15
+        12
       ],
       "scoring_team_conflicts": [
         11
@@ -2469,10 +2437,9 @@
       "player_id": 2969939,
       "name": "Jameis Winston",
       "position": "QB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2508,55 +2475,25 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4243331,
-      "name": "Cade Otton",
-      "position": "TE",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        10,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": -16030,
-      "name": "Jaguars D/ST",
-      "position": "D/ST",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        7,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4883647,
-      "name": "Elic Ayomanor",
-      "position": "WR",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        9,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
       "player_id": 3116389,
       "name": "Samaje Perine",
       "position": "RB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        6,
-        15
+        6
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4243331,
+      "name": "Cade Otton",
+      "position": "TE",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        10
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2591,6 +2528,45 @@
       "review_priority": "normal"
     },
     {
+      "player_id": 4239996,
+      "name": "Travis Etienne Jr.",
+      "position": "RB",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        8
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4367209,
+      "name": "Greg Dulcich",
+      "position": "TE",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        6
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": -16004,
+      "name": "Bengals D/ST",
+      "position": "D/ST",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        6
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
       "player_id": 4426385,
       "name": "Zach Charbonnet",
       "position": "RB",
@@ -2604,41 +2580,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4367209,
-      "name": "Greg Dulcich",
+      "player_id": 3116365,
+      "name": "Mark Andrews",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        6,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4239996,
-      "name": "Travis Etienne Jr.",
-      "position": "RB",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        8,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": -16005,
-      "name": "Browns D/ST",
-      "position": "D/ST",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        11,
-        15
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2649,10 +2596,9 @@
       "player_id": 4362619,
       "name": "Chris Rodriguez Jr.",
       "position": "RB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        7,
-        15
+        7
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2692,20 +2638,6 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 3116365,
-      "name": "Mark Andrews",
-      "position": "TE",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        13,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
       "player_id": 2573401,
       "name": "Tyler Higbee",
       "position": "TE",
@@ -2734,13 +2666,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": -16009,
-      "name": "Packers D/ST",
-      "position": "D/ST",
-      "recorded_weeks": 13,
+      "player_id": 4697815,
+      "name": "Rachaad White",
+      "position": "RB",
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        11,
-        15
+        7
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2761,13 +2692,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": -16004,
-      "name": "Bengals D/ST",
-      "position": "D/ST",
-      "recorded_weeks": 13,
+      "player_id": 4879194,
+      "name": "Josh Cameron",
+      "position": "WR",
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        6,
-        15
+        7
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2775,13 +2705,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4697815,
-      "name": "Rachaad White",
-      "position": "RB",
-      "recorded_weeks": 13,
+      "player_id": -16028,
+      "name": "Commanders D/ST",
+      "position": "D/ST",
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        7,
-        15
+        7
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2805,10 +2734,22 @@
       "player_id": 4569587,
       "name": "Wan'Dale Robinson",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        9,
-        15
+        9
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": -16034,
+      "name": "Texans D/ST",
+      "position": "D/ST",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2822,20 +2763,6 @@
       "recorded_weeks": 14,
       "missing_scoring_weeks": [
         10
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4879194,
-      "name": "Josh Cameron",
-      "position": "WR",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        7,
-        15
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2886,12 +2813,11 @@
       "player_id": 3051909,
       "name": "Daniel Carlson",
       "position": "K",
-      "recorded_weeks": 11,
+      "recorded_weeks": 12,
       "missing_scoring_weeks": [
         8,
         9,
-        10,
-        15
+        10
       ],
       "scoring_team_conflicts": [
         6
@@ -2904,10 +2830,22 @@
       "player_id": 4371733,
       "name": "Kenny Gainwell",
       "position": "RB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        10,
-        15
+        10
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4430802,
+      "name": "Darnell Washington",
+      "position": "TE",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2918,10 +2856,9 @@
       "player_id": 3916387,
       "name": "Lamar Jackson",
       "position": "QB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        13,
-        15
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2946,10 +2883,35 @@
       "player_id": 4241463,
       "name": "Jerry Jeudy",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        11,
-        15
+        11
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 5081397,
+      "name": "Dylan Sampson",
+      "position": "RB",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        11
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4686728,
+      "name": "Gunnar Helm",
+      "position": "TE",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2960,10 +2922,9 @@
       "player_id": 4360939,
       "name": "Rashod Bateman",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        13,
-        15
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2971,13 +2932,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4430802,
-      "name": "Darnell Washington",
-      "position": "TE",
-      "recorded_weeks": 13,
+      "player_id": 4047365,
+      "name": "Josh Jacobs",
+      "position": "RB",
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        9,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2988,10 +2948,9 @@
       "player_id": 3116165,
       "name": "Chris Godwin Jr.",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        10,
-        15
+        10
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3002,10 +2961,9 @@
       "player_id": 4360635,
       "name": "Chig Okonkwo",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        7,
-        15
+        7
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3030,10 +2988,22 @@
       "player_id": 4035538,
       "name": "David Montgomery",
       "position": "RB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        8
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": -16033,
+      "name": "Ravens D/ST",
+      "position": "D/ST",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3044,15 +3014,30 @@
       "player_id": 4429022,
       "name": "Kayshon Boutte",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
       "games_played": null,
       "review_priority": "normal"
+    },
+    {
+      "player_id": 4241985,
+      "name": "J.K. Dobbins",
+      "position": "RB",
+      "recorded_weeks": 13,
+      "missing_scoring_weeks": [
+        10,
+        13
+      ],
+      "scoring_team_conflicts": [
+        7
+      ],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "high"
     },
     {
       "player_id": 4808766,
@@ -3072,10 +3057,9 @@
       "player_id": 4361409,
       "name": "Jahan Dotson",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        11,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3111,30 +3095,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4241985,
-      "name": "J.K. Dobbins",
-      "position": "RB",
-      "recorded_weeks": 12,
+      "player_id": -16019,
+      "name": "Giants D/ST",
+      "position": "D/ST",
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        10,
-        13,
-        15
-      ],
-      "scoring_team_conflicts": [
-        7
-      ],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "high"
-    },
-    {
-      "player_id": 4047365,
-      "name": "Josh Jacobs",
-      "position": "RB",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        11,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3142,13 +3108,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": -16028,
-      "name": "Commanders D/ST",
-      "position": "D/ST",
-      "recorded_weeks": 13,
+      "player_id": 4432708,
+      "name": "Marvin Harrison Jr.",
+      "position": "WR",
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        7,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3170,27 +3135,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4432708,
-      "name": "Marvin Harrison Jr.",
+      "player_id": 4567156,
+      "name": "Treylon Burks",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 5081397,
-      "name": "Dylan Sampson",
-      "position": "RB",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        11,
-        15
+        7
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3204,20 +3154,6 @@
       "recorded_weeks": 13,
       "missing_scoring_weeks": [
         11,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": -16034,
-      "name": "Texans D/ST",
-      "position": "D/ST",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        8,
         15
       ],
       "scoring_team_conflicts": [],
@@ -3268,20 +3204,6 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4567156,
-      "name": "Treylon Burks",
-      "position": "WR",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        7,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
       "player_id": 5083315,
       "name": "Kenyon Sadiq",
       "position": "TE",
@@ -3313,10 +3235,9 @@
       "player_id": 4038815,
       "name": "Rico Dowdle",
       "position": "RB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        9,
-        15
+        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3355,24 +3276,9 @@
       "player_id": 4586312,
       "name": "Jaylin Noel",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4686728,
-      "name": "Gunnar Helm",
-      "position": "TE",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        9,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3383,10 +3289,9 @@
       "player_id": 4697745,
       "name": "Tyler Loop",
       "position": "K",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        13,
-        15
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3394,13 +3299,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": -16033,
-      "name": "Ravens D/ST",
-      "position": "D/ST",
-      "recorded_weeks": 13,
+      "player_id": 4432762,
+      "name": "Shedeur Sanders",
+      "position": "QB",
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        13,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3434,27 +3338,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": -16019,
-      "name": "Giants D/ST",
-      "position": "D/ST",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        8,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
       "player_id": 4431492,
       "name": "Roman Wilson",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        9,
-        15
+        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3512,10 +3401,9 @@
       "player_id": 3051889,
       "name": "Laquon Treadwell",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        13,
-        15
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3553,10 +3441,22 @@
       "player_id": 4429023,
       "name": "MarShawn Lloyd",
       "position": "RB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        11,
-        15
+        11
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4683243,
+      "name": "Mitchell Evans",
+      "position": "TE",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        5
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3591,27 +3491,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4432762,
-      "name": "Shedeur Sanders",
-      "position": "QB",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        11,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
       "player_id": 4384852,
       "name": "Dohnte Meyers",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        6,
-        15
+        6
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3622,10 +3507,9 @@
       "player_id": 4366031,
       "name": "Tank Dell",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3633,13 +3517,25 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4683243,
-      "name": "Mitchell Evans",
-      "position": "TE",
-      "recorded_weeks": 13,
+      "player_id": -16029,
+      "name": "Panthers D/ST",
+      "position": "D/ST",
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        5,
-        15
+        5
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4036131,
+      "name": "Noah Fant",
+      "position": "TE",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3650,13 +3546,12 @@
       "player_id": 3068267,
       "name": "Austin Ekeler",
       "position": "RB",
-      "recorded_weeks": 10,
+      "recorded_weeks": 11,
       "missing_scoring_weeks": [
         1,
         2,
         3,
-        7,
-        15
+        7
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3667,10 +3562,22 @@
       "player_id": 4040761,
       "name": "Devin Singletary",
       "position": "RB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        8
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": -16011,
+      "name": "Colts D/ST",
+      "position": "D/ST",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3709,13 +3616,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4036131,
-      "name": "Noah Fant",
-      "position": "TE",
-      "recorded_weeks": 13,
+      "player_id": 4431487,
+      "name": "Savion Williams",
+      "position": "WR",
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3726,10 +3632,9 @@
       "player_id": 4876132,
       "name": "Josh Cuevas",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        13,
-        15
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3795,13 +3700,38 @@
       "review_priority": "normal"
     },
     {
+      "player_id": 4880281,
+      "name": "Jordyn Tyson",
+      "position": "WR",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        8
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4608810,
+      "name": "Tez Johnson",
+      "position": "WR",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        10
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
       "player_id": 4035671,
       "name": "Tyler Huntley",
       "position": "QB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        13,
-        15
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3826,10 +3756,9 @@
       "player_id": 4433971,
       "name": "Kyle McCord",
       "position": "QB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        6,
-        15
+        6
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3851,13 +3780,26 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 2576980,
-      "name": "Marcus Mariota",
-      "position": "QB",
+      "player_id": 4241474,
+      "name": "Brian Robinson Jr.",
+      "position": "RB",
       "recorded_weeks": 13,
       "missing_scoring_weeks": [
         7,
-        15
+        11
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 2576980,
+      "name": "Marcus Mariota",
+      "position": "QB",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        7
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3919,69 +3861,25 @@
       "review_priority": "normal"
     },
     {
+      "player_id": 4869961,
+      "name": "Chris Bell",
+      "position": "WR",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        6
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
       "player_id": 4686658,
       "name": "Mike Washington Jr.",
       "position": "RB",
       "recorded_weeks": 13,
       "missing_scoring_weeks": [
         13,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4241474,
-      "name": "Brian Robinson Jr.",
-      "position": "RB",
-      "recorded_weeks": 12,
-      "missing_scoring_weeks": [
-        7,
-        11,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": -16011,
-      "name": "Colts D/ST",
-      "position": "D/ST",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        13,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4431487,
-      "name": "Savion Williams",
-      "position": "WR",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        11,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4869961,
-      "name": "Chris Bell",
-      "position": "WR",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        6,
         15
       ],
       "scoring_team_conflicts": [],
@@ -4021,10 +3919,9 @@
       "player_id": 4432773,
       "name": "Brian Thomas Jr.",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        7,
-        15
+        7
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4032,13 +3929,25 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4608810,
-      "name": "Tez Johnson",
-      "position": "WR",
-      "recorded_weeks": 13,
+      "player_id": -16015,
+      "name": "Dolphins D/ST",
+      "position": "D/ST",
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        10,
-        15
+        6
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": -16001,
+      "name": "Falcons D/ST",
+      "position": "D/ST",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4049,24 +3958,9 @@
       "player_id": 4431268,
       "name": "Chimere Dike",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        9,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": -16029,
-      "name": "Panthers D/ST",
-      "position": "D/ST",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        5,
-        15
+        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4102,6 +3996,19 @@
       "review_priority": "normal"
     },
     {
+      "player_id": 4601080,
+      "name": "Raheim Sanders",
+      "position": "RB",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        11
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
       "player_id": 4912274,
       "name": "Sione Vaki",
       "position": "RB",
@@ -4116,13 +4023,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4880281,
-      "name": "Jordyn Tyson",
-      "position": "WR",
-      "recorded_weeks": 13,
+      "player_id": -16018,
+      "name": "Saints D/ST",
+      "position": "D/ST",
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4146,10 +4052,9 @@
       "player_id": 4040655,
       "name": "Darnell Mooney",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4187,10 +4092,9 @@
       "player_id": 4686468,
       "name": "Seth McGowan",
       "position": "RB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        13,
-        15
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4214,10 +4118,9 @@
       "player_id": 4685307,
       "name": "Kevin Coleman Jr.",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        6,
-        15
+        6
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4266,13 +4169,19 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4601080,
-      "name": "Raheim Sanders",
-      "position": "RB",
-      "recorded_weeks": 13,
+      "player_id": 5208518,
+      "name": "Charlie Smyth",
+      "position": "K",
+      "recorded_weeks": 7,
       "missing_scoring_weeks": [
-        11,
-        15
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4283,10 +4192,22 @@
       "player_id": 3121422,
       "name": "Terry McLaurin",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        7,
-        15
+        7
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4429084,
+      "name": "Anthony Richardson Sr.",
+      "position": "QB",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4308,13 +4229,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": -16015,
-      "name": "Dolphins D/ST",
-      "position": "D/ST",
-      "recorded_weeks": 13,
+      "player_id": 4426339,
+      "name": "Spencer Rattler",
+      "position": "QB",
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        6,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4336,27 +4256,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4429084,
-      "name": "Anthony Richardson Sr.",
-      "position": "QB",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        13,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
       "player_id": 4686248,
       "name": "Nate Boerkircher",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        7,
-        15
+        7
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4367,45 +4272,9 @@
       "player_id": 4567096,
       "name": "John Metchie III",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        5,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 5208518,
-      "name": "Charlie Smyth",
-      "position": "K",
-      "recorded_weeks": 6,
-      "missing_scoring_weeks": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4426339,
-      "name": "Spencer Rattler",
-      "position": "QB",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        8,
-        15
+        5
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4428,18 +4297,21 @@
       "review_priority": "high"
     },
     {
-      "player_id": -16001,
-      "name": "Falcons D/ST",
-      "position": "D/ST",
-      "recorded_weeks": 13,
+      "player_id": 4569682,
+      "name": "Audric Estime",
+      "position": "RB",
+      "recorded_weeks": 12,
       "missing_scoring_weeks": [
-        11,
-        15
+        3,
+        4,
+        5
       ],
-      "scoring_team_conflicts": [],
+      "scoring_team_conflicts": [
+        8
+      ],
       "historical_injury_status": "unverified",
       "games_played": null,
-      "review_priority": "normal"
+      "review_priority": "high"
     },
     {
       "player_id": 4426844,
@@ -4449,6 +4321,19 @@
       "missing_scoring_weeks": [
         14,
         15
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4870847,
+      "name": "Ja'Kobi Lane",
+      "position": "WR",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4494,20 +4379,6 @@
       "recorded_weeks": 13,
       "missing_scoring_weeks": [
         6,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": -16018,
-      "name": "Saints D/ST",
-      "position": "D/ST",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        8,
         15
       ],
       "scoring_team_conflicts": [],
@@ -4579,31 +4450,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4569682,
-      "name": "Audric Estime",
-      "position": "RB",
-      "recorded_weeks": 11,
-      "missing_scoring_weeks": [
-        3,
-        4,
-        5,
-        15
-      ],
-      "scoring_team_conflicts": [
-        8
-      ],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "high"
-    },
-    {
       "player_id": 3843945,
       "name": "Foster Moreau",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4617,20 +4469,6 @@
       "recorded_weeks": 13,
       "missing_scoring_weeks": [
         11,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4870847,
-      "name": "Ja'Kobi Lane",
-      "position": "WR",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        13,
         15
       ],
       "scoring_team_conflicts": [],
@@ -4680,6 +4518,19 @@
       "review_priority": "normal"
     },
     {
+      "player_id": -16010,
+      "name": "Titans D/ST",
+      "position": "D/ST",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        9
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
       "player_id": 3676833,
       "name": "KaVontae Turpin",
       "position": "WR",
@@ -4697,10 +4548,9 @@
       "player_id": 4696882,
       "name": "Devontez Walker",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        13,
-        15
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4721,13 +4571,45 @@
       "review_priority": "normal"
     },
     {
+      "player_id": 4431353,
+      "name": "Xavier Restrepo",
+      "position": "WR",
+      "recorded_weeks": 7,
+      "missing_scoring_weeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
       "player_id": 3127310,
       "name": "Drew Sample",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        6,
-        15
+        6
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4361516,
+      "name": "Daniel Bellinger",
+      "position": "TE",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4738,10 +4620,9 @@
       "player_id": 4432260,
       "name": "Matt Hibner",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        13,
-        15
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4752,10 +4633,9 @@
       "player_id": 4596472,
       "name": "Jalon Daniels",
       "position": "QB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        10,
-        15
+        10
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4780,10 +4660,9 @@
       "player_id": 3925357,
       "name": "Calvin Ridley",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        9,
-        15
+        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4794,10 +4673,35 @@
       "player_id": 4360516,
       "name": "Tyrone Tracy Jr.",
       "position": "RB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        8
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4430871,
+      "name": "Sean Tucker",
+      "position": "RB",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        10
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 3116407,
+      "name": "Mason Rudolph",
+      "position": "QB",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4833,20 +4737,6 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4361516,
-      "name": "Daniel Bellinger",
-      "position": "TE",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        9,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
       "player_id": 4565185,
       "name": "Tai Felton",
       "position": "WR",
@@ -4864,10 +4754,9 @@
       "player_id": 4819231,
       "name": "Kaleb Johnson",
       "position": "RB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        11,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4891,11 +4780,10 @@
       "player_id": 4429684,
       "name": "Anthony Gould",
       "position": "WR",
-      "recorded_weeks": 12,
+      "recorded_weeks": 13,
       "missing_scoring_weeks": [
         1,
-        13,
-        15
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4906,24 +4794,9 @@
       "player_id": 4249417,
       "name": "Jalen Tolbert",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        6,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 3116407,
-      "name": "Mason Rudolph",
-      "position": "QB",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        9,
-        15
+        6
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4947,10 +4820,9 @@
       "player_id": 4061956,
       "name": "Ashton Dulin",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        13,
-        15
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5002,10 +4874,9 @@
       "player_id": 4685415,
       "name": "Travis Hunter",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        7,
-        15
+        7
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5030,10 +4901,9 @@
       "player_id": 4428557,
       "name": "Tyjae Spears",
       "position": "RB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        9,
-        15
+        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5057,10 +4927,22 @@
       "player_id": 4695705,
       "name": "Marlin Klein",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        8
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 3149687,
+      "name": "Chris Brooks",
+      "position": "RB",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5098,13 +4980,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 3149687,
-      "name": "Chris Brooks",
-      "position": "RB",
-      "recorded_weeks": 13,
+      "player_id": 5085189,
+      "name": "Jack Endries",
+      "position": "TE",
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        11,
-        15
+        6
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5112,13 +4993,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 5085189,
-      "name": "Jack Endries",
-      "position": "TE",
-      "recorded_weeks": 13,
+      "player_id": 4682745,
+      "name": "Jaylen Wright",
+      "position": "RB",
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        6,
-        15
+        6
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5129,10 +5009,24 @@
       "player_id": 2576336,
       "name": "Ameer Abdullah",
       "position": "RB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        7,
-        15
+        7
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 14012,
+      "name": "Andy Dalton",
+      "position": "QB",
+      "recorded_weeks": 12,
+      "missing_scoring_weeks": [
+        5,
+        6,
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5239,13 +5133,38 @@
       "review_priority": "normal"
     },
     {
+      "player_id": 3043275,
+      "name": "Austin Hooper",
+      "position": "TE",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        11
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4678008,
+      "name": "Jonathon Brooks",
+      "position": "RB",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        5
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
       "player_id": 4689114,
       "name": "Jaxson Dart",
       "position": "QB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5266,48 +5185,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4431353,
-      "name": "Xavier Restrepo",
+      "player_id": 4870612,
+      "name": "Zachariah Branch",
       "position": "WR",
-      "recorded_weeks": 6,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        9,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4678008,
-      "name": "Jonathon Brooks",
-      "position": "RB",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        5,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4682745,
-      "name": "Jaylen Wright",
-      "position": "RB",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        6,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5321,22 +5204,6 @@
       "recorded_weeks": 13,
       "missing_scoring_weeks": [
         14,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 14012,
-      "name": "Andy Dalton",
-      "position": "QB",
-      "recorded_weeks": 11,
-      "missing_scoring_weeks": [
-        5,
-        6,
-        11,
         15
       ],
       "scoring_team_conflicts": [],
@@ -5368,24 +5235,10 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 3043275,
-      "name": "Austin Hooper",
-      "position": "TE",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        11,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
       "player_id": 4694237,
       "name": "Max Hurleman",
       "position": "WR",
-      "recorded_weeks": 4,
+      "recorded_weeks": 5,
       "missing_scoring_weeks": [
         1,
         2,
@@ -5396,8 +5249,7 @@
         7,
         8,
         9,
-        10,
-        15
+        10
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5418,13 +5270,25 @@
       "review_priority": "normal"
     },
     {
-      "player_id": -16010,
-      "name": "Titans D/ST",
-      "position": "D/ST",
-      "recorded_weeks": 13,
+      "player_id": 4259305,
+      "name": "Bo Melton",
+      "position": "WR",
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        9,
-        15
+        11
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4035687,
+      "name": "Michael Pittman Jr.",
+      "position": "WR",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5461,52 +5325,9 @@
       "player_id": 4429160,
       "name": "De'Von Achane",
       "position": "RB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        6,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4870612,
-      "name": "Zachariah Branch",
-      "position": "WR",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        11,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4430871,
-      "name": "Sean Tucker",
-      "position": "RB",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        10,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4035687,
-      "name": "Michael Pittman Jr.",
-      "position": "WR",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        9,
-        15
+        6
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5559,7 +5380,7 @@
       "player_id": 4427278,
       "name": "Xavier Gipson",
       "position": "WR",
-      "recorded_weeks": 4,
+      "recorded_weeks": 5,
       "missing_scoring_weeks": [
         1,
         2,
@@ -5570,8 +5391,7 @@
         7,
         8,
         9,
-        10,
-        15
+        10
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5579,13 +5399,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4259305,
-      "name": "Bo Melton",
+      "player_id": 5092508,
+      "name": "Colbie Young",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        11,
-        15
+        6
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5632,14 +5451,13 @@
       "player_id": 3930066,
       "name": "Van Jefferson",
       "position": "WR",
-      "recorded_weeks": 9,
+      "recorded_weeks": 10,
       "missing_scoring_weeks": [
         1,
         2,
         3,
         4,
-        7,
-        15
+        7
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5661,27 +5479,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 5092508,
-      "name": "Colbie Young",
-      "position": "WR",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        6,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
       "player_id": 4360763,
       "name": "Brycen Tremayne",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        5,
-        15
+        5
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5692,10 +5495,22 @@
       "player_id": 4361577,
       "name": "Dyami Brown",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        7,
-        15
+        7
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4685246,
+      "name": "Kaytron Allen",
+      "position": "RB",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        6
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5716,27 +5531,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4685246,
-      "name": "Kaytron Allen",
-      "position": "RB",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        6,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
       "player_id": 4879276,
       "name": "Bryce Lance",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5747,10 +5547,9 @@
       "player_id": 4690923,
       "name": "Ben Sinnott",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        7,
-        15
+        7
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5775,7 +5574,7 @@
       "player_id": 4372066,
       "name": "Jake Moody",
       "position": "K",
-      "recorded_weeks": 5,
+      "recorded_weeks": 6,
       "missing_scoring_weeks": [
         1,
         2,
@@ -5785,8 +5584,7 @@
         6,
         7,
         8,
-        11,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5811,10 +5609,9 @@
       "player_id": 4429148,
       "name": "Theo Johnson",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5863,10 +5660,9 @@
       "player_id": 4368003,
       "name": "Andrei Iosivas",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        6,
-        15
+        6
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5928,13 +5724,17 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4242392,
-      "name": "Brock Wright",
-      "position": "TE",
-      "recorded_weeks": 13,
+      "player_id": 4429939,
+      "name": "Jawhar Jordan",
+      "position": "RB",
+      "recorded_weeks": 9,
       "missing_scoring_weeks": [
-        6,
-        15
+        1,
+        2,
+        3,
+        4,
+        5,
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5942,17 +5742,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4429939,
-      "name": "Jawhar Jordan",
-      "position": "RB",
-      "recorded_weeks": 8,
+      "player_id": 4242392,
+      "name": "Brock Wright",
+      "position": "TE",
+      "recorded_weeks": 13,
       "missing_scoring_weeks": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        8,
+        6,
         15
       ],
       "scoring_team_conflicts": [],
@@ -6008,10 +5803,9 @@
       "player_id": 4035020,
       "name": "Charlie Woerner",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        11,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6103,7 +5897,7 @@
       "player_id": 4035886,
       "name": "Khalil Herbert",
       "position": "RB",
-      "recorded_weeks": 7,
+      "recorded_weeks": 8,
       "missing_scoring_weeks": [
         1,
         2,
@@ -6111,8 +5905,7 @@
         4,
         5,
         6,
-        11,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6144,10 +5937,9 @@
       "player_id": 4635009,
       "name": "J. Michael Sturdivant",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        11,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6194,10 +5986,9 @@
       "player_id": 4683151,
       "name": "Deion Burks",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        13,
-        15
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6208,10 +5999,22 @@
       "player_id": 4890373,
       "name": "Bauer Sharp",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        10,
-        15
+        10
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 3054212,
+      "name": "Jonnu Smith",
+      "position": "TE",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6241,10 +6044,9 @@
       "player_id": 4241424,
       "name": "Tylan Wallace",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        11,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6270,10 +6072,9 @@
       "player_id": 3050481,
       "name": "Tanner Hudson",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        6,
-        15
+        6
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6322,31 +6123,16 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 3054212,
-      "name": "Jonnu Smith",
-      "position": "TE",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        11,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
       "player_id": 2576581,
       "name": "Chris Moore",
       "position": "WR",
-      "recorded_weeks": 9,
+      "recorded_weeks": 10,
       "missing_scoring_weeks": [
         6,
         7,
         8,
         9,
-        13,
-        15
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6357,10 +6143,9 @@
       "player_id": 4048228,
       "name": "John Bates",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        7,
-        15
+        7
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6398,10 +6183,9 @@
       "player_id": 4362018,
       "name": "Blake Whiteheart",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        11,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6412,10 +6196,9 @@
       "player_id": 4880236,
       "name": "Will Kacmarek",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        6,
-        15
+        6
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6426,10 +6209,9 @@
       "player_id": 5081999,
       "name": "CJ Donaldson",
       "position": "RB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6440,7 +6222,7 @@
       "player_id": 4050373,
       "name": "Quez Watkins",
       "position": "WR",
-      "recorded_weeks": 4,
+      "recorded_weeks": 5,
       "missing_scoring_weeks": [
         1,
         2,
@@ -6451,8 +6233,7 @@
         7,
         8,
         9,
-        13,
-        15
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6477,10 +6258,9 @@
       "player_id": 4698597,
       "name": "Barion Brown",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6504,10 +6284,9 @@
       "player_id": 4427834,
       "name": "Erick All Jr.",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        6,
-        15
+        6
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6518,10 +6297,9 @@
       "player_id": 4808839,
       "name": "Isaiah Bond",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        11,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6545,10 +6323,9 @@
       "player_id": 4035656,
       "name": "Ben Skowronek",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        9,
-        15
+        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6559,10 +6336,9 @@
       "player_id": 4430191,
       "name": "Skyy Moore",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        11,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6573,10 +6349,9 @@
       "player_id": 2998565,
       "name": "Mo Alie-Cox",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        13,
-        15
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6633,10 +6408,9 @@
       "player_id": 3917914,
       "name": "Olamide Zaccheaus",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        11,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6647,11 +6421,10 @@
       "player_id": 4362478,
       "name": "Emari Demercado",
       "position": "RB",
-      "recorded_weeks": 12,
+      "recorded_weeks": 13,
       "missing_scoring_weeks": [
         5,
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6662,10 +6435,9 @@
       "player_id": 4360078,
       "name": "Alec Pierce",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        13,
-        15
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6720,6 +6492,19 @@
       "review_priority": "normal"
     },
     {
+      "player_id": 4702559,
+      "name": "Oscar Delp",
+      "position": "TE",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        8
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
       "player_id": 4243003,
       "name": "Ronnie Rivers",
       "position": "RB",
@@ -6758,10 +6543,9 @@
       "player_id": 4430834,
       "name": "Jalen McMillan",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        10,
-        15
+        10
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6772,10 +6556,9 @@
       "player_id": 4432722,
       "name": "Athan Kaliakmanis",
       "position": "QB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        7,
-        15
+        7
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6786,13 +6569,12 @@
       "player_id": 4690070,
       "name": "Mitchell Tinsley",
       "position": "WR",
-      "recorded_weeks": 10,
+      "recorded_weeks": 11,
       "missing_scoring_weeks": [
         1,
         2,
         3,
-        6,
-        15
+        6
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6817,10 +6599,22 @@
       "player_id": 4917427,
       "name": "Tanner Koziol",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        7,
-        15
+        7
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4369886,
+      "name": "Chris Blair",
+      "position": "WR",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6859,10 +6653,9 @@
       "player_id": 4685350,
       "name": "Trevor Etienne",
       "position": "RB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        5,
-        15
+        5
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6887,10 +6680,9 @@
       "player_id": 4685116,
       "name": "DJ Herman",
       "position": "RB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        6,
-        15
+        6
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6925,13 +6717,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4702559,
-      "name": "Oscar Delp",
-      "position": "TE",
-      "recorded_weeks": 13,
+      "player_id": 4568024,
+      "name": "Josh Williams",
+      "position": "RB",
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        10
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6958,11 +6749,10 @@
       "player_id": 4039050,
       "name": "Devin Duvernay",
       "position": "WR",
-      "recorded_weeks": 12,
+      "recorded_weeks": 13,
       "missing_scoring_weeks": [
         13,
-        14,
-        15
+        14
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7027,27 +6817,12 @@
       "review_priority": "high"
     },
     {
-      "player_id": 4369886,
-      "name": "Chris Blair",
-      "position": "WR",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        11,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
       "player_id": 4911851,
       "name": "LeQuint Allen Jr.",
       "position": "RB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        7,
-        15
+        7
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7058,10 +6833,9 @@
       "player_id": 4874509,
       "name": "DJ Giddens",
       "position": "RB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        13,
-        15
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7133,10 +6907,9 @@
       "player_id": 4430034,
       "name": "Xavier Legette",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        5,
-        15
+        5
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7147,12 +6920,11 @@
       "player_id": 4709392,
       "name": "Anthony Tyus III",
       "position": "RB",
-      "recorded_weeks": 11,
+      "recorded_weeks": 12,
       "missing_scoring_weeks": [
         1,
         2,
-        5,
-        15
+        5
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7163,10 +6935,9 @@
       "player_id": 4249624,
       "name": "Nick Muse",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        11,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7278,20 +7049,6 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4568024,
-      "name": "Josh Williams",
-      "position": "RB",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        10,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
       "player_id": 4260394,
       "name": "Aidan O'Connell",
       "position": "QB",
@@ -7323,10 +7080,9 @@
       "player_id": 4426496,
       "name": "Cade Stover",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7410,10 +7166,9 @@
       "player_id": 4431346,
       "name": "Mark Redman",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        11,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7451,10 +7206,9 @@
       "player_id": 4362249,
       "name": "Jayden Reed",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        11,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7465,12 +7219,11 @@
       "player_id": 4428119,
       "name": "Lew Nichols",
       "position": "RB",
-      "recorded_weeks": 11,
+      "recorded_weeks": 12,
       "missing_scoring_weeks": [
         1,
         2,
-        9,
-        15
+        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7513,10 +7266,9 @@
       "player_id": 4722908,
       "name": "Drew Ogletree",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        13,
-        15
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7555,10 +7307,9 @@
       "player_id": 4590292,
       "name": "Thomas Fidone II",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7612,10 +7363,9 @@
       "player_id": 4240703,
       "name": "Kenny Pickett",
       "position": "QB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        5,
-        15
+        5
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7642,10 +7392,9 @@
       "player_id": 4361088,
       "name": "Colson Yankoff",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        7,
-        15
+        7
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7676,10 +7425,9 @@
       "player_id": 3127586,
       "name": "Jeremy McNichols",
       "position": "RB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        7,
-        15
+        7
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7725,13 +7473,12 @@
       "player_id": 4240657,
       "name": "Michael Carter",
       "position": "RB",
-      "recorded_weeks": 10,
+      "recorded_weeks": 11,
       "missing_scoring_weeks": [
         1,
         2,
         9,
-        10,
-        15
+        10
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7742,10 +7489,9 @@
       "player_id": 4602667,
       "name": "Jaylin Lane",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        7,
-        15
+        7
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7800,10 +7546,9 @@
       "player_id": 4613104,
       "name": "Malachi Corley",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        11,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7814,10 +7559,9 @@
       "player_id": 2975417,
       "name": "Patrick Ricard",
       "position": "RB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7872,10 +7616,29 @@
       "player_id": 4362523,
       "name": "Will Mallory",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        13,
-        15
+        13
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4683111,
+      "name": "Jaden Bradley",
+      "position": "WR",
+      "recorded_weeks": 7,
+      "missing_scoring_weeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7941,10 +7704,9 @@
       "player_id": 4429299,
       "name": "Tahj Brooks",
       "position": "RB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        6,
-        15
+        6
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7955,7 +7717,7 @@
       "player_id": 4685477,
       "name": "Jam Miller",
       "position": "RB",
-      "recorded_weeks": 3,
+      "recorded_weeks": 4,
       "missing_scoring_weeks": [
         1,
         2,
@@ -7967,8 +7729,7 @@
         8,
         9,
         10,
-        11,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7979,13 +7740,12 @@
       "player_id": 4248425,
       "name": "Carlos Washington Jr.",
       "position": "RB",
-      "recorded_weeks": 10,
+      "recorded_weeks": 11,
       "missing_scoring_weeks": [
         1,
         2,
         3,
-        6,
-        15
+        6
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8009,10 +7769,9 @@
       "player_id": 4685555,
       "name": "Nicholas Singleton",
       "position": "RB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        9,
-        15
+        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8023,10 +7782,9 @@
       "player_id": 4362504,
       "name": "Brevin Jordan",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8051,10 +7809,9 @@
       "player_id": 4372505,
       "name": "Payne Durham",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        10,
-        15
+        10
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8133,10 +7890,9 @@
       "player_id": 4685540,
       "name": "Carsen Ryan",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        11,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8147,10 +7903,9 @@
       "player_id": 2975674,
       "name": "Robert Tonyan",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        9,
-        15
+        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8200,10 +7955,9 @@
       "player_id": 2531358,
       "name": "Chris Manhertz",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8228,10 +7982,9 @@
       "player_id": 4690013,
       "name": "Rasheen Ali",
       "position": "RB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        13,
-        15
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8286,31 +8039,9 @@
       "player_id": 5088338,
       "name": "Elijah Sarratt",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        13,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4683111,
-      "name": "Jaden Bradley",
-      "position": "WR",
-      "recorded_weeks": 6,
-      "missing_scoring_weeks": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        15
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8321,7 +8052,7 @@
       "player_id": 4431562,
       "name": "Phil Mafah",
       "position": "RB",
-      "recorded_weeks": 6,
+      "recorded_weeks": 7,
       "missing_scoring_weeks": [
         1,
         2,
@@ -8330,8 +8061,7 @@
         5,
         6,
         7,
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8342,10 +8072,9 @@
       "player_id": 5085024,
       "name": "CJ Williams",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        7,
-        15
+        7
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8378,15 +8107,14 @@
       "player_id": 4035198,
       "name": "Brandon Johnson",
       "position": "WR",
-      "recorded_weeks": 8,
+      "recorded_weeks": 9,
       "missing_scoring_weeks": [
         1,
         2,
         3,
         4,
         5,
-        9,
-        15
+        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8416,15 +8144,14 @@
       "player_id": 2971281,
       "name": "Pharaoh Brown",
       "position": "TE",
-      "recorded_weeks": 8,
+      "recorded_weeks": 9,
       "missing_scoring_weeks": [
         1,
         2,
         3,
         4,
         5,
-        13,
-        15
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8453,7 +8180,7 @@
       "player_id": 4212909,
       "name": "David Moore",
       "position": "WR",
-      "recorded_weeks": 6,
+      "recorded_weeks": 7,
       "missing_scoring_weeks": [
         1,
         2,
@@ -8462,8 +8189,7 @@
         11,
         12,
         13,
-        14,
-        15
+        14
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8474,10 +8200,9 @@
       "player_id": 4244049,
       "name": "Quintin Morris",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        7,
-        15
+        7
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8543,7 +8268,7 @@
       "player_id": 4575558,
       "name": "Josh Kelly",
       "position": "WR",
-      "recorded_weeks": 2,
+      "recorded_weeks": 3,
       "missing_scoring_weeks": [
         1,
         2,
@@ -8556,8 +8281,7 @@
         9,
         10,
         11,
-        12,
-        15
+        12
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8568,7 +8292,7 @@
       "player_id": 5153650,
       "name": "Davon Booth",
       "position": "RB",
-      "recorded_weeks": 2,
+      "recorded_weeks": 3,
       "missing_scoring_weeks": [
         1,
         2,
@@ -8581,8 +8305,7 @@
         9,
         10,
         11,
-        13,
-        15
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8606,7 +8329,7 @@
       "player_id": 4241802,
       "name": "Jalen Reagor",
       "position": "WR",
-      "recorded_weeks": 5,
+      "recorded_weeks": 6,
       "missing_scoring_weeks": [
         1,
         2,
@@ -8616,8 +8339,7 @@
         6,
         7,
         8,
-        9,
-        15
+        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8628,10 +8350,9 @@
       "player_id": 4426948,
       "name": "Luke McCaffrey",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        7,
-        15
+        7
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8675,11 +8396,23 @@
       "player_id": 4037457,
       "name": "Travis Homer",
       "position": "RB",
-      "recorded_weeks": 12,
+      "recorded_weeks": 13,
       "missing_scoring_weeks": [
         1,
-        9,
-        15
+        9
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4889929,
+      "name": "Quinn Ewers",
+      "position": "QB",
+      "recorded_weeks": 14,
+      "missing_scoring_weeks": [
+        7
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8704,10 +8437,9 @@
       "player_id": 3052897,
       "name": "Durham Smythe",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        13,
-        15
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8732,7 +8464,7 @@
       "player_id": 4692590,
       "name": "Jalin Hyatt",
       "position": "WR",
-      "recorded_weeks": 7,
+      "recorded_weeks": 8,
       "missing_scoring_weeks": [
         1,
         2,
@@ -8740,8 +8472,7 @@
         4,
         5,
         6,
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8777,7 +8508,7 @@
       "player_id": 4578436,
       "name": "Coleman Owen",
       "position": "WR",
-      "recorded_weeks": 5,
+      "recorded_weeks": 6,
       "missing_scoring_weeks": [
         1,
         2,
@@ -8787,8 +8518,7 @@
         10,
         11,
         12,
-        13,
-        15
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8799,10 +8529,9 @@
       "player_id": 5097554,
       "name": "Kameron Johnson",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        10,
-        15
+        10
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8813,10 +8542,9 @@
       "player_id": 11252,
       "name": "Joe Flacco",
       "position": "QB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        6,
-        15
+        6
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8898,7 +8626,7 @@
       "player_id": 4361777,
       "name": "Zamir White",
       "position": "RB",
-      "recorded_weeks": 6,
+      "recorded_weeks": 7,
       "missing_scoring_weeks": [
         1,
         2,
@@ -8907,8 +8635,7 @@
         5,
         6,
         7,
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8953,13 +8680,12 @@
       "player_id": 5151317,
       "name": "Robert Henry Jr.",
       "position": "RB",
-      "recorded_weeks": 10,
+      "recorded_weeks": 11,
       "missing_scoring_weeks": [
         1,
         2,
         3,
-        4,
-        15
+        4
       ],
       "scoring_team_conflicts": [
         7
@@ -8983,31 +8709,16 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4889929,
-      "name": "Quinn Ewers",
-      "position": "QB",
-      "recorded_weeks": 13,
-      "missing_scoring_weeks": [
-        7,
-        15
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
       "player_id": 4429121,
       "name": "Kalel Mullings",
       "position": "RB",
-      "recorded_weeks": 9,
+      "recorded_weeks": 10,
       "missing_scoring_weeks": [
         1,
         2,
         3,
         4,
-        9,
-        15
+        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9031,10 +8742,9 @@
       "player_id": 2515270,
       "name": "Michael Burton",
       "position": "RB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        11,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9059,10 +8769,9 @@
       "player_id": 4242546,
       "name": "Davis Mills",
       "position": "QB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9090,10 +8799,9 @@
       "player_id": 16460,
       "name": "Adam Thielen",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        9,
-        15
+        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9132,10 +8840,9 @@
       "player_id": 16757,
       "name": "Derek Carr",
       "position": "QB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9188,14 +8895,13 @@
       "player_id": 2576399,
       "name": "Nick Vannett",
       "position": "TE",
-      "recorded_weeks": 9,
+      "recorded_weeks": 10,
       "missing_scoring_weeks": [
         1,
         2,
         3,
         4,
-        13,
-        15
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9246,10 +8952,9 @@
       "player_id": 3039707,
       "name": "Mitchell Trubisky",
       "position": "QB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        9,
-        15
+        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9310,13 +9015,12 @@
       "player_id": 3120590,
       "name": "Easton Stick",
       "position": "QB",
-      "recorded_weeks": 10,
+      "recorded_weeks": 11,
       "missing_scoring_weeks": [
         1,
         2,
         3,
-        10,
-        15
+        10
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9355,13 +9059,38 @@
       "review_priority": "normal"
     },
     {
+      "player_id": 3123052,
+      "name": "Michael Badgley",
+      "position": "K",
+      "recorded_weeks": 1,
+      "missing_scoring_weeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
       "player_id": 3123075,
       "name": "Braxton Berrios",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9412,7 +9141,7 @@
       "player_id": 3128444,
       "name": "Matthew Wright",
       "position": "K",
-      "recorded_weeks": 3,
+      "recorded_weeks": 4,
       "missing_scoring_weeks": [
         1,
         2,
@@ -9424,8 +9153,7 @@
         8,
         9,
         10,
-        11,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9554,7 +9282,7 @@
       "player_id": 3916566,
       "name": "K.J. Osborn",
       "position": "WR",
-      "recorded_weeks": 7,
+      "recorded_weeks": 8,
       "missing_scoring_weeks": [
         1,
         2,
@@ -9562,8 +9290,7 @@
         4,
         5,
         6,
-        9,
-        15
+        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9664,10 +9391,9 @@
       "player_id": 4034779,
       "name": "Ko Kieft",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        10,
-        15
+        10
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9699,10 +9425,9 @@
       "player_id": 4034948,
       "name": "Feleipe Franks",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        5,
-        15
+        5
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9740,10 +9465,9 @@
       "player_id": 4036275,
       "name": "Sean McKeon",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        13,
-        15
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9754,10 +9478,9 @@
       "player_id": 4036419,
       "name": "Skylar Thompson",
       "position": "QB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        13,
-        15
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9768,7 +9491,7 @@
       "player_id": 4039034,
       "name": "Shane Buechele",
       "position": "QB",
-      "recorded_weeks": 4,
+      "recorded_weeks": 5,
       "missing_scoring_weeks": [
         1,
         2,
@@ -9779,8 +9502,7 @@
         7,
         8,
         9,
-        13,
-        15
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9791,10 +9513,9 @@
       "player_id": 4039160,
       "name": "Kylen Granson",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        9,
-        15
+        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9805,7 +9526,7 @@
       "player_id": 4040774,
       "name": "Harrison Bryant",
       "position": "TE",
-      "recorded_weeks": 1,
+      "recorded_weeks": 2,
       "missing_scoring_weeks": [
         1,
         2,
@@ -9819,8 +9540,7 @@
         10,
         11,
         12,
-        13,
-        15
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9892,10 +9612,9 @@
       "player_id": 4241401,
       "name": "Trey Sermon",
       "position": "RB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        11,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9920,10 +9639,9 @@
       "player_id": 4242431,
       "name": "Ty Chandler",
       "position": "RB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9948,7 +9666,7 @@
       "player_id": 4243322,
       "name": "Jake Haener",
       "position": "QB",
-      "recorded_weeks": 7,
+      "recorded_weeks": 8,
       "missing_scoring_weeks": [
         1,
         2,
@@ -9956,8 +9674,7 @@
         9,
         10,
         11,
-        12,
-        15
+        12
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9968,10 +9685,9 @@
       "player_id": 4243389,
       "name": "Calvin Austin III",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9982,7 +9698,7 @@
       "player_id": 4244856,
       "name": "Austin Trammell",
       "position": "WR",
-      "recorded_weeks": 3,
+      "recorded_weeks": 4,
       "missing_scoring_weeks": [
         1,
         2,
@@ -9994,8 +9710,7 @@
         8,
         9,
         10,
-        11,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10027,10 +9742,9 @@
       "player_id": 4249030,
       "name": "D.J. Montgomery",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        13,
-        15
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10071,7 +9785,7 @@
       "player_id": 4259592,
       "name": "Sean Clifford",
       "position": "QB",
-      "recorded_weeks": 2,
+      "recorded_weeks": 3,
       "missing_scoring_weeks": [
         1,
         2,
@@ -10084,8 +9798,7 @@
         9,
         10,
         11,
-        12,
-        15
+        12
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10096,10 +9809,9 @@
       "player_id": 4360086,
       "name": "Josh Whyle",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        11,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10154,10 +9866,9 @@
       "player_id": 4360978,
       "name": "David Martin-Robinson",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        9,
-        15
+        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10168,10 +9879,9 @@
       "player_id": 4361100,
       "name": "Jack Westover",
       "position": "RB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        7,
-        15
+        7
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10204,10 +9914,9 @@
       "player_id": 4361259,
       "name": "Zach Wilson",
       "position": "QB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10258,10 +9967,9 @@
       "player_id": 4361438,
       "name": "Cole Turner",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        6,
-        15
+        6
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10347,10 +10055,9 @@
       "player_id": 4367567,
       "name": "Julius Chestnut",
       "position": "RB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        9,
-        15
+        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10361,14 +10068,13 @@
       "player_id": 4369863,
       "name": "Cedric Tillman",
       "position": "WR",
-      "recorded_weeks": 9,
+      "recorded_weeks": 10,
       "missing_scoring_weeks": [
         1,
         2,
         3,
         4,
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10407,7 +10113,7 @@
       "player_id": 4372071,
       "name": "Hassan Haskins",
       "position": "RB",
-      "recorded_weeks": 1,
+      "recorded_weeks": 2,
       "missing_scoring_weeks": [
         1,
         2,
@@ -10421,8 +10127,7 @@
         10,
         11,
         12,
-        13,
-        15
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10446,10 +10151,9 @@
       "player_id": 4373273,
       "name": "British Brooks",
       "position": "RB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10535,10 +10239,9 @@
       "player_id": 4424106,
       "name": "Gunner Olszewski",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10549,10 +10252,9 @@
       "player_id": 4426335,
       "name": "Graham Mertz",
       "position": "QB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10563,12 +10265,11 @@
       "player_id": 4426990,
       "name": "Jalen Moreno-Cropper",
       "position": "WR",
-      "recorded_weeks": 11,
+      "recorded_weeks": 12,
       "missing_scoring_weeks": [
         1,
         2,
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10579,10 +10280,9 @@
       "player_id": 4427238,
       "name": "Dillon Gabriel",
       "position": "QB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        11,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10593,10 +10293,9 @@
       "player_id": 4428085,
       "name": "Luke Musgrave",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        11,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10620,10 +10319,9 @@
       "player_id": 4428532,
       "name": "Ainias Smith",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        5,
-        15
+        5
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10648,10 +10346,9 @@
       "player_id": 4428993,
       "name": "Haynes King",
       "position": "QB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        5,
-        15
+        5
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10690,14 +10387,13 @@
       "player_id": 4429435,
       "name": "Brady Cook",
       "position": "QB",
-      "recorded_weeks": 9,
+      "recorded_weeks": 10,
       "missing_scoring_weeks": [
         5,
         6,
         7,
         8,
-        9,
-        15
+        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10708,7 +10404,7 @@
       "player_id": 4429466,
       "name": "Drake Dabney",
       "position": "TE",
-      "recorded_weeks": 5,
+      "recorded_weeks": 6,
       "missing_scoring_weeks": [
         1,
         2,
@@ -10718,8 +10414,7 @@
         6,
         7,
         8,
-        11,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10745,10 +10440,9 @@
       "player_id": 4429955,
       "name": "Will Howard",
       "position": "QB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        9,
-        15
+        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10772,10 +10466,9 @@
       "player_id": 4430637,
       "name": "Ja'Lynn Polk",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10786,13 +10479,12 @@
       "player_id": 4430684,
       "name": "Treyton Welch",
       "position": "TE",
-      "recorded_weeks": 10,
+      "recorded_weeks": 11,
       "missing_scoring_weeks": [
         8,
         9,
         10,
-        11,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10833,10 +10525,9 @@
       "player_id": 4431325,
       "name": "Taylen Green",
       "position": "QB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        11,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10870,10 +10561,9 @@
       "player_id": 4431588,
       "name": "Ja'Tavion Sanders",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        5,
-        15
+        5
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10898,10 +10588,9 @@
       "player_id": 4432338,
       "name": "Luke Lachey",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        11,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10933,10 +10622,9 @@
       "player_id": 4432731,
       "name": "Moliki Matavao",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10999,10 +10687,9 @@
       "player_id": 4565859,
       "name": "Joe Royer",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        11,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11013,10 +10700,9 @@
       "player_id": 4566158,
       "name": "Ben Sauls",
       "position": "K",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11077,13 +10763,12 @@
       "player_id": 4570296,
       "name": "Dalen Cambre",
       "position": "WR",
-      "recorded_weeks": 10,
+      "recorded_weeks": 11,
       "missing_scoring_weeks": [
         2,
         3,
         4,
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11094,10 +10779,9 @@
       "player_id": 4570409,
       "name": "David Bell",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        11,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11108,10 +10792,9 @@
       "player_id": 4572786,
       "name": "Dennis Houston",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        10,
-        15
+        10
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11122,10 +10805,9 @@
       "player_id": 4573697,
       "name": "Mason Tipton",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11204,11 +10886,10 @@
       "player_id": 4683159,
       "name": "Lewis Bond",
       "position": "WR",
-      "recorded_weeks": 12,
+      "recorded_weeks": 13,
       "missing_scoring_weeks": [
         1,
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11219,14 +10900,13 @@
       "player_id": 4683308,
       "name": "Tanner Arkin",
       "position": "TE",
-      "recorded_weeks": 9,
+      "recorded_weeks": 10,
       "missing_scoring_weeks": [
         10,
         11,
         12,
         13,
-        14,
-        15
+        14
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11237,10 +10917,9 @@
       "player_id": 4683423,
       "name": "Riley Leonard",
       "position": "QB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        13,
-        15
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11301,10 +10980,9 @@
       "player_id": 4685526,
       "name": "Adam Randall",
       "position": "RB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        13,
-        15
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11367,7 +11045,7 @@
       "player_id": 4692796,
       "name": "Nick DeGennaro",
       "position": "WR",
-      "recorded_weeks": 2,
+      "recorded_weeks": 3,
       "missing_scoring_weeks": [
         1,
         2,
@@ -11380,8 +11058,7 @@
         9,
         10,
         11,
-        12,
-        15
+        12
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11392,10 +11069,9 @@
       "player_id": 4693370,
       "name": "Riley Nowakowski",
       "position": "RB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        9,
-        15
+        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11438,7 +11114,7 @@
       "player_id": 4700712,
       "name": "Cam Grandy",
       "position": "TE",
-      "recorded_weeks": 7,
+      "recorded_weeks": 8,
       "missing_scoring_weeks": [
         1,
         2,
@@ -11446,8 +11122,7 @@
         4,
         5,
         6,
-        7,
-        15
+        7
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11471,11 +11146,10 @@
       "player_id": 4712579,
       "name": "Dillon Bell",
       "position": "WR",
-      "recorded_weeks": 12,
+      "recorded_weeks": 13,
       "missing_scoring_weeks": [
         1,
-        6,
-        15
+        6
       ],
       "scoring_team_conflicts": [
         11
@@ -11488,10 +11162,9 @@
       "player_id": 4714379,
       "name": "Seydou Traore",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        6,
-        15
+        6
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11502,10 +11175,9 @@
       "player_id": 4714771,
       "name": "Drew Allar",
       "position": "QB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        9,
-        15
+        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11516,7 +11188,7 @@
       "player_id": 4876006,
       "name": "Zaire Mitchell-Paden",
       "position": "TE",
-      "recorded_weeks": 4,
+      "recorded_weeks": 5,
       "missing_scoring_weeks": [
         1,
         2,
@@ -11527,8 +11199,7 @@
         7,
         8,
         9,
-        11,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11539,13 +11210,12 @@
       "player_id": 4876995,
       "name": "Ja'seem Reed",
       "position": "WR",
-      "recorded_weeks": 10,
+      "recorded_weeks": 11,
       "missing_scoring_weeks": [
         1,
         2,
         3,
-        5,
-        15
+        5
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11556,10 +11226,9 @@
       "player_id": 4877034,
       "name": "Jaren Kanak",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        9,
-        15
+        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11595,10 +11264,9 @@
       "player_id": 4877706,
       "name": "Jayden Higgins",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        8,
-        15
+        8
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11685,10 +11353,9 @@
       "player_id": 4912052,
       "name": "Justin Joly",
       "position": "TE",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        6,
-        15
+        6
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11725,10 +11392,9 @@
       "player_id": 5081338,
       "name": "Kaden Wetjen",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        9,
-        15
+        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11739,10 +11405,9 @@
       "player_id": 5081508,
       "name": "Eli Heidenreich",
       "position": "RB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        9,
-        15
+        9
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11769,10 +11434,9 @@
       "player_id": 5083297,
       "name": "Jacoby Jones",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        7,
-        15
+        7
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11783,10 +11447,9 @@
       "player_id": 5091739,
       "name": "Chris Brazzell II",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        5,
-        15
+        5
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11865,10 +11528,9 @@
       "player_id": 5344782,
       "name": "Jack Strand",
       "position": "QB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        11,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11879,10 +11541,9 @@
       "player_id": 14163,
       "name": "Tyrod Taylor",
       "position": "QB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        11,
-        15
+        11
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11944,10 +11605,9 @@
       "player_id": 4429582,
       "name": "Joe Fagnano",
       "position": "QB",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        13,
-        15
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11988,10 +11648,9 @@
       "player_id": 4372716,
       "name": "Nikko Remigio",
       "position": "WR",
-      "recorded_weeks": 13,
+      "recorded_weeks": 14,
       "missing_scoring_weeks": [
-        5,
-        15
+        5
       ],
       "scoring_team_conflicts": [
         8
@@ -12027,7 +11686,7 @@
       "player_id": 4708486,
       "name": "Jimmy Horn Jr.",
       "position": "WR",
-      "recorded_weeks": 3,
+      "recorded_weeks": 4,
       "missing_scoring_weeks": [
         2,
         3,
@@ -12039,8 +11698,7 @@
         9,
         10,
         11,
-        12,
-        15
+        12
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",

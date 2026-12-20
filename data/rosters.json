@@ -30,7 +30,7 @@
           "name": "Carnell Tate",
           "position_id": 3,
           "lineup_slot_id": 4,
-          "injury_status": "ACTIVE",
+          "injury_status": "QUESTIONABLE",
           "pro_team_id": 10,
           "acquisition_type": "DRAFT"
         },
@@ -347,8 +347,8 @@
           "player_id": 4711533,
           "name": "Ollie Gordon II",
           "position_id": 2,
-          "lineup_slot_id": 2,
-          "injury_status": "QUESTIONABLE",
+          "lineup_slot_id": 20,
+          "injury_status": "OUT",
           "pro_team_id": 15,
           "acquisition_type": "ADD"
         },
@@ -407,15 +407,6 @@
           "acquisition_type": "ADD"
         },
         {
-          "player_id": 4597500,
-          "name": "Adonai Mitchell",
-          "position_id": 3,
-          "lineup_slot_id": 20,
-          "injury_status": "ACTIVE",
-          "pro_team_id": 20,
-          "acquisition_type": "ADD"
-        },
-        {
           "player_id": 4682745,
           "name": "Jaylen Wright",
           "position_id": 2,
@@ -458,6 +449,15 @@
           "lineup_slot_id": 20,
           "injury_status": "ACTIVE",
           "pro_team_id": 24,
+          "acquisition_type": "ADD"
+        },
+        {
+          "player_id": 4601080,
+          "name": "Raheim Sanders",
+          "position_id": 2,
+          "lineup_slot_id": 2,
+          "injury_status": "ACTIVE",
+          "pro_team_id": 5,
           "acquisition_type": "ADD"
         }
       ]
@@ -833,7 +833,7 @@
           "player_id": 3916433,
           "name": "Jakobi Meyers",
           "position_id": 3,
-          "lineup_slot_id": 23,
+          "lineup_slot_id": 20,
           "injury_status": "ACTIVE",
           "pro_team_id": 30,
           "acquisition_type": "DRAFT"
@@ -905,7 +905,7 @@
           "player_id": 4600981,
           "name": "Pat Bryant",
           "position_id": 3,
-          "lineup_slot_id": 20,
+          "lineup_slot_id": 23,
           "injury_status": "ACTIVE",
           "pro_team_id": 7,
           "acquisition_type": "ADD"
@@ -1338,7 +1338,7 @@
           "name": "Denzel Boston",
           "position_id": 3,
           "lineup_slot_id": 20,
-          "injury_status": "QUESTIONABLE",
+          "injury_status": "ACTIVE",
           "pro_team_id": 5,
           "acquisition_type": "DRAFT"
         },
@@ -1365,7 +1365,7 @@
           "name": "Samaje Perine",
           "position_id": 2,
           "lineup_slot_id": 20,
-          "injury_status": "QUESTIONABLE",
+          "injury_status": "ACTIVE",
           "pro_team_id": 4,
           "acquisition_type": "ADD"
         },
@@ -1683,7 +1683,7 @@
           "name": "Antonio Williams",
           "position_id": 3,
           "lineup_slot_id": 20,
-          "injury_status": "QUESTIONABLE",
+          "injury_status": "ACTIVE",
           "pro_team_id": 28,
           "acquisition_type": "ADD"
         },
@@ -2115,7 +2115,7 @@
           "name": "Chris Boswell",
           "position_id": 5,
           "lineup_slot_id": 17,
-          "injury_status": "QUESTIONABLE",
+          "injury_status": "OUT",
           "pro_team_id": 23,
           "acquisition_type": "DRAFT"
         },
