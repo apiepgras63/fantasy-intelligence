@@ -1,6 +1,6 @@
 {
   "season": "2026",
-  "updated_at_utc": "2026-12-19T18:49:11.266618+00:00",
+  "updated_at_utc": "2026-12-20T08:45:00.451489+00:00",
   "weeks_examined": [
     1,
     2,
@@ -18,7 +18,7 @@
     14,
     15
   ],
-  "player_count": 1069,
+  "player_count": 1070,
   "methodology": "Confirmed team byes are assigned only to D/ST entries with verified NFL team IDs. Individual player byes remain unverified without historical team assignments.",
   "players": [
     {
@@ -1036,11 +1036,11 @@
         10,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        11,
-        15
+        11
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -1172,8 +1172,8 @@
           "classification_reason": "D/ST team has a scheduled NFL game."
         },
         "15": {
-          "scoring_record": false,
-          "team_game_status": "not_final",
+          "scoring_record": true,
+          "team_game_status": "final",
           "bye_week": false,
           "participation": "unverified",
           "injury_absence": "unverified",
@@ -1866,11 +1866,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        10,
-        15
+        10
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -2002,8 +2002,8 @@
           "classification_reason": "D/ST team has a scheduled NFL game."
         },
         "15": {
-          "scoring_record": false,
-          "team_game_status": "not_final",
+          "scoring_record": true,
+          "team_game_status": "final",
           "bye_week": false,
           "participation": "unverified",
           "injury_absence": "unverified",
@@ -4854,11 +4854,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        10,
-        15
+        10
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -4990,8 +4990,8 @@
           "classification_reason": "D/ST team has a scheduled NFL game."
         },
         "15": {
-          "scoring_record": false,
-          "team_game_status": "not_final",
+          "scoring_record": true,
+          "team_game_status": "final",
           "bye_week": false,
           "participation": "unverified",
           "injury_absence": "unverified",
@@ -5020,11 +5020,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        7,
-        15
+        7
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -5156,8 +5156,8 @@
           "classification_reason": "D/ST team has a scheduled NFL game."
         },
         "15": {
-          "scoring_record": false,
-          "team_game_status": "not_final",
+          "scoring_record": true,
+          "team_game_status": "final",
           "bye_week": false,
           "participation": "unverified",
           "injury_absence": "unverified",
@@ -7657,7 +7657,7 @@
       "name": "Case Keenum",
       "position_id": 1,
       "team_id": 3,
-      "latest_injury_status": "ACTIVE",
+      "latest_injury_status": "OUT",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -7671,11 +7671,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        10,
-        15
+        10
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -7807,7 +7807,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -8496,13 +8496,13 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
         1,
         2,
-        10,
-        15
+        10
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -8634,7 +8634,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -11648,11 +11648,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        10,
-        15
+        10
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -11784,7 +11784,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -12144,11 +12144,11 @@
         10,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        11,
-        15
+        11
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -12280,7 +12280,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -16268,7 +16268,7 @@
       "name": "DeAndre Carter",
       "position_id": 3,
       "team_id": 8,
-      "latest_injury_status": "QUESTIONABLE",
+      "latest_injury_status": "OUT",
       "weeks_with_scoring_records": [
         7,
         8,
@@ -17277,11 +17277,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        10,
-        15
+        10
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -17413,7 +17413,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -17775,11 +17775,11 @@
         10,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        11,
-        15
+        11
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -17911,7 +17911,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -18439,11 +18439,11 @@
         10,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        11,
-        15
+        11
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -18575,7 +18575,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -23078,11 +23078,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        10,
-        15
+        10
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -23214,7 +23214,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -24899,11 +24899,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        10,
-        15
+        10
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -25035,7 +25035,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -26377,7 +26377,7 @@
       "name": "Nick Mullens",
       "position_id": 1,
       "team_id": 26,
-      "latest_injury_status": "ACTIVE",
+      "latest_injury_status": "OUT",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -26391,11 +26391,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        7,
-        15
+        7
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -26527,7 +26527,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -27053,11 +27053,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        7,
-        15
+        7
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -27189,7 +27189,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -30529,11 +30529,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        10,
-        15
+        10
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -30665,7 +30665,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -31518,15 +31518,15 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
         1,
         2,
         3,
         4,
-        7,
-        15
+        7
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -31658,7 +31658,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -39469,11 +39469,11 @@
         10,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        11,
-        15
+        11
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -39605,7 +39605,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -40296,11 +40296,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        7,
-        15
+        7
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -40432,7 +40432,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -40462,11 +40462,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        7,
-        15
+        7
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -40598,7 +40598,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -42946,11 +42946,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        7,
-        15
+        7
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -43082,7 +43082,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -44271,11 +44271,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        7,
-        15
+        7
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -44407,7 +44407,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -45099,11 +45099,11 @@
         10,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        11,
-        15
+        11
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -45235,7 +45235,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -45596,11 +45596,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        10,
-        15
+        10
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -45732,7 +45732,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -45913,7 +45913,7 @@
       "name": "Saquon Barkley",
       "position_id": 2,
       "team_id": 21,
-      "latest_injury_status": "ACTIVE",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -45927,11 +45927,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        10,
-        15
+        10
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -46063,7 +46063,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -46093,11 +46093,11 @@
         10,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        11,
-        15
+        11
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -46229,7 +46229,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -47088,11 +47088,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        7,
-        15
+        7
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -47224,7 +47224,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -47742,7 +47742,8 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
         1,
@@ -47752,8 +47753,7 @@
         5,
         6,
         7,
-        10,
-        15
+        10
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -47885,7 +47885,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -48577,11 +48577,11 @@
         10,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        11,
-        15
+        11
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -48713,7 +48713,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -49391,7 +49391,7 @@
       "name": "Feleipe Franks",
       "position_id": 4,
       "team_id": 29,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "INJURY_RESERVE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -52054,11 +52054,11 @@
         10,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        11,
-        15
+        11
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -52190,7 +52190,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -52716,11 +52716,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        10,
-        15
+        10
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -52852,7 +52852,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -54372,11 +54372,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        7,
-        15
+        7
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -54508,7 +54508,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -55684,7 +55684,7 @@
       "player_id": 4039050,
       "name": "Devin Duvernay",
       "position_id": 3,
-      "team_id": 0,
+      "team_id": 33,
       "latest_injury_status": "ACTIVE",
       "weeks_with_scoring_records": [
         1,
@@ -55710,138 +55710,138 @@
       "weekly_classification": {
         "1": {
           "scoring_record": true,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "2": {
           "scoring_record": true,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "3": {
           "scoring_record": true,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "4": {
           "scoring_record": true,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "5": {
           "scoring_record": true,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "6": {
           "scoring_record": true,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "7": {
           "scoring_record": true,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "8": {
           "scoring_record": true,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "9": {
           "scoring_record": true,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "10": {
           "scoring_record": true,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "11": {
           "scoring_record": true,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "12": {
           "scoring_record": true,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "13": {
           "scoring_record": false,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "14": {
           "scoring_record": false,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
           "scoring_record": false,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         }
       },
       "bye_week_method": "Verified NFL team schedule for D/ST; unverified historical team for individuals."
@@ -55850,7 +55850,7 @@
       "player_id": 4039057,
       "name": "Lil'Jordan Humphrey",
       "position_id": 3,
-      "team_id": 0,
+      "team_id": 7,
       "latest_injury_status": "ACTIVE",
       "weeks_with_scoring_records": [
         1,
@@ -55876,138 +55876,138 @@
       "weekly_classification": {
         "1": {
           "scoring_record": true,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "2": {
           "scoring_record": true,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "3": {
           "scoring_record": true,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "4": {
           "scoring_record": false,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "5": {
           "scoring_record": true,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "6": {
           "scoring_record": true,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "7": {
           "scoring_record": true,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "8": {
           "scoring_record": true,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "9": {
           "scoring_record": true,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "10": {
           "scoring_record": false,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "11": {
           "scoring_record": true,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "12": {
           "scoring_record": true,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "13": {
           "scoring_record": true,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "14": {
           "scoring_record": false,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
           "scoring_record": false,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         }
       },
       "bye_week_method": "Verified NFL team schedule for D/ST; unverified historical team for individuals."
@@ -56513,7 +56513,7 @@
       "name": "Reggie Gilliam",
       "position_id": 2,
       "team_id": 17,
-      "latest_injury_status": "QUESTIONABLE",
+      "latest_injury_status": "ACTIVE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -57190,11 +57190,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        10,
-        15
+        10
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -57326,7 +57326,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -60816,7 +60816,7 @@
       "player_id": 4212909,
       "name": "David Moore",
       "position_id": 3,
-      "team_id": 0,
+      "team_id": 29,
       "latest_injury_status": "ACTIVE",
       "weeks_with_scoring_records": [
         3,
@@ -60842,138 +60842,138 @@
       "weekly_classification": {
         "1": {
           "scoring_record": false,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "2": {
           "scoring_record": false,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "3": {
           "scoring_record": true,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "4": {
           "scoring_record": true,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "5": {
           "scoring_record": false,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "6": {
           "scoring_record": true,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "7": {
           "scoring_record": true,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "8": {
           "scoring_record": true,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "9": {
           "scoring_record": true,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "10": {
           "scoring_record": false,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "11": {
           "scoring_record": false,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "12": {
           "scoring_record": false,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "13": {
           "scoring_record": false,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "14": {
           "scoring_record": false,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
           "scoring_record": false,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         }
       },
       "bye_week_method": "Verified NFL team schedule for D/ST; unverified historical team for individuals."
@@ -61161,12 +61161,12 @@
         10,
         11,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
         5,
-        12,
-        15
+        12
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -61298,7 +61298,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -64641,11 +64641,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        10,
-        15
+        10
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -64777,7 +64777,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -66121,7 +66121,7 @@
       "name": "Brian Robinson Jr.",
       "position_id": 2,
       "team_id": 1,
-      "latest_injury_status": "INJURY_RESERVE",
+      "latest_injury_status": "ACTIVE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -66301,11 +66301,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        7,
-        15
+        7
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -66437,7 +66437,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -66467,11 +66467,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        10,
-        15
+        10
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -66603,7 +66603,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -68789,11 +68789,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        7,
-        15
+        7
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -68925,7 +68925,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -69107,7 +69107,7 @@
       "name": "Malik Willis",
       "position_id": 1,
       "team_id": 15,
-      "latest_injury_status": "ACTIVE",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -70940,11 +70940,11 @@
         10,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        11,
-        15
+        11
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -71076,7 +71076,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -71092,13 +71092,14 @@
       "name": "Salvon Ahmed",
       "position_id": 2,
       "team_id": 3,
-      "latest_injury_status": "ACTIVE",
+      "latest_injury_status": "OUT",
       "weeks_with_scoring_records": [
         9,
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
         1,
@@ -71109,8 +71110,7 @@
         6,
         7,
         8,
-        10,
-        15
+        10
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -71242,7 +71242,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -76399,15 +76399,15 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
         1,
         2,
         3,
         4,
-        10,
-        15
+        10
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -76539,7 +76539,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -76900,11 +76900,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        10,
-        15
+        10
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -77036,7 +77036,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -77894,11 +77894,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        10,
-        15
+        10
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -78030,7 +78030,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -80044,15 +80044,15 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
         1,
         2,
         3,
         4,
-        10,
-        15
+        10
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -80184,7 +80184,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -81042,11 +81042,11 @@
         10,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        11,
-        15
+        11
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -81178,7 +81178,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -82356,7 +82356,7 @@
       "name": "Joe Milton III",
       "position_id": 1,
       "team_id": 21,
-      "latest_injury_status": "ACTIVE",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         6,
         7,
@@ -82365,7 +82365,8 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
         1,
@@ -82373,8 +82374,7 @@
         3,
         4,
         5,
-        10,
-        15
+        10
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -82506,7 +82506,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -87165,7 +87165,7 @@
       "name": "Dyami Brown",
       "position_id": 3,
       "team_id": 28,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "INJURY_RESERVE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -89646,9 +89646,11 @@
       "player_id": 4362186,
       "name": "Erik Ezukanma",
       "position_id": 3,
-      "team_id": 0,
+      "team_id": 21,
       "latest_injury_status": "ACTIVE",
-      "weeks_with_scoring_records": [],
+      "weeks_with_scoring_records": [
+        15
+      ],
       "weeks_without_scoring_records": [
         1,
         2,
@@ -89663,146 +89665,145 @@
         11,
         12,
         13,
-        14,
-        15
+        14
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
       "weekly_classification": {
         "1": {
           "scoring_record": false,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "2": {
           "scoring_record": false,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "3": {
           "scoring_record": false,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "4": {
           "scoring_record": false,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "5": {
           "scoring_record": false,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "6": {
           "scoring_record": false,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "7": {
           "scoring_record": false,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "8": {
           "scoring_record": false,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "9": {
           "scoring_record": false,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "10": {
           "scoring_record": false,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "11": {
           "scoring_record": false,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "12": {
           "scoring_record": false,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "13": {
           "scoring_record": false,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "14": {
           "scoring_record": false,
-          "team_game_status": "unknown_team_assignment",
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
-          "team_game_status": "unknown_team_assignment",
+          "scoring_record": true,
+          "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
           "injury_absence": "unverified",
           "historical_team_verified": false,
-          "classification_reason": "Player has no recognized current NFL team ID. Historical bye cannot be verified."
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         }
       },
       "bye_week_method": "Verified NFL team schedule for D/ST; unverified historical team for individuals."
@@ -96787,11 +96788,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        10,
-        15
+        10
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -96923,7 +96924,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -99106,11 +99107,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        7,
-        15
+        7
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -99242,7 +99243,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -100101,11 +100102,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        7,
-        15
+        7
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -100237,7 +100238,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -100587,7 +100588,8 @@
       "latest_injury_status": "ACTIVE",
       "weeks_with_scoring_records": [
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
         1,
@@ -100601,8 +100603,7 @@
         9,
         10,
         11,
-        12,
-        15
+        12
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -100734,7 +100735,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -101925,11 +101926,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        7,
-        15
+        7
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -102061,7 +102062,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -104411,11 +104412,11 @@
         10,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        11,
-        15
+        11
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -104547,7 +104548,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -104577,11 +104578,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        10,
-        15
+        10
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -104713,7 +104714,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -107544,7 +107545,7 @@
       "name": "Jalen Moreno-Cropper",
       "position_id": 3,
       "team_id": 18,
-      "latest_injury_status": "QUESTIONABLE",
+      "latest_injury_status": "ACTIVE",
       "weeks_with_scoring_records": [
         3,
         4,
@@ -111700,11 +111701,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        10,
-        15
+        10
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -111836,7 +111837,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -112857,11 +112858,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        10,
-        15
+        10
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -112993,7 +112994,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -116506,11 +116507,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        7,
-        15
+        7
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -116642,7 +116643,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -117502,11 +117503,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        7,
-        15
+        7
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -117638,7 +117639,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -117834,11 +117835,11 @@
         10,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        11,
-        15
+        11
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -117970,7 +117971,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -121484,11 +121485,11 @@
         10,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        11,
-        15
+        11
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -121620,7 +121621,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -122646,11 +122647,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        10,
-        15
+        10
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -122782,7 +122783,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -125449,7 +125450,7 @@
       "name": "Will Shipley",
       "position_id": 2,
       "team_id": 21,
-      "latest_injury_status": "ACTIVE",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -125463,11 +125464,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        10,
-        15
+        10
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -125599,7 +125600,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -125795,11 +125796,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        10,
-        15
+        10
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -125931,7 +125932,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -126127,11 +126128,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        10,
-        15
+        10
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -126263,7 +126264,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -128119,11 +128120,11 @@
         10,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        11,
-        15
+        11
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -128255,7 +128256,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -129447,11 +129448,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        10,
-        15
+        10
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -129583,7 +129584,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -132582,7 +132583,7 @@
       "name": "Rhamondre Stevenson",
       "position_id": 2,
       "team_id": 17,
-      "latest_injury_status": "QUESTIONABLE",
+      "latest_injury_status": "ACTIVE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -133260,11 +133261,11 @@
         10,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        11,
-        15
+        11
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -133396,7 +133397,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -136908,11 +136909,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        7,
-        15
+        7
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -137044,7 +137045,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -137738,11 +137739,11 @@
         10,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        11,
-        15
+        11
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -137874,7 +137875,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -140225,11 +140226,11 @@
         10,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        11,
-        15
+        11
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -140361,7 +140362,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -140557,11 +140558,11 @@
         10,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        11,
-        15
+        11
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -140693,7 +140694,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -142050,11 +142051,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        10,
-        15
+        10
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -142186,7 +142187,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -143045,11 +143046,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        7,
-        15
+        7
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -143181,7 +143182,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -143377,11 +143378,11 @@
         10,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        11,
-        15
+        11
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -143513,7 +143514,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -144856,7 +144857,7 @@
       "name": "Skyler Bell",
       "position_id": 3,
       "team_id": 2,
-      "latest_injury_status": "ACTIVE",
+      "latest_injury_status": "OUT",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -144870,11 +144871,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        7,
-        15
+        7
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -145006,7 +145007,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -146526,11 +146527,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        10,
-        15
+        10
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -146662,7 +146663,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -147190,11 +147191,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        10,
-        15
+        10
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -147326,7 +147327,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -149333,7 +149334,7 @@
       "name": "Jaydn Ott",
       "position_id": 2,
       "team_id": 12,
-      "latest_injury_status": "QUESTIONABLE",
+      "latest_injury_status": "ACTIVE",
       "weeks_with_scoring_records": [
         7,
         8,
@@ -149513,11 +149514,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        10,
-        15
+        10
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -149649,7 +149650,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -149679,11 +149680,11 @@
         10,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        11,
-        15
+        11
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -149815,7 +149816,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -151007,11 +151008,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        10,
-        15
+        10
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -151143,7 +151144,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -152832,11 +152833,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        7,
-        15
+        7
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -152968,7 +152969,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -154656,11 +154657,11 @@
         10,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        11,
-        15
+        11
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -154792,7 +154793,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -157295,7 +157296,7 @@
       "name": "Devontez Walker",
       "position_id": 3,
       "team_id": 33,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "INJURY_RESERVE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -157627,7 +157628,7 @@
       "name": "Tyler Loop",
       "position_id": 5,
       "team_id": 33,
-      "latest_injury_status": "INJURY_RESERVE",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -161291,11 +161292,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        10,
-        15
+        10
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -161427,7 +161428,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -161789,11 +161790,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        10,
-        15
+        10
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -161925,7 +161926,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -164774,11 +164775,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        10,
-        15
+        10
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -164910,7 +164911,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -165438,11 +165439,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        10,
-        15
+        10
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -165574,7 +165575,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -168078,7 +168079,7 @@
       "name": "Cole Payton",
       "position_id": 1,
       "team_id": 21,
-      "latest_injury_status": "ACTIVE",
+      "latest_injury_status": "OUT",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -168092,11 +168093,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        10,
-        15
+        10
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -168228,7 +168229,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -169253,11 +169254,11 @@
         10,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        11,
-        15
+        11
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -169389,7 +169390,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -170912,11 +170913,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        10,
-        15
+        10
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -171048,7 +171049,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -171244,11 +171245,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        10,
-        15
+        10
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -171380,7 +171381,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
@@ -175209,6 +175210,172 @@
       "bye_week_method": "Verified NFL team schedule for D/ST; unverified historical team for individuals."
     },
     {
+      "player_id": 5150662,
+      "name": "Hayden Large",
+      "position_id": 4,
+      "team_id": 3,
+      "latest_injury_status": "ACTIVE",
+      "weeks_with_scoring_records": [
+        15
+      ],
+      "weeks_without_scoring_records": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "confirmed_games_played": null,
+      "confirmed_injury_absences": null,
+      "weekly_classification": {
+        "1": {
+          "scoring_record": false,
+          "team_game_status": "historical_team_unverified",
+          "bye_week": null,
+          "participation": "unverified",
+          "injury_absence": "unverified",
+          "historical_team_verified": false,
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
+        },
+        "2": {
+          "scoring_record": false,
+          "team_game_status": "historical_team_unverified",
+          "bye_week": null,
+          "participation": "unverified",
+          "injury_absence": "unverified",
+          "historical_team_verified": false,
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
+        },
+        "3": {
+          "scoring_record": false,
+          "team_game_status": "historical_team_unverified",
+          "bye_week": null,
+          "participation": "unverified",
+          "injury_absence": "unverified",
+          "historical_team_verified": false,
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
+        },
+        "4": {
+          "scoring_record": false,
+          "team_game_status": "historical_team_unverified",
+          "bye_week": null,
+          "participation": "unverified",
+          "injury_absence": "unverified",
+          "historical_team_verified": false,
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
+        },
+        "5": {
+          "scoring_record": false,
+          "team_game_status": "historical_team_unverified",
+          "bye_week": null,
+          "participation": "unverified",
+          "injury_absence": "unverified",
+          "historical_team_verified": false,
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
+        },
+        "6": {
+          "scoring_record": false,
+          "team_game_status": "historical_team_unverified",
+          "bye_week": null,
+          "participation": "unverified",
+          "injury_absence": "unverified",
+          "historical_team_verified": false,
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
+        },
+        "7": {
+          "scoring_record": false,
+          "team_game_status": "historical_team_unverified",
+          "bye_week": null,
+          "participation": "unverified",
+          "injury_absence": "unverified",
+          "historical_team_verified": false,
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
+        },
+        "8": {
+          "scoring_record": false,
+          "team_game_status": "historical_team_unverified",
+          "bye_week": null,
+          "participation": "unverified",
+          "injury_absence": "unverified",
+          "historical_team_verified": false,
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
+        },
+        "9": {
+          "scoring_record": false,
+          "team_game_status": "historical_team_unverified",
+          "bye_week": null,
+          "participation": "unverified",
+          "injury_absence": "unverified",
+          "historical_team_verified": false,
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
+        },
+        "10": {
+          "scoring_record": false,
+          "team_game_status": "historical_team_unverified",
+          "bye_week": null,
+          "participation": "unverified",
+          "injury_absence": "unverified",
+          "historical_team_verified": false,
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
+        },
+        "11": {
+          "scoring_record": false,
+          "team_game_status": "historical_team_unverified",
+          "bye_week": null,
+          "participation": "unverified",
+          "injury_absence": "unverified",
+          "historical_team_verified": false,
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
+        },
+        "12": {
+          "scoring_record": false,
+          "team_game_status": "historical_team_unverified",
+          "bye_week": null,
+          "participation": "unverified",
+          "injury_absence": "unverified",
+          "historical_team_verified": false,
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
+        },
+        "13": {
+          "scoring_record": false,
+          "team_game_status": "historical_team_unverified",
+          "bye_week": null,
+          "participation": "unverified",
+          "injury_absence": "unverified",
+          "historical_team_verified": false,
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
+        },
+        "14": {
+          "scoring_record": false,
+          "team_game_status": "historical_team_unverified",
+          "bye_week": null,
+          "participation": "unverified",
+          "injury_absence": "unverified",
+          "historical_team_verified": false,
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
+        },
+        "15": {
+          "scoring_record": true,
+          "team_game_status": "historical_team_unverified",
+          "bye_week": null,
+          "participation": "unverified",
+          "injury_absence": "unverified",
+          "historical_team_verified": false,
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
+        }
+      },
+      "bye_week_method": "Verified NFL team schedule for D/ST; unverified historical team for individuals."
+    },
+    {
       "player_id": 5151317,
       "name": "Robert Henry Jr.",
       "position_id": 2,
@@ -176057,11 +176224,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "weeks_without_scoring_records": [
-        10,
-        15
+        10
       ],
       "confirmed_games_played": null,
       "confirmed_injury_absences": null,
@@ -176193,7 +176360,7 @@
           "classification_reason": "Current team ID cannot establish historical team assignment or bye."
         },
         "15": {
-          "scoring_record": false,
+          "scoring_record": true,
           "team_game_status": "historical_team_unverified",
           "bye_week": null,
           "participation": "unverified",
