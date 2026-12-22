@@ -1,9 +1,9 @@
 {
   "season": "2026",
-  "updated_at_utc": "2026-12-21T22:14:03.756344+00:00",
+  "updated_at_utc": "2026-12-22T09:32:51.637923+00:00",
   "total_players": 1070,
-  "total_stored_stat_entries": 14112,
-  "valid_weekly_scoring_entries": 9999,
+  "total_stored_stat_entries": 14160,
+  "valid_weekly_scoring_entries": 10047,
   "other_stat_entries": 4113,
   "duplicate_player_week_records": [],
   "scores_on_scheduled_byes": [],
@@ -845,11 +845,6 @@
       "team_id": "0"
     },
     {
-      "player_id": 4243371,
-      "name": "Riley Patterson",
-      "team_id": "0"
-    },
-    {
       "player_id": 4243537,
       "name": "Gabe Davis",
       "team_id": "0"
@@ -1142,6 +1137,11 @@
     {
       "player_id": 4374033,
       "name": "Jermar Jefferson",
+      "team_id": "0"
+    },
+    {
+      "player_id": 4379401,
+      "name": "John FitzPatrick",
       "team_id": "0"
     },
     {
@@ -1590,7 +1590,7 @@
     "source_0_split_0": 2004,
     "source_1_split_0": 1592,
     "source_1_split_2": 467,
-    "source_0_split_1": 9999,
+    "source_0_split_1": 10047,
     "source_1_split_1": 50
   },
   "summary": {
@@ -1599,7 +1599,7 @@
     "nonfinal_game_score_count": 0,
     "unknown_team_id_count": 315,
     "other_stat_entry_count": 4113,
-    "original_bye_flags_before_correction": 284,
+    "original_bye_flags_before_correction": 277,
     "scoring_team_conflicts_needing_review": 15
   },
   "limitations": [
@@ -2540,69 +2540,6 @@
       "points": 8.3
     },
     {
-      "player_id": 4243371,
-      "name": "Riley Patterson",
-      "team_id": "0",
-      "week": 1,
-      "points": 7.0
-    },
-    {
-      "player_id": 4243371,
-      "name": "Riley Patterson",
-      "team_id": "0",
-      "week": 2,
-      "points": 6.0
-    },
-    {
-      "player_id": 4243371,
-      "name": "Riley Patterson",
-      "team_id": "0",
-      "week": 3,
-      "points": 4.0
-    },
-    {
-      "player_id": 4243371,
-      "name": "Riley Patterson",
-      "team_id": "0",
-      "week": 4,
-      "points": 4.0
-    },
-    {
-      "player_id": 4243371,
-      "name": "Riley Patterson",
-      "team_id": "0",
-      "week": 5,
-      "points": 4.0
-    },
-    {
-      "player_id": 4243371,
-      "name": "Riley Patterson",
-      "team_id": "0",
-      "week": 10,
-      "points": 8.0
-    },
-    {
-      "player_id": 4243371,
-      "name": "Riley Patterson",
-      "team_id": "0",
-      "week": 11,
-      "points": 7.0
-    },
-    {
-      "player_id": 4243371,
-      "name": "Riley Patterson",
-      "team_id": "0",
-      "week": 12,
-      "points": 10.0
-    },
-    {
-      "player_id": 4243371,
-      "name": "Riley Patterson",
-      "team_id": "0",
-      "week": 14,
-      "points": 6.0
-    },
-    {
       "player_id": 4248557,
       "name": "E.J. Jenkins",
       "team_id": "0",
@@ -2852,6 +2789,20 @@
       "name": "Kevin Austin Jr.",
       "team_id": "0",
       "week": 4,
+      "points": 0.0
+    },
+    {
+      "player_id": 4379401,
+      "name": "John FitzPatrick",
+      "team_id": "0",
+      "week": 13,
+      "points": 0.0
+    },
+    {
+      "player_id": 4379401,
+      "name": "John FitzPatrick",
+      "team_id": "0",
+      "week": 14,
       "points": 0.0
     },
     {
@@ -3599,7 +3550,7 @@
   ],
   "bye_classification_correction": {
     "season": "2026",
-    "updated_at_utc": "2026-12-21T22:14:03.756344+00:00",
+    "updated_at_utc": "2026-12-22T09:32:51.637923+00:00",
     "method": "Confirmed team byes are assigned only to D/ST entries with verified NFL team IDs. Individual player byes remain unverified without historical team assignments.",
     "unknown_team_weeks": 4725,
     "historical_team_unverified_weeks": 10845,
