@@ -356,7 +356,7 @@
           "player_id": -16030,
           "name": "Jaguars D/ST",
           "position_id": 16,
-          "lineup_slot_id": 16,
+          "lineup_slot_id": 20,
           "injury_status": null,
           "pro_team_id": 30,
           "acquisition_type": "ADD"
@@ -368,15 +368,6 @@
           "lineup_slot_id": 4,
           "injury_status": "ACTIVE",
           "pro_team_id": 15,
-          "acquisition_type": "ADD"
-        },
-        {
-          "player_id": 4360635,
-          "name": "Chig Okonkwo",
-          "position_id": 4,
-          "lineup_slot_id": 20,
-          "injury_status": "ACTIVE",
-          "pro_team_id": 28,
           "acquisition_type": "ADD"
         },
         {
@@ -407,15 +398,6 @@
           "acquisition_type": "ADD"
         },
         {
-          "player_id": 15864,
-          "name": "Geno Smith",
-          "position_id": 1,
-          "lineup_slot_id": 20,
-          "injury_status": "ACTIVE",
-          "pro_team_id": 20,
-          "acquisition_type": "ADD"
-        },
-        {
           "player_id": 4372780,
           "name": "Tommy Tremble",
           "position_id": 4,
@@ -434,15 +416,6 @@
           "acquisition_type": "ADD"
         },
         {
-          "player_id": 4601080,
-          "name": "Raheim Sanders",
-          "position_id": 2,
-          "lineup_slot_id": 20,
-          "injury_status": "ACTIVE",
-          "pro_team_id": 5,
-          "acquisition_type": "ADD"
-        },
-        {
           "player_id": 4241474,
           "name": "Brian Robinson Jr.",
           "position_id": 2,
@@ -458,6 +431,33 @@
           "lineup_slot_id": 20,
           "injury_status": "ACTIVE",
           "pro_team_id": 22,
+          "acquisition_type": "ADD"
+        },
+        {
+          "player_id": -16018,
+          "name": "Saints D/ST",
+          "position_id": 16,
+          "lineup_slot_id": 16,
+          "injury_status": null,
+          "pro_team_id": 18,
+          "acquisition_type": "ADD"
+        },
+        {
+          "player_id": 4431487,
+          "name": "Savion Williams",
+          "position_id": 3,
+          "lineup_slot_id": 20,
+          "injury_status": "ACTIVE",
+          "pro_team_id": 9,
+          "acquisition_type": "ADD"
+        },
+        {
+          "player_id": 4887558,
+          "name": "Emanuel Wilson",
+          "position_id": 2,
+          "lineup_slot_id": 20,
+          "injury_status": "ACTIVE",
+          "pro_team_id": 26,
           "acquisition_type": "ADD"
         }
       ]
@@ -629,7 +629,7 @@
           "player_id": 4362628,
           "name": "Ja'Marr Chase",
           "position_id": 3,
-          "lineup_slot_id": 23,
+          "lineup_slot_id": 4,
           "injury_status": "ACTIVE",
           "pro_team_id": 4,
           "acquisition_type": "DRAFT"
@@ -657,7 +657,7 @@
           "name": "Bucky Irving",
           "position_id": 2,
           "lineup_slot_id": 20,
-          "injury_status": "QUESTIONABLE",
+          "injury_status": "DOUBTFUL",
           "pro_team_id": 27,
           "acquisition_type": "DRAFT"
         },
@@ -674,7 +674,7 @@
           "player_id": 16737,
           "name": "Mike Evans",
           "position_id": 3,
-          "lineup_slot_id": 4,
+          "lineup_slot_id": 23,
           "injury_status": "QUESTIONABLE",
           "pro_team_id": 25,
           "acquisition_type": "DRAFT"
@@ -720,7 +720,7 @@
           "name": "Colston Loveland",
           "position_id": 4,
           "lineup_slot_id": 21,
-          "injury_status": "QUESTIONABLE",
+          "injury_status": "ACTIVE",
           "pro_team_id": 3,
           "acquisition_type": "ADD"
         },
@@ -761,21 +761,21 @@
           "acquisition_type": "ADD"
         },
         {
-          "player_id": -16019,
-          "name": "Giants D/ST",
-          "position_id": 16,
-          "lineup_slot_id": 16,
-          "injury_status": null,
-          "pro_team_id": 19,
-          "acquisition_type": "ADD"
-        },
-        {
           "player_id": 4568024,
           "name": "Josh Williams",
           "position_id": 2,
           "lineup_slot_id": 20,
           "injury_status": "ACTIVE",
           "pro_team_id": 27,
+          "acquisition_type": "ADD"
+        },
+        {
+          "player_id": -16024,
+          "name": "Chargers D/ST",
+          "position_id": 16,
+          "lineup_slot_id": 16,
+          "injury_status": null,
+          "pro_team_id": 24,
           "acquisition_type": "ADD"
         }
       ]
@@ -1001,7 +1001,7 @@
           "player_id": 4571557,
           "name": "Spencer Shrader",
           "position_id": 5,
-          "lineup_slot_id": 17,
+          "lineup_slot_id": 20,
           "injury_status": "ACTIVE",
           "pro_team_id": 11,
           "acquisition_type": "ADD"
@@ -1073,7 +1073,7 @@
           "player_id": 4249087,
           "name": "Matt Gay",
           "position_id": 5,
-          "lineup_slot_id": 20,
+          "lineup_slot_id": 17,
           "injury_status": "ACTIVE",
           "pro_team_id": 13,
           "acquisition_type": "ADD"
@@ -2001,7 +2001,7 @@
           "name": "Kyle Pitts Sr.",
           "position_id": 4,
           "lineup_slot_id": 6,
-          "injury_status": "ACTIVE",
+          "injury_status": "QUESTIONABLE",
           "pro_team_id": 1,
           "acquisition_type": "ADD"
         },
