@@ -1,6 +1,6 @@
 {
   "season": "2026",
-  "updated_at_utc": "2026-12-23T20:11:41.237919+00:00",
+  "updated_at_utc": "2026-12-24T09:21:28.629300+00:00",
   "total_players": 1070,
   "total_stored_stat_entries": 14160,
   "valid_weekly_scoring_entries": 10047,
@@ -150,6 +150,11 @@
       "team_id": "0"
     },
     {
+      "player_id": 2580216,
+      "name": "DeAndre Carter",
+      "team_id": "0"
+    },
+    {
       "player_id": 2971618,
       "name": "Nelson Agholor",
       "team_id": "0"
@@ -227,6 +232,11 @@
     {
       "player_id": 3051392,
       "name": "Ezekiel Elliott",
+      "team_id": "0"
+    },
+    {
+      "player_id": 3051738,
+      "name": "Marquez Valdes-Scantling",
       "team_id": "0"
     },
     {
@@ -1165,11 +1175,6 @@
       "team_id": "0"
     },
     {
-      "player_id": 4421446,
-      "name": "Craig Reynolds",
-      "team_id": "0"
-    },
-    {
       "player_id": 4426364,
       "name": "Baylor Cupp",
       "team_id": "0"
@@ -1592,10 +1597,10 @@
     "duplicate_player_week_count": 0,
     "scores_on_scheduled_byes_count": 0,
     "nonfinal_game_score_count": 0,
-    "unknown_team_id_count": 314,
+    "unknown_team_id_count": 315,
     "other_stat_entry_count": 4113,
-    "original_bye_flags_before_correction": 274,
-    "scoring_team_conflicts_needing_review": 15
+    "original_bye_flags_before_correction": 283,
+    "scoring_team_conflicts_needing_review": 17
   },
   "limitations": [
     "Current player team IDs may not match historical teams.",
@@ -1772,6 +1777,69 @@
       "points": 0.0
     },
     {
+      "player_id": 2580216,
+      "name": "DeAndre Carter",
+      "team_id": "0",
+      "week": 7,
+      "points": 0.0
+    },
+    {
+      "player_id": 2580216,
+      "name": "DeAndre Carter",
+      "team_id": "0",
+      "week": 8,
+      "points": 0.0
+    },
+    {
+      "player_id": 2580216,
+      "name": "DeAndre Carter",
+      "team_id": "0",
+      "week": 9,
+      "points": 1.5
+    },
+    {
+      "player_id": 2580216,
+      "name": "DeAndre Carter",
+      "team_id": "0",
+      "week": 10,
+      "points": 0.0
+    },
+    {
+      "player_id": 2580216,
+      "name": "DeAndre Carter",
+      "team_id": "0",
+      "week": 11,
+      "points": 0.0
+    },
+    {
+      "player_id": 2580216,
+      "name": "DeAndre Carter",
+      "team_id": "0",
+      "week": 12,
+      "points": 0.0
+    },
+    {
+      "player_id": 2580216,
+      "name": "DeAndre Carter",
+      "team_id": "0",
+      "week": 13,
+      "points": 0.0
+    },
+    {
+      "player_id": 2580216,
+      "name": "DeAndre Carter",
+      "team_id": "0",
+      "week": 14,
+      "points": 0.0
+    },
+    {
+      "player_id": 2580216,
+      "name": "DeAndre Carter",
+      "team_id": "0",
+      "week": 15,
+      "points": 0.0
+    },
+    {
       "player_id": 2972515,
       "name": "Cooper Rush",
       "team_id": "0",
@@ -1896,6 +1964,41 @@
       "team_id": "0",
       "week": 10,
       "points": 4.0
+    },
+    {
+      "player_id": 3051738,
+      "name": "Marquez Valdes-Scantling",
+      "team_id": "0",
+      "week": 3,
+      "points": 0.0
+    },
+    {
+      "player_id": 3051738,
+      "name": "Marquez Valdes-Scantling",
+      "team_id": "0",
+      "week": 4,
+      "points": 0.0
+    },
+    {
+      "player_id": 3051738,
+      "name": "Marquez Valdes-Scantling",
+      "team_id": "0",
+      "week": 5,
+      "points": 4.2
+    },
+    {
+      "player_id": 3051738,
+      "name": "Marquez Valdes-Scantling",
+      "team_id": "0",
+      "week": 13,
+      "points": 0.0
+    },
+    {
+      "player_id": 3051738,
+      "name": "Marquez Valdes-Scantling",
+      "team_id": "0",
+      "week": 15,
+      "points": 0.0
     },
     {
       "player_id": 3051909,
@@ -2710,6 +2813,13 @@
       "points": 0.0
     },
     {
+      "player_id": 4361100,
+      "name": "Jack Westover",
+      "team_id": "17",
+      "week": 11,
+      "points": 0.0
+    },
+    {
       "player_id": 4361426,
       "name": "Justin Shorter",
       "team_id": "0",
@@ -2782,50 +2892,8 @@
     {
       "player_id": 4421446,
       "name": "Craig Reynolds",
-      "team_id": "0",
-      "week": 4,
-      "points": 0.4
-    },
-    {
-      "player_id": 4421446,
-      "name": "Craig Reynolds",
-      "team_id": "0",
-      "week": 5,
-      "points": 0.0
-    },
-    {
-      "player_id": 4421446,
-      "name": "Craig Reynolds",
-      "team_id": "0",
-      "week": 6,
-      "points": 0.0
-    },
-    {
-      "player_id": 4421446,
-      "name": "Craig Reynolds",
-      "team_id": "0",
-      "week": 8,
-      "points": 0.0
-    },
-    {
-      "player_id": 4421446,
-      "name": "Craig Reynolds",
-      "team_id": "0",
-      "week": 9,
-      "points": 0.0
-    },
-    {
-      "player_id": 4421446,
-      "name": "Craig Reynolds",
-      "team_id": "0",
+      "team_id": "27",
       "week": 10,
-      "points": 0.0
-    },
-    {
-      "player_id": 4421446,
-      "name": "Craig Reynolds",
-      "team_id": "0",
-      "week": 11,
       "points": 0.0
     },
     {
@@ -3524,11 +3592,11 @@
   ],
   "bye_classification_correction": {
     "season": "2026",
-    "updated_at_utc": "2026-12-23T20:11:41.237919+00:00",
+    "updated_at_utc": "2026-12-24T09:21:28.629300+00:00",
     "method": "Confirmed team byes are assigned only to D/ST entries with verified NFL team IDs. Individual player byes remain unverified without historical team assignments.",
-    "unknown_team_weeks": 4710,
-    "historical_team_unverified_weeks": 10860,
+    "unknown_team_weeks": 4725,
+    "historical_team_unverified_weeks": 10845,
     "confirmed_dst_byes": 32,
-    "scoring_team_conflicts": 15
+    "scoring_team_conflicts": 17
   }
 }
