@@ -1,13 +1,302 @@
 {
   "season": "2026",
-  "updated_at_utc": "2026-12-25T09:30:01.975615+00:00",
+  "updated_at_utc": "2026-12-25T20:06:33.100326+00:00",
   "total_players": 1070,
-  "total_stored_stat_entries": 14210,
-  "valid_weekly_scoring_entries": 10097,
+  "total_stored_stat_entries": 14258,
+  "valid_weekly_scoring_entries": 10145,
   "other_stat_entries": 4113,
   "duplicate_player_week_records": [],
   "scores_on_scheduled_byes": [],
-  "scoring_records_without_final_games": [],
+  "scoring_records_without_final_games": [
+    {
+      "player_id": -16009,
+      "name": "Packers D/ST",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": -16003,
+      "name": "Bears D/ST",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 14163,
+      "name": "Tyrod Taylor",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 15168,
+      "name": "Case Keenum",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 17427,
+      "name": "Cairo Santos",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 2973405,
+      "name": "Kalif Raymond",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 3054212,
+      "name": "Jonnu Smith",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 3149687,
+      "name": "Chris Brooks",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 3948283,
+      "name": "Stephen Carlson",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 4036032,
+      "name": "Brittain Brown",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 4036378,
+      "name": "Jordan Love",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 4047365,
+      "name": "Josh Jacobs",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 4243315,
+      "name": "Salvon Ahmed",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 4248528,
+      "name": "Christian Watson",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 4257364,
+      "name": "Zavier Scott",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 4258595,
+      "name": "Cole Kmet",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 4259305,
+      "name": "Bo Melton",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 4259545,
+      "name": "D'Andre Swift",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 4360086,
+      "name": "Josh Whyle",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 4362249,
+      "name": "Jayden Reed",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 4379769,
+      "name": "Qadir Ismail",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 4426386,
+      "name": "Roschon Johnson",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 4428085,
+      "name": "Luke Musgrave",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 4429023,
+      "name": "MarShawn Lloyd",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 4429466,
+      "name": "Drake Dabney",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 4430191,
+      "name": "Skyy Moore",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 4431299,
+      "name": "Rome Odunze",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 4431346,
+      "name": "Mark Redman",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 4431487,
+      "name": "Savion Williams",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 4431611,
+      "name": "Caleb Williams",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 4432338,
+      "name": "Luke Lachey",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 4434153,
+      "name": "Tyson Bagent",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 4572680,
+      "name": "Tucker Kraft",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 4578436,
+      "name": "Coleman Owen",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 4608686,
+      "name": "Kyle Monangai",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 4635009,
+      "name": "J. Michael Sturdivant",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 4683308,
+      "name": "Tanner Arkin",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 4685278,
+      "name": "Luther Burden III",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 4685504,
+      "name": "Sam Roush",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 4701936,
+      "name": "Matthew Golden",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 4723086,
+      "name": "Colston Loveland",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 4819231,
+      "name": "Kaleb Johnson",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 4869461,
+      "name": "Trey Smack",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 4869748,
+      "name": "Zavion Thomas",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 4916349,
+      "name": "Nikola Kalinic",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 5065495,
+      "name": "Kaden Davis",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 5150662,
+      "name": "Hayden Large",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    },
+    {
+      "player_id": 5160110,
+      "name": "Jahdae Walker",
+      "week": 16,
+      "game_status": "STATUS_IN_PROGRESS"
+    }
+  ],
   "unknown_team_ids": [
     {
       "player_id": 8439,
@@ -1585,13 +1874,13 @@
     "source_0_split_0": 2004,
     "source_1_split_0": 1592,
     "source_1_split_2": 467,
-    "source_0_split_1": 10097,
+    "source_0_split_1": 10145,
     "source_1_split_1": 50
   },
   "summary": {
     "duplicate_player_week_count": 0,
     "scores_on_scheduled_byes_count": 0,
-    "nonfinal_game_score_count": 0,
+    "nonfinal_game_score_count": 48,
     "unknown_team_id_count": 314,
     "other_stat_entry_count": 4113,
     "original_bye_flags_before_correction": 281,
@@ -3573,7 +3862,7 @@
   ],
   "bye_classification_correction": {
     "season": "2026",
-    "updated_at_utc": "2026-12-25T09:30:01.975615+00:00",
+    "updated_at_utc": "2026-12-25T20:06:33.100326+00:00",
     "method": "Confirmed team byes are assigned only to D/ST entries with verified NFL team IDs. Individual player byes remain unverified without historical team assignments.",
     "unknown_team_weeks": 5024,
     "historical_team_unverified_weeks": 11584,
