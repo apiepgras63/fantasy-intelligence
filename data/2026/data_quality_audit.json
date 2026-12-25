@@ -1,9 +1,9 @@
 {
   "season": "2026",
-  "updated_at_utc": "2026-12-24T20:14:33.710737+00:00",
+  "updated_at_utc": "2026-12-25T09:30:01.975615+00:00",
   "total_players": 1070,
-  "total_stored_stat_entries": 14160,
-  "valid_weekly_scoring_entries": 10047,
+  "total_stored_stat_entries": 14210,
+  "valid_weekly_scoring_entries": 10097,
   "other_stat_entries": 4113,
   "duplicate_player_week_records": [],
   "scores_on_scheduled_byes": [],
@@ -1515,11 +1515,6 @@
       "team_id": "0"
     },
     {
-      "player_id": 4714365,
-      "name": "Carson Steele",
-      "team_id": "0"
-    },
-    {
       "player_id": 4722893,
       "name": "Jaleel McLaughlin",
       "team_id": "0"
@@ -1590,16 +1585,16 @@
     "source_0_split_0": 2004,
     "source_1_split_0": 1592,
     "source_1_split_2": 467,
-    "source_0_split_1": 10047,
+    "source_0_split_1": 10097,
     "source_1_split_1": 50
   },
   "summary": {
     "duplicate_player_week_count": 0,
     "scores_on_scheduled_byes_count": 0,
     "nonfinal_game_score_count": 0,
-    "unknown_team_id_count": 315,
+    "unknown_team_id_count": 314,
     "other_stat_entry_count": 4113,
-    "original_bye_flags_before_correction": 283,
+    "original_bye_flags_before_correction": 281,
     "scoring_team_conflicts_needing_review": 17
   },
   "limitations": [
@@ -3464,20 +3459,6 @@
       "points": 0.0
     },
     {
-      "player_id": 4714365,
-      "name": "Carson Steele",
-      "team_id": "0",
-      "week": 5,
-      "points": 0.0
-    },
-    {
-      "player_id": 4714365,
-      "name": "Carson Steele",
-      "team_id": "0",
-      "week": 6,
-      "points": 1.4
-    },
-    {
       "player_id": 4722893,
       "name": "Jaleel McLaughlin",
       "team_id": "0",
@@ -3592,10 +3573,10 @@
   ],
   "bye_classification_correction": {
     "season": "2026",
-    "updated_at_utc": "2026-12-24T20:14:33.710737+00:00",
+    "updated_at_utc": "2026-12-25T09:30:01.975615+00:00",
     "method": "Confirmed team byes are assigned only to D/ST entries with verified NFL team IDs. Individual player byes remain unverified without historical team assignments.",
-    "unknown_team_weeks": 4725,
-    "historical_team_unverified_weeks": 10845,
+    "unknown_team_weeks": 5024,
+    "historical_team_unverified_weeks": 11584,
     "confirmed_dst_byes": 32,
     "scoring_team_conflicts": 17
   }
