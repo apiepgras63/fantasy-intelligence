@@ -1,6 +1,6 @@
 {
   "season": "2026",
-  "updated_at_utc": "2026-12-29T10:00:12.254320+00:00",
+  "updated_at_utc": "2026-12-29T21:33:10.240315+00:00",
   "weeks_examined": [
     1,
     2,
@@ -19,7 +19,7 @@
     15,
     16
   ],
-  "player_count": 1072,
+  "player_count": 1073,
   "methodology": "Confirmed team byes are assigned only to D/ST entries with verified NFL team IDs. Individual player byes remain unverified without historical team assignments.",
   "players": [
     {
@@ -11103,7 +11103,7 @@
       "name": "Mike Evans",
       "position_id": 3,
       "team_id": 25,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -16018,7 +16018,7 @@
       "name": "Darren Waller",
       "position_id": 4,
       "team_id": 29,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -35517,7 +35517,7 @@
       "name": "Deebo Samuel Sr.",
       "position_id": 3,
       "team_id": 25,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -43414,6 +43414,182 @@
       "bye_week_method": "Verified NFL team schedule for D/ST; unverified historical team for individuals."
     },
     {
+      "player_id": 3915802,
+      "name": "Lucky Jackson",
+      "position_id": 3,
+      "team_id": 8,
+      "latest_injury_status": "ACTIVE",
+      "weeks_with_scoring_records": [
+        16
+      ],
+      "weeks_without_scoring_records": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "confirmed_games_played": null,
+      "confirmed_injury_absences": null,
+      "weekly_classification": {
+        "1": {
+          "scoring_record": false,
+          "team_game_status": "historical_team_unverified",
+          "bye_week": null,
+          "participation": "unverified",
+          "injury_absence": "unverified",
+          "historical_team_verified": false,
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
+        },
+        "2": {
+          "scoring_record": false,
+          "team_game_status": "historical_team_unverified",
+          "bye_week": null,
+          "participation": "unverified",
+          "injury_absence": "unverified",
+          "historical_team_verified": false,
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
+        },
+        "3": {
+          "scoring_record": false,
+          "team_game_status": "historical_team_unverified",
+          "bye_week": null,
+          "participation": "unverified",
+          "injury_absence": "unverified",
+          "historical_team_verified": false,
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
+        },
+        "4": {
+          "scoring_record": false,
+          "team_game_status": "historical_team_unverified",
+          "bye_week": null,
+          "participation": "unverified",
+          "injury_absence": "unverified",
+          "historical_team_verified": false,
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
+        },
+        "5": {
+          "scoring_record": false,
+          "team_game_status": "historical_team_unverified",
+          "bye_week": null,
+          "participation": "unverified",
+          "injury_absence": "unverified",
+          "historical_team_verified": false,
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
+        },
+        "6": {
+          "scoring_record": false,
+          "team_game_status": "historical_team_unverified",
+          "bye_week": null,
+          "participation": "unverified",
+          "injury_absence": "unverified",
+          "historical_team_verified": false,
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
+        },
+        "7": {
+          "scoring_record": false,
+          "team_game_status": "historical_team_unverified",
+          "bye_week": null,
+          "participation": "unverified",
+          "injury_absence": "unverified",
+          "historical_team_verified": false,
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
+        },
+        "8": {
+          "scoring_record": false,
+          "team_game_status": "historical_team_unverified",
+          "bye_week": null,
+          "participation": "unverified",
+          "injury_absence": "unverified",
+          "historical_team_verified": false,
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
+        },
+        "9": {
+          "scoring_record": false,
+          "team_game_status": "historical_team_unverified",
+          "bye_week": null,
+          "participation": "unverified",
+          "injury_absence": "unverified",
+          "historical_team_verified": false,
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
+        },
+        "10": {
+          "scoring_record": false,
+          "team_game_status": "historical_team_unverified",
+          "bye_week": null,
+          "participation": "unverified",
+          "injury_absence": "unverified",
+          "historical_team_verified": false,
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
+        },
+        "11": {
+          "scoring_record": false,
+          "team_game_status": "historical_team_unverified",
+          "bye_week": null,
+          "participation": "unverified",
+          "injury_absence": "unverified",
+          "historical_team_verified": false,
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
+        },
+        "12": {
+          "scoring_record": false,
+          "team_game_status": "historical_team_unverified",
+          "bye_week": null,
+          "participation": "unverified",
+          "injury_absence": "unverified",
+          "historical_team_verified": false,
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
+        },
+        "13": {
+          "scoring_record": false,
+          "team_game_status": "historical_team_unverified",
+          "bye_week": null,
+          "participation": "unverified",
+          "injury_absence": "unverified",
+          "historical_team_verified": false,
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
+        },
+        "14": {
+          "scoring_record": false,
+          "team_game_status": "historical_team_unverified",
+          "bye_week": null,
+          "participation": "unverified",
+          "injury_absence": "unverified",
+          "historical_team_verified": false,
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
+        },
+        "15": {
+          "scoring_record": false,
+          "team_game_status": "historical_team_unverified",
+          "bye_week": null,
+          "participation": "unverified",
+          "injury_absence": "unverified",
+          "historical_team_verified": false,
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
+        },
+        "16": {
+          "scoring_record": true,
+          "team_game_status": "historical_team_unverified",
+          "bye_week": null,
+          "participation": "unverified",
+          "injury_absence": "unverified",
+          "historical_team_verified": false,
+          "classification_reason": "Current team ID cannot establish historical team assignment or bye."
+        }
+      },
+      "bye_week_method": "Verified NFL team schedule for D/ST; unverified historical team for individuals."
+    },
+    {
       "player_id": 3915821,
       "name": "Tony Brown",
       "position_id": 3,
@@ -48861,7 +49037,7 @@
       "name": "Irv Charles",
       "position_id": 3,
       "team_id": 26,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -60453,7 +60629,7 @@
       "name": "Darnell Mooney",
       "position_id": 3,
       "team_id": 19,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -71169,7 +71345,7 @@
       "name": "Jalen Reagor",
       "position_id": 3,
       "team_id": 15,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         10,
         11,
@@ -73279,7 +73455,7 @@
       "name": "Malik Willis",
       "position_id": 1,
       "team_id": 15,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "INJURY_RESERVE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -88910,7 +89086,7 @@
       "name": "David Martin-Robinson",
       "position_id": 4,
       "team_id": 10,
-      "latest_injury_status": "ACTIVE",
+      "latest_injury_status": "INJURY_RESERVE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -91020,7 +91196,7 @@
       "name": "Pat Freiermuth",
       "position_id": 4,
       "team_id": 23,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -92251,7 +92427,7 @@
       "name": "Isiah Pacheco",
       "position_id": 2,
       "team_id": 8,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -98924,7 +99100,7 @@
       "name": "Tank Dell",
       "position_id": 3,
       "team_id": 34,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -110700,7 +110876,7 @@
       "name": "Zach Charbonnet",
       "position_id": 2,
       "team_id": 26,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -112455,7 +112631,7 @@
       "name": "Drake London",
       "position_id": 3,
       "team_id": 1,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -117199,7 +117375,7 @@
       "name": "Kedon Slovis",
       "position_id": 1,
       "team_id": 22,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         9,
         10,
@@ -121240,7 +121416,7 @@
       "name": "Michael Mayer",
       "position_id": 4,
       "team_id": 13,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -127925,7 +128101,7 @@
       "name": "Bijan Robinson",
       "position_id": 2,
       "team_id": 1,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -133024,7 +133200,7 @@
       "name": "Will Shipley",
       "position_id": 2,
       "team_id": 21,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -136896,7 +137072,7 @@
       "name": "J.J. McCarthy",
       "position_id": 1,
       "team_id": 19,
-      "latest_injury_status": "QUESTIONABLE",
+      "latest_injury_status": "OUT",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -139006,7 +139182,7 @@
       "name": "Treylon Burks",
       "position_id": 3,
       "team_id": 28,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -146742,7 +146918,7 @@
       "name": "Thomas Fidone II",
       "position_id": 4,
       "team_id": 19,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "ACTIVE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -153073,7 +153249,7 @@
       "name": "Xavier Worthy",
       "position_id": 3,
       "team_id": 12,
-      "latest_injury_status": "ACTIVE",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -157645,7 +157821,7 @@
       "name": "Travis Hunter",
       "position_id": 3,
       "team_id": 30,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -161165,7 +161341,7 @@
       "name": "Tre' Harris",
       "position_id": 3,
       "team_id": 24,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -162044,7 +162220,7 @@
       "name": "Keleki Latu",
       "position_id": 4,
       "team_id": 2,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -165911,7 +166087,7 @@
       "name": "Marlin Klein",
       "position_id": 4,
       "team_id": 34,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -168197,7 +168373,7 @@
       "name": "Barion Brown",
       "position_id": 3,
       "team_id": 18,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "DOUBTFUL",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -171188,7 +171364,7 @@
       "name": "Darius Cooper",
       "position_id": 3,
       "team_id": 21,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -176113,7 +176289,7 @@
       "name": "Carnell Tate",
       "position_id": 3,
       "team_id": 10,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -180685,7 +180861,7 @@
       "name": "LeQuint Allen Jr.",
       "position_id": 2,
       "team_id": 30,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "QUESTIONABLE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -183149,7 +183325,7 @@
       "name": "Dominic Zvada",
       "position_id": 5,
       "team_id": 19,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "ACTIVE",
       "weeks_with_scoring_records": [
         1,
         2,
@@ -185788,7 +185964,7 @@
       "name": "Isaac TeSlaa",
       "position_id": 3,
       "team_id": 8,
-      "latest_injury_status": "OUT",
+      "latest_injury_status": "ACTIVE",
       "weeks_with_scoring_records": [
         1,
         2,
