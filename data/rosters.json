@@ -461,12 +461,12 @@
           "acquisition_type": "ADD"
         },
         {
-          "player_id": 4361409,
-          "name": "Jahan Dotson",
-          "position_id": 3,
+          "player_id": 4360967,
+          "name": "Brevyn Spann-Ford",
+          "position_id": 4,
           "lineup_slot_id": 20,
           "injury_status": "ACTIVE",
-          "pro_team_id": 1,
+          "pro_team_id": 6,
           "acquisition_type": "ADD"
         }
       ]
@@ -624,7 +624,7 @@
           "name": "Michael Mayer",
           "position_id": 4,
           "lineup_slot_id": 20,
-          "injury_status": "QUESTIONABLE",
+          "injury_status": "INJURY_RESERVE",
           "pro_team_id": 13,
           "acquisition_type": "ADD"
         }
@@ -683,7 +683,7 @@
           "player_id": 16737,
           "name": "Mike Evans",
           "position_id": 3,
-          "lineup_slot_id": 20,
+          "lineup_slot_id": 23,
           "injury_status": "QUESTIONABLE",
           "pro_team_id": 25,
           "acquisition_type": "DRAFT"
@@ -701,7 +701,7 @@
           "player_id": 4688813,
           "name": "Josh Downs",
           "position_id": 3,
-          "lineup_slot_id": 23,
+          "lineup_slot_id": 20,
           "injury_status": "ACTIVE",
           "pro_team_id": 12,
           "acquisition_type": "DRAFT"
@@ -1028,19 +1028,10 @@
           "player_id": 4696981,
           "name": "Cam Skattebo",
           "position_id": 2,
-          "lineup_slot_id": 23,
+          "lineup_slot_id": 20,
           "injury_status": "ACTIVE",
           "pro_team_id": 19,
           "acquisition_type": "TRADE"
-        },
-        {
-          "player_id": 4608686,
-          "name": "Kyle Monangai",
-          "position_id": 2,
-          "lineup_slot_id": 20,
-          "injury_status": "DOUBTFUL",
-          "pro_team_id": 3,
-          "acquisition_type": "ADD"
         },
         {
           "player_id": 4036133,
@@ -1064,18 +1055,9 @@
           "player_id": 4430871,
           "name": "Sean Tucker",
           "position_id": 2,
-          "lineup_slot_id": 20,
+          "lineup_slot_id": 23,
           "injury_status": "ACTIVE",
           "pro_team_id": 27,
-          "acquisition_type": "ADD"
-        },
-        {
-          "player_id": 4433959,
-          "name": "Ben Yurosek",
-          "position_id": 4,
-          "lineup_slot_id": 20,
-          "injury_status": "ACTIVE",
-          "pro_team_id": 16,
           "acquisition_type": "ADD"
         },
         {
@@ -1094,6 +1076,24 @@
           "lineup_slot_id": 20,
           "injury_status": "ACTIVE",
           "pro_team_id": 10,
+          "acquisition_type": "ADD"
+        },
+        {
+          "player_id": 4431487,
+          "name": "Savion Williams",
+          "position_id": 3,
+          "lineup_slot_id": 20,
+          "injury_status": "ACTIVE",
+          "pro_team_id": 9,
+          "acquisition_type": "ADD"
+        },
+        {
+          "player_id": -16014,
+          "name": "Rams D/ST",
+          "position_id": 16,
+          "lineup_slot_id": 20,
+          "injury_status": null,
+          "pro_team_id": 14,
           "acquisition_type": "ADD"
         }
       ]
@@ -1920,7 +1920,7 @@
           "name": "Stefon Diggs",
           "position_id": 3,
           "lineup_slot_id": 4,
-          "injury_status": "ACTIVE",
+          "injury_status": "QUESTIONABLE",
           "pro_team_id": 28,
           "acquisition_type": "DRAFT"
         },
@@ -2132,7 +2132,7 @@
           "player_id": 4710855,
           "name": "Konata Mumpfield",
           "position_id": 3,
-          "lineup_slot_id": 20,
+          "lineup_slot_id": 4,
           "injury_status": "ACTIVE",
           "pro_team_id": 14,
           "acquisition_type": "ADD"
@@ -2150,7 +2150,7 @@
           "player_id": 4372016,
           "name": "Jaylen Waddle",
           "position_id": 3,
-          "lineup_slot_id": 4,
+          "lineup_slot_id": 20,
           "injury_status": "ACTIVE",
           "pro_team_id": 7,
           "acquisition_type": "ADD"

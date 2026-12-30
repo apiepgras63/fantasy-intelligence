@@ -1,6 +1,6 @@
 {
   "season": "2026",
-  "updated_at_utc": "2026-12-29T21:33:10.240315+00:00",
+  "updated_at_utc": "2026-12-30T09:53:27.523203+00:00",
   "total_players": 1073,
   "total_stored_stat_entries": 14924,
   "valid_weekly_scoring_entries": 10811,
@@ -332,6 +332,11 @@
     {
       "player_id": 3122976,
       "name": "Jeff Wilson Jr.",
+      "team_id": "0"
+    },
+    {
+      "player_id": 3123052,
+      "name": "Michael Badgley",
       "team_id": "0"
     },
     {
@@ -1100,6 +1105,11 @@
       "team_id": "0"
     },
     {
+      "player_id": 4372019,
+      "name": "Jerome Ford",
+      "team_id": "0"
+    },
+    {
       "player_id": 4372063,
       "name": "Ronnie Bell",
       "team_id": "0"
@@ -1540,11 +1550,6 @@
       "team_id": "0"
     },
     {
-      "player_id": 4912052,
-      "name": "Justin Joly",
-      "team_id": "0"
-    },
-    {
       "player_id": 5092436,
       "name": "Jude McAtamney",
       "team_id": "0"
@@ -1577,10 +1582,10 @@
     "duplicate_player_week_count": 0,
     "scores_on_scheduled_byes_count": 0,
     "nonfinal_game_score_count": 0,
-    "unknown_team_id_count": 311,
+    "unknown_team_id_count": 312,
     "other_stat_entry_count": 4113,
-    "original_bye_flags_before_correction": 296,
-    "scoring_team_conflicts_needing_review": 18
+    "original_bye_flags_before_correction": 291,
+    "scoring_team_conflicts_needing_review": 19
   },
   "limitations": [
     "Current player team IDs may not match historical teams.",
@@ -1971,6 +1976,20 @@
       "name": "Malik Turner",
       "team_id": "0",
       "week": 7,
+      "points": 0.0
+    },
+    {
+      "player_id": 3123052,
+      "name": "Michael Badgley",
+      "team_id": "0",
+      "week": 15,
+      "points": 7.0
+    },
+    {
+      "player_id": 3123052,
+      "name": "Michael Badgley",
+      "team_id": "0",
+      "week": 16,
       "points": 0.0
     },
     {
@@ -2856,6 +2875,55 @@
       "points": 0.0
     },
     {
+      "player_id": 4372019,
+      "name": "Jerome Ford",
+      "team_id": "0",
+      "week": 9,
+      "points": 0.0
+    },
+    {
+      "player_id": 4372019,
+      "name": "Jerome Ford",
+      "team_id": "0",
+      "week": 10,
+      "points": 0.0
+    },
+    {
+      "player_id": 4372019,
+      "name": "Jerome Ford",
+      "team_id": "0",
+      "week": 11,
+      "points": 0.0
+    },
+    {
+      "player_id": 4372019,
+      "name": "Jerome Ford",
+      "team_id": "0",
+      "week": 12,
+      "points": 0.0
+    },
+    {
+      "player_id": 4372019,
+      "name": "Jerome Ford",
+      "team_id": "0",
+      "week": 13,
+      "points": 0.9
+    },
+    {
+      "player_id": 4372019,
+      "name": "Jerome Ford",
+      "team_id": "0",
+      "week": 15,
+      "points": 0.0
+    },
+    {
+      "player_id": 4372019,
+      "name": "Jerome Ford",
+      "team_id": "0",
+      "week": 16,
+      "points": 0.0
+    },
+    {
       "player_id": 4372716,
       "name": "Nikko Remigio",
       "team_id": "34",
@@ -3502,106 +3570,8 @@
     {
       "player_id": 4912052,
       "name": "Justin Joly",
-      "team_id": "0",
-      "week": 1,
-      "points": 0.0
-    },
-    {
-      "player_id": 4912052,
-      "name": "Justin Joly",
-      "team_id": "0",
-      "week": 2,
-      "points": 0.0
-    },
-    {
-      "player_id": 4912052,
-      "name": "Justin Joly",
-      "team_id": "0",
-      "week": 3,
-      "points": 0.0
-    },
-    {
-      "player_id": 4912052,
-      "name": "Justin Joly",
-      "team_id": "0",
-      "week": 4,
-      "points": 0.0
-    },
-    {
-      "player_id": 4912052,
-      "name": "Justin Joly",
-      "team_id": "0",
-      "week": 5,
-      "points": 0.0
-    },
-    {
-      "player_id": 4912052,
-      "name": "Justin Joly",
-      "team_id": "0",
-      "week": 7,
-      "points": 0.0
-    },
-    {
-      "player_id": 4912052,
-      "name": "Justin Joly",
-      "team_id": "0",
-      "week": 8,
-      "points": 0.0
-    },
-    {
-      "player_id": 4912052,
-      "name": "Justin Joly",
-      "team_id": "0",
+      "team_id": "10",
       "week": 9,
-      "points": 0.0
-    },
-    {
-      "player_id": 4912052,
-      "name": "Justin Joly",
-      "team_id": "0",
-      "week": 10,
-      "points": 0.0
-    },
-    {
-      "player_id": 4912052,
-      "name": "Justin Joly",
-      "team_id": "0",
-      "week": 11,
-      "points": 0.0
-    },
-    {
-      "player_id": 4912052,
-      "name": "Justin Joly",
-      "team_id": "0",
-      "week": 12,
-      "points": 0.0
-    },
-    {
-      "player_id": 4912052,
-      "name": "Justin Joly",
-      "team_id": "0",
-      "week": 13,
-      "points": 0.0
-    },
-    {
-      "player_id": 4912052,
-      "name": "Justin Joly",
-      "team_id": "0",
-      "week": 14,
-      "points": 0.0
-    },
-    {
-      "player_id": 4912052,
-      "name": "Justin Joly",
-      "team_id": "0",
-      "week": 15,
-      "points": 0.0
-    },
-    {
-      "player_id": 4912052,
-      "name": "Justin Joly",
-      "team_id": "0",
-      "week": 16,
       "points": 0.0
     },
     {
@@ -3663,11 +3633,11 @@
   ],
   "bye_classification_correction": {
     "season": "2026",
-    "updated_at_utc": "2026-12-29T21:33:10.240315+00:00",
+    "updated_at_utc": "2026-12-30T09:53:27.523203+00:00",
     "method": "Confirmed team byes are assigned only to D/ST entries with verified NFL team IDs. Individual player byes remain unverified without historical team assignments.",
-    "unknown_team_weeks": 4976,
-    "historical_team_unverified_weeks": 11680,
+    "unknown_team_weeks": 4992,
+    "historical_team_unverified_weeks": 11664,
     "confirmed_dst_byes": 32,
-    "scoring_team_conflicts": 18
+    "scoring_team_conflicts": 19
   }
 }
