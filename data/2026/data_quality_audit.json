@@ -1,6 +1,6 @@
 {
   "season": "2026",
-  "updated_at_utc": "2026-12-30T20:53:38.050478+00:00",
+  "updated_at_utc": "2026-12-31T09:51:22.195726+00:00",
   "total_players": 1073,
   "total_stored_stat_entries": 14924,
   "valid_weekly_scoring_entries": 10811,
@@ -602,6 +602,11 @@
     {
       "player_id": 4035170,
       "name": "Marquez Callaway",
+      "team_id": "0"
+    },
+    {
+      "player_id": 4035198,
+      "name": "Brandon Johnson",
       "team_id": "0"
     },
     {
@@ -1475,6 +1480,11 @@
       "team_id": "0"
     },
     {
+      "player_id": 4690070,
+      "name": "Mitchell Tinsley",
+      "team_id": "0"
+    },
+    {
       "player_id": 4690143,
       "name": "LaJohntay Wester",
       "team_id": "0"
@@ -1582,9 +1592,9 @@
     "duplicate_player_week_count": 0,
     "scores_on_scheduled_byes_count": 0,
     "nonfinal_game_score_count": 0,
-    "unknown_team_id_count": 312,
+    "unknown_team_id_count": 314,
     "other_stat_entry_count": 4113,
-    "original_bye_flags_before_correction": 291,
+    "original_bye_flags_before_correction": 313,
     "scoring_team_conflicts_needing_review": 19
   },
   "limitations": [
@@ -2291,6 +2301,76 @@
       "name": "Jack Stoll",
       "team_id": "14",
       "week": 11,
+      "points": 0.0
+    },
+    {
+      "player_id": 4035198,
+      "name": "Brandon Johnson",
+      "team_id": "0",
+      "week": 6,
+      "points": 0.0
+    },
+    {
+      "player_id": 4035198,
+      "name": "Brandon Johnson",
+      "team_id": "0",
+      "week": 7,
+      "points": 0.0
+    },
+    {
+      "player_id": 4035198,
+      "name": "Brandon Johnson",
+      "team_id": "0",
+      "week": 8,
+      "points": 1.9
+    },
+    {
+      "player_id": 4035198,
+      "name": "Brandon Johnson",
+      "team_id": "0",
+      "week": 10,
+      "points": 0.0
+    },
+    {
+      "player_id": 4035198,
+      "name": "Brandon Johnson",
+      "team_id": "0",
+      "week": 11,
+      "points": 0.0
+    },
+    {
+      "player_id": 4035198,
+      "name": "Brandon Johnson",
+      "team_id": "0",
+      "week": 12,
+      "points": 0.0
+    },
+    {
+      "player_id": 4035198,
+      "name": "Brandon Johnson",
+      "team_id": "0",
+      "week": 13,
+      "points": 0.0
+    },
+    {
+      "player_id": 4035198,
+      "name": "Brandon Johnson",
+      "team_id": "0",
+      "week": 14,
+      "points": 0.0
+    },
+    {
+      "player_id": 4035198,
+      "name": "Brandon Johnson",
+      "team_id": "0",
+      "week": 15,
+      "points": 0.0
+    },
+    {
+      "player_id": 4035198,
+      "name": "Brandon Johnson",
+      "team_id": "0",
+      "week": 16,
       "points": 0.0
     },
     {
@@ -3400,6 +3480,90 @@
       "points": 0.0
     },
     {
+      "player_id": 4690070,
+      "name": "Mitchell Tinsley",
+      "team_id": "0",
+      "week": 4,
+      "points": 7.9
+    },
+    {
+      "player_id": 4690070,
+      "name": "Mitchell Tinsley",
+      "team_id": "0",
+      "week": 5,
+      "points": 0.0
+    },
+    {
+      "player_id": 4690070,
+      "name": "Mitchell Tinsley",
+      "team_id": "0",
+      "week": 7,
+      "points": 1.7
+    },
+    {
+      "player_id": 4690070,
+      "name": "Mitchell Tinsley",
+      "team_id": "0",
+      "week": 8,
+      "points": 0.0
+    },
+    {
+      "player_id": 4690070,
+      "name": "Mitchell Tinsley",
+      "team_id": "0",
+      "week": 9,
+      "points": 1.4
+    },
+    {
+      "player_id": 4690070,
+      "name": "Mitchell Tinsley",
+      "team_id": "0",
+      "week": 10,
+      "points": 0.0
+    },
+    {
+      "player_id": 4690070,
+      "name": "Mitchell Tinsley",
+      "team_id": "0",
+      "week": 11,
+      "points": 0.0
+    },
+    {
+      "player_id": 4690070,
+      "name": "Mitchell Tinsley",
+      "team_id": "0",
+      "week": 12,
+      "points": 0.0
+    },
+    {
+      "player_id": 4690070,
+      "name": "Mitchell Tinsley",
+      "team_id": "0",
+      "week": 13,
+      "points": 0.0
+    },
+    {
+      "player_id": 4690070,
+      "name": "Mitchell Tinsley",
+      "team_id": "0",
+      "week": 14,
+      "points": 0.0
+    },
+    {
+      "player_id": 4690070,
+      "name": "Mitchell Tinsley",
+      "team_id": "0",
+      "week": 15,
+      "points": 0.0
+    },
+    {
+      "player_id": 4690070,
+      "name": "Mitchell Tinsley",
+      "team_id": "0",
+      "week": 16,
+      "points": 1.4
+    },
+    {
       "player_id": 4690143,
       "name": "LaJohntay Wester",
       "team_id": "0",
@@ -3633,10 +3797,10 @@
   ],
   "bye_classification_correction": {
     "season": "2026",
-    "updated_at_utc": "2026-12-30T20:53:38.050478+00:00",
+    "updated_at_utc": "2026-12-31T09:51:22.195726+00:00",
     "method": "Confirmed team byes are assigned only to D/ST entries with verified NFL team IDs. Individual player byes remain unverified without historical team assignments.",
-    "unknown_team_weeks": 4992,
-    "historical_team_unverified_weeks": 11664,
+    "unknown_team_weeks": 5024,
+    "historical_team_unverified_weeks": 11632,
     "confirmed_dst_byes": 32,
     "scoring_team_conflicts": 19
   }
