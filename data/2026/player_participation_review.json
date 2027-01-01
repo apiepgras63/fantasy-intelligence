@@ -1,6 +1,6 @@
 {
   "season": "2026",
-  "updated_at_utc": "2026-12-31T21:03:02.986751+00:00",
+  "updated_at_utc": "2027-01-01T10:13:04.973983+00:00",
   "status": "requires_independent_verification",
   "note": "Missing fantasy scoring records are not proof of injury, inactivity, or a missed NFL game.",
   "players": [
@@ -10,7 +10,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -23,7 +24,21 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 3915511,
+      "name": "Joe Burrow",
+      "position": "QB",
+      "recorded_weeks": 16,
+      "missing_scoring_weeks": [
+        6
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -36,7 +51,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -49,7 +65,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        5
+        5,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -57,10 +74,10 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 3915511,
-      "name": "Joe Burrow",
-      "position": "QB",
-      "recorded_weeks": 15,
+      "player_id": 4362628,
+      "name": "Ja'Marr Chase",
+      "position": "WR",
+      "recorded_weeks": 16,
       "missing_scoring_weeks": [
         6
       ],
@@ -75,7 +92,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -88,7 +106,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -101,7 +120,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -114,7 +134,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -127,20 +148,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4362628,
-      "name": "Ja'Marr Chase",
-      "position": "WR",
-      "recorded_weeks": 15,
-      "missing_scoring_weeks": [
-        6
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -153,7 +162,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        5
+        5,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -166,7 +176,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -179,7 +190,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -192,7 +204,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -205,7 +218,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        5
+        5,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -218,7 +232,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -231,7 +246,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -244,7 +260,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -256,7 +273,9 @@
       "name": "Kirk Cousins",
       "position": "QB",
       "recorded_weeks": 16,
-      "missing_scoring_weeks": [],
+      "missing_scoring_weeks": [
+        17
+      ],
       "scoring_team_conflicts": [
         6
       ],
@@ -270,7 +289,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        5
+        5,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -283,7 +303,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        5
+        5,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -296,7 +317,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -309,7 +331,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -322,7 +345,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -335,7 +359,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -348,7 +373,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -361,7 +387,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        9
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -374,7 +401,21 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        9
+        9,
+        17
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4429615,
+      "name": "Zay Flowers",
+      "position": "WR",
+      "recorded_weeks": 16,
+      "missing_scoring_weeks": [
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -387,111 +428,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4259545,
-      "name": "D'Andre Swift",
-      "position": "RB",
-      "recorded_weeks": 15,
-      "missing_scoring_weeks": [
-        10
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4361307,
-      "name": "Trey McBride",
-      "position": "TE",
-      "recorded_weeks": 15,
-      "missing_scoring_weeks": [
-        14
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4360310,
-      "name": "Trevor Lawrence",
-      "position": "QB",
-      "recorded_weeks": 15,
-      "missing_scoring_weeks": [
-        7
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4426354,
-      "name": "George Pickens",
-      "position": "WR",
-      "recorded_weeks": 15,
-      "missing_scoring_weeks": [
-        14
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4361050,
-      "name": "Isaiah Likely",
-      "position": "TE",
-      "recorded_weeks": 15,
-      "missing_scoring_weeks": [
-        8
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4262921,
-      "name": "Justin Jefferson",
-      "position": "WR",
-      "recorded_weeks": 15,
-      "missing_scoring_weeks": [
-        6
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4431611,
-      "name": "Caleb Williams",
-      "position": "QB",
-      "recorded_weeks": 15,
-      "missing_scoring_weeks": [
-        10
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4426338,
-      "name": "Bo Nix",
-      "position": "QB",
-      "recorded_weeks": 15,
-      "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -502,46 +440,7 @@
       "player_id": 4239993,
       "name": "Tee Higgins",
       "position": "WR",
-      "recorded_weeks": 15,
-      "missing_scoring_weeks": [
-        6
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4429615,
-      "name": "Zay Flowers",
-      "position": "WR",
-      "recorded_weeks": 15,
-      "missing_scoring_weeks": [
-        13
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4595348,
-      "name": "Malik Nabers",
-      "position": "WR",
-      "recorded_weeks": 15,
-      "missing_scoring_weeks": [
-        8
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4426388,
-      "name": "Jameson Williams",
-      "position": "WR",
-      "recorded_weeks": 15,
+      "recorded_weeks": 16,
       "missing_scoring_weeks": [
         6
       ],
@@ -554,9 +453,149 @@
       "player_id": 3043078,
       "name": "Derrick Henry",
       "position": "RB",
-      "recorded_weeks": 15,
+      "recorded_weeks": 16,
       "missing_scoring_weeks": [
         13
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4259545,
+      "name": "D'Andre Swift",
+      "position": "RB",
+      "recorded_weeks": 15,
+      "missing_scoring_weeks": [
+        10,
+        17
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4361307,
+      "name": "Trey McBride",
+      "position": "TE",
+      "recorded_weeks": 15,
+      "missing_scoring_weeks": [
+        14,
+        17
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4360310,
+      "name": "Trevor Lawrence",
+      "position": "QB",
+      "recorded_weeks": 15,
+      "missing_scoring_weeks": [
+        7,
+        17
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4426354,
+      "name": "George Pickens",
+      "position": "WR",
+      "recorded_weeks": 15,
+      "missing_scoring_weeks": [
+        14,
+        17
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4361050,
+      "name": "Isaiah Likely",
+      "position": "TE",
+      "recorded_weeks": 15,
+      "missing_scoring_weeks": [
+        8,
+        17
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4262921,
+      "name": "Justin Jefferson",
+      "position": "WR",
+      "recorded_weeks": 15,
+      "missing_scoring_weeks": [
+        6,
+        17
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4431611,
+      "name": "Caleb Williams",
+      "position": "QB",
+      "recorded_weeks": 15,
+      "missing_scoring_weeks": [
+        10,
+        17
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4426338,
+      "name": "Bo Nix",
+      "position": "QB",
+      "recorded_weeks": 15,
+      "missing_scoring_weeks": [
+        10,
+        17
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4595348,
+      "name": "Malik Nabers",
+      "position": "WR",
+      "recorded_weeks": 15,
+      "missing_scoring_weeks": [
+        8,
+        17
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4426388,
+      "name": "Jameson Williams",
+      "position": "WR",
+      "recorded_weeks": 15,
+      "missing_scoring_weeks": [
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -569,7 +608,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -582,7 +622,22 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 2578570,
+      "name": "Jacoby Brissett",
+      "position": "QB",
+      "recorded_weeks": 15,
+      "missing_scoring_weeks": [
+        9,
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -595,7 +650,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -608,7 +664,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -621,7 +678,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -634,7 +692,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -647,7 +706,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -660,7 +720,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -673,7 +734,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -686,7 +748,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -699,7 +762,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -712,7 +776,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -725,7 +790,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -738,7 +804,21 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4362238,
+      "name": "Chase Brown",
+      "position": "RB",
+      "recorded_weeks": 16,
+      "missing_scoring_weeks": [
+        6
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -751,7 +831,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        5
+        5,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -764,21 +845,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        9
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 2578570,
-      "name": "Jacoby Brissett",
-      "position": "QB",
-      "recorded_weeks": 14,
-      "missing_scoring_weeks": [
         9,
-        13
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -791,7 +859,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -804,20 +873,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4362238,
-      "name": "Chase Brown",
-      "position": "RB",
-      "recorded_weeks": 15,
-      "missing_scoring_weeks": [
-        6
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -830,7 +887,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -843,7 +901,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -856,7 +915,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -869,7 +929,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -882,7 +943,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -895,7 +957,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -908,7 +971,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        9
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -921,7 +985,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -934,7 +999,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -947,7 +1013,8 @@
       "position": "K",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -960,7 +1027,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -973,7 +1041,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -986,7 +1055,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -999,7 +1069,21 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4360234,
+      "name": "Evan McPherson",
+      "position": "K",
+      "recorded_weeks": 16,
+      "missing_scoring_weeks": [
+        6
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1012,7 +1096,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        5
+        5,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1025,7 +1110,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1038,7 +1124,21 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4038441,
+      "name": "Justice Hill",
+      "position": "RB",
+      "recorded_weeks": 16,
+      "missing_scoring_weeks": [
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1051,7 +1151,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1064,7 +1165,8 @@
       "position": "K",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1077,7 +1179,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1090,7 +1193,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1103,7 +1207,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1116,7 +1221,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        5
+        5,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1129,7 +1235,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1142,7 +1249,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1155,7 +1263,8 @@
       "position": "D/ST",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1168,7 +1277,8 @@
       "position": "K",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1181,7 +1291,8 @@
       "position": "K",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1194,7 +1305,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        9
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1207,7 +1319,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1220,7 +1333,8 @@
       "position": "K",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1232,7 +1346,9 @@
       "name": "Keenan Allen",
       "position": "WR",
       "recorded_weeks": 16,
-      "missing_scoring_weeks": [],
+      "missing_scoring_weeks": [
+        17
+      ],
       "scoring_team_conflicts": [
         8
       ],
@@ -1246,7 +1362,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1264,20 +1381,8 @@
         13,
         14,
         15,
-        16
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4360234,
-      "name": "Evan McPherson",
-      "position": "K",
-      "recorded_weeks": 15,
-      "missing_scoring_weeks": [
-        6
+        16,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1290,20 +1395,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4038441,
-      "name": "Justice Hill",
-      "position": "RB",
-      "recorded_weeks": 15,
-      "missing_scoring_weeks": [
-        13
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1316,7 +1409,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1329,7 +1423,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1342,7 +1437,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1355,7 +1451,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1368,7 +1465,8 @@
       "position": "K",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1381,7 +1479,8 @@
       "position": "K",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1394,7 +1493,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1407,7 +1507,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1420,7 +1521,8 @@
       "position": "K",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1433,7 +1535,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1446,7 +1549,8 @@
       "position": "D/ST",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1459,7 +1563,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1472,7 +1577,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1485,7 +1591,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1498,7 +1605,8 @@
       "position": "K",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1511,7 +1619,8 @@
       "position": "K",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1524,7 +1633,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1537,7 +1647,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1550,7 +1661,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        9
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1563,7 +1675,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        5
+        5,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1576,7 +1689,8 @@
       "position": "D/ST",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        9
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1588,7 +1702,9 @@
       "name": "Josh Downs",
       "position": "WR",
       "recorded_weeks": 16,
-      "missing_scoring_weeks": [],
+      "missing_scoring_weeks": [
+        17
+      ],
       "scoring_team_conflicts": [
         5
       ],
@@ -1602,7 +1718,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1615,7 +1732,21 @@
       "position": "K",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        14
+        14,
+        17
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 3116389,
+      "name": "Samaje Perine",
+      "position": "RB",
+      "recorded_weeks": 16,
+      "missing_scoring_weeks": [
+        6
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1628,7 +1759,8 @@
       "position": "K",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1641,7 +1773,8 @@
       "position": "K",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1654,7 +1787,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1667,7 +1801,8 @@
       "position": "D/ST",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1680,7 +1815,8 @@
       "position": "K",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1693,7 +1829,8 @@
       "position": "K",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1706,7 +1843,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1719,7 +1857,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1732,7 +1871,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1745,7 +1885,8 @@
       "position": "D/ST",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1758,7 +1899,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1771,7 +1913,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1784,20 +1927,8 @@
       "position": "K",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 3116389,
-      "name": "Samaje Perine",
-      "position": "RB",
-      "recorded_weeks": 15,
-      "missing_scoring_weeks": [
-        6
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1810,7 +1941,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1823,7 +1955,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1836,7 +1969,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1849,7 +1983,8 @@
       "position": "K",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        9
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1862,7 +1997,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1875,7 +2011,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1888,7 +2025,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1901,7 +2039,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        5
+        5,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1914,7 +2053,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1927,7 +2067,8 @@
       "position": "K",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        9
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1940,7 +2081,8 @@
       "position": "K",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        5
+        5,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1953,7 +2095,21 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 3116164,
+      "name": "Mike Gesicki",
+      "position": "TE",
+      "recorded_weeks": 16,
+      "missing_scoring_weeks": [
+        6
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1966,7 +2122,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1979,7 +2136,8 @@
       "position": "K",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -1992,7 +2150,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2005,7 +2164,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2018,7 +2178,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2031,20 +2192,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        9
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 3116164,
-      "name": "Mike Gesicki",
-      "position": "TE",
-      "recorded_weeks": 15,
-      "missing_scoring_weeks": [
-        6
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2057,7 +2206,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2070,7 +2220,8 @@
       "position": "K",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2083,7 +2234,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2096,7 +2248,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        9
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2109,7 +2262,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2122,7 +2276,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2135,7 +2290,8 @@
       "position": "D/ST",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        5
+        5,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2148,7 +2304,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2161,7 +2318,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2174,7 +2332,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2187,7 +2346,8 @@
       "position": "K",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2200,7 +2360,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2213,7 +2374,8 @@
       "position": "K",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2226,7 +2388,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2239,7 +2402,8 @@
       "position": "D/ST",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2252,7 +2416,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2265,7 +2430,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2278,7 +2444,8 @@
       "position": "D/ST",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2291,7 +2458,8 @@
       "position": "K",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2304,7 +2472,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2317,7 +2486,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2330,7 +2500,8 @@
       "position": "D/ST",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2343,7 +2514,21 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        5
+        5,
+        17
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4697745,
+      "name": "Tyler Loop",
+      "position": "K",
+      "recorded_weeks": 16,
+      "missing_scoring_weeks": [
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2356,7 +2541,21 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 3116365,
+      "name": "Mark Andrews",
+      "position": "TE",
+      "recorded_weeks": 16,
+      "missing_scoring_weeks": [
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2369,7 +2568,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2382,7 +2582,8 @@
       "position": "D/ST",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2395,7 +2596,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2408,7 +2610,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2421,7 +2624,8 @@
       "position": "D/ST",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2434,7 +2638,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2447,7 +2652,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2460,20 +2666,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 3116365,
-      "name": "Mark Andrews",
-      "position": "TE",
-      "recorded_weeks": 15,
-      "missing_scoring_weeks": [
-        13
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2486,7 +2680,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2499,7 +2694,8 @@
       "position": "D/ST",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2512,7 +2708,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        12
+        12,
+        17
       ],
       "scoring_team_conflicts": [
         11
@@ -2527,7 +2724,8 @@
       "position": "K",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2540,7 +2738,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2553,7 +2752,8 @@
       "position": "D/ST",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2566,7 +2766,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2579,7 +2780,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2592,7 +2794,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2605,7 +2808,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2618,7 +2822,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2631,7 +2836,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2644,7 +2850,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2657,7 +2864,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2670,7 +2878,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2683,7 +2892,8 @@
       "position": "D/ST",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2697,7 +2907,8 @@
       "recorded_weeks": 14,
       "missing_scoring_weeks": [
         10,
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [
         7
@@ -2712,7 +2923,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2725,7 +2937,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        5
+        5,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2740,7 +2953,8 @@
       "missing_scoring_weeks": [
         8,
         9,
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [
         6
@@ -2750,25 +2964,13 @@
       "review_priority": "high"
     },
     {
-      "player_id": 4697745,
-      "name": "Tyler Loop",
-      "position": "K",
-      "recorded_weeks": 15,
-      "missing_scoring_weeks": [
-        13
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
       "player_id": 5081397,
       "name": "Dylan Sampson",
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2781,7 +2983,8 @@
       "position": "D/ST",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2794,7 +2997,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2807,7 +3011,8 @@
       "position": "D/ST",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2820,7 +3025,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2833,7 +3039,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2846,7 +3053,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2859,7 +3067,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2872,7 +3081,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2885,7 +3095,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2898,20 +3109,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": -16033,
-      "name": "Ravens D/ST",
-      "position": "D/ST",
-      "recorded_weeks": 15,
-      "missing_scoring_weeks": [
-        13
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2924,7 +3123,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        9
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2942,7 +3142,8 @@
         3,
         4,
         5,
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2955,7 +3156,8 @@
       "position": "D/ST",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2966,7 +3168,7 @@
       "player_id": -16004,
       "name": "Bengals D/ST",
       "position": "D/ST",
-      "recorded_weeks": 15,
+      "recorded_weeks": 16,
       "missing_scoring_weeks": [
         6
       ],
@@ -2981,7 +3183,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        9
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -2994,7 +3197,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3009,7 +3213,8 @@
       "missing_scoring_weeks": [
         3,
         4,
-        5
+        5,
+        17
       ],
       "scoring_team_conflicts": [
         8
@@ -3024,7 +3229,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3037,7 +3243,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3050,7 +3257,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3063,7 +3271,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3076,7 +3285,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3089,7 +3299,21 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        9
+        9,
+        17
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": -16033,
+      "name": "Ravens D/ST",
+      "position": "D/ST",
+      "recorded_weeks": 16,
+      "missing_scoring_weeks": [
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3102,7 +3326,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3115,7 +3340,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3128,7 +3354,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3141,7 +3368,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3154,7 +3382,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        9
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3165,7 +3394,7 @@
       "player_id": 3916387,
       "name": "Lamar Jackson",
       "position": "QB",
-      "recorded_weeks": 15,
+      "recorded_weeks": 16,
       "missing_scoring_weeks": [
         13
       ],
@@ -3180,7 +3409,8 @@
       "position": "K",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        5
+        5,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3193,7 +3423,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3212,7 +3443,8 @@
         4,
         5,
         6,
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3225,7 +3457,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3238,7 +3471,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3249,7 +3483,7 @@
       "player_id": 4360939,
       "name": "Rashod Bateman",
       "position": "WR",
-      "recorded_weeks": 15,
+      "recorded_weeks": 16,
       "missing_scoring_weeks": [
         13
       ],
@@ -3264,7 +3498,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3277,7 +3512,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3290,7 +3526,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3303,7 +3540,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3316,7 +3554,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3329,7 +3568,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3342,7 +3582,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3355,7 +3596,8 @@
       "position": "D/ST",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        5
+        5,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3368,7 +3610,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3381,7 +3624,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3394,7 +3638,8 @@
       "position": "D/ST",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3407,7 +3652,8 @@
       "position": "D/ST",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3420,7 +3666,8 @@
       "position": "D/ST",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3433,7 +3680,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3446,7 +3694,8 @@
       "position": "D/ST",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3459,7 +3708,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3472,7 +3722,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        9
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3485,7 +3736,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3506,7 +3758,8 @@
         6,
         7,
         8,
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3519,7 +3772,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3532,7 +3786,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3545,7 +3800,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3558,7 +3814,34 @@
       "position": "D/ST",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4384852,
+      "name": "Dohnte Meyers",
+      "position": "WR",
+      "recorded_weeks": 16,
+      "missing_scoring_weeks": [
+        6
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4870847,
+      "name": "Ja'Kobi Lane",
+      "position": "WR",
+      "recorded_weeks": 16,
+      "missing_scoring_weeks": [
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3571,7 +3854,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        5
+        5,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3585,7 +3869,8 @@
       "recorded_weeks": 14,
       "missing_scoring_weeks": [
         7,
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3598,7 +3883,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        5
+        5,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3618,20 +3904,8 @@
         5,
         6,
         7,
-        8
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4384852,
-      "name": "Dohnte Meyers",
-      "position": "WR",
-      "recorded_weeks": 15,
-      "missing_scoring_weeks": [
-        6
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3644,7 +3918,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3657,7 +3932,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3673,7 +3949,8 @@
         1,
         2,
         3,
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3686,7 +3963,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3699,7 +3977,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3712,7 +3991,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3725,7 +4005,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3738,7 +4019,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3751,20 +4033,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        5
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4870847,
-      "name": "Ja'Kobi Lane",
-      "position": "WR",
-      "recorded_weeks": 15,
-      "missing_scoring_weeks": [
-        13
+        5,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3777,7 +4047,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3790,7 +4061,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3803,7 +4075,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3821,7 +4094,21 @@
         8,
         9,
         13,
-        15
+        15,
+        17
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4876132,
+      "name": "Josh Cuevas",
+      "position": "TE",
+      "recorded_weeks": 16,
+      "missing_scoring_weeks": [
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3834,7 +4121,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3847,7 +4135,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3860,7 +4149,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3879,7 +4169,8 @@
         13,
         14,
         15,
-        16
+        16,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3892,7 +4183,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3905,7 +4197,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3918,20 +4211,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4876132,
-      "name": "Josh Cuevas",
-      "position": "TE",
-      "recorded_weeks": 15,
-      "missing_scoring_weeks": [
-        13
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3944,7 +4225,8 @@
       "position": "D/ST",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3957,7 +4239,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3970,7 +4253,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3983,7 +4267,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -3996,7 +4281,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4007,7 +4293,7 @@
       "player_id": 4035671,
       "name": "Tyler Huntley",
       "position": "QB",
-      "recorded_weeks": 15,
+      "recorded_weeks": 16,
       "missing_scoring_weeks": [
         13
       ],
@@ -4022,7 +4308,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4035,7 +4322,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4048,7 +4336,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4061,7 +4350,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4074,7 +4364,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4087,7 +4378,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        9
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4100,7 +4392,8 @@
       "position": "D/ST",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4113,7 +4406,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        5
+        5,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4126,7 +4420,21 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        14
+        14,
+        17
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4432260,
+      "name": "Matt Hibner",
+      "position": "TE",
+      "recorded_weeks": 16,
+      "missing_scoring_weeks": [
+        13
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4139,7 +4447,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4152,7 +4461,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4165,7 +4475,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        9
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4178,7 +4489,8 @@
       "position": "D/ST",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4193,7 +4505,8 @@
       "missing_scoring_weeks": [
         5,
         6,
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4206,7 +4519,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4218,7 +4532,9 @@
       "name": "Cody White",
       "position": "WR",
       "recorded_weeks": 16,
-      "missing_scoring_weeks": [],
+      "missing_scoring_weeks": [
+        17
+      ],
       "scoring_team_conflicts": [
         6
       ],
@@ -4232,7 +4548,8 @@
       "position": "D/ST",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4245,7 +4562,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4258,7 +4576,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4271,7 +4590,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4291,7 +4611,8 @@
         5,
         6,
         7,
-        9
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4304,7 +4625,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        9
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4318,7 +4640,8 @@
       "recorded_weeks": 14,
       "missing_scoring_weeks": [
         1,
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4331,7 +4654,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4344,7 +4668,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4357,7 +4682,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4370,7 +4696,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4383,7 +4710,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4396,7 +4724,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4409,7 +4738,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4422,7 +4752,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4435,7 +4766,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        5
+        5,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4448,7 +4780,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4461,7 +4794,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4474,7 +4808,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4482,12 +4817,12 @@
       "review_priority": "normal"
     },
     {
-      "player_id": 4432260,
-      "name": "Matt Hibner",
+      "player_id": 3127310,
+      "name": "Drew Sample",
       "position": "TE",
-      "recorded_weeks": 15,
+      "recorded_weeks": 16,
       "missing_scoring_weeks": [
-        13
+        6
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4500,7 +4835,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4513,20 +4849,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 3127310,
-      "name": "Drew Sample",
-      "position": "TE",
-      "recorded_weeks": 15,
-      "missing_scoring_weeks": [
-        6
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4544,7 +4868,8 @@
         10,
         11,
         12,
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4557,7 +4882,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4570,7 +4896,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4583,7 +4910,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4596,7 +4924,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4609,7 +4938,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4622,7 +4952,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4635,7 +4966,8 @@
       "position": "D/ST",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4648,7 +4980,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4659,7 +4992,7 @@
       "player_id": 4696882,
       "name": "Devontez Walker",
       "position": "WR",
-      "recorded_weeks": 15,
+      "recorded_weeks": 16,
       "missing_scoring_weeks": [
         13
       ],
@@ -4674,7 +5007,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4687,7 +5021,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4700,7 +5035,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4713,7 +5049,8 @@
       "position": "D/ST",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        9
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4726,7 +5063,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4739,7 +5077,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4760,7 +5099,8 @@
         6,
         7,
         8,
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4773,7 +5113,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4786,7 +5127,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4799,7 +5141,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        9
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4812,7 +5155,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4827,7 +5171,8 @@
       "missing_scoring_weeks": [
         1,
         2,
-        3
+        3,
+        17
       ],
       "scoring_team_conflicts": [
         5
@@ -4842,7 +5187,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        5
+        5,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4855,7 +5201,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4868,7 +5215,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4881,7 +5229,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4894,7 +5243,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4905,7 +5255,7 @@
       "player_id": 5085189,
       "name": "Jack Endries",
       "position": "TE",
-      "recorded_weeks": 15,
+      "recorded_weeks": 16,
       "missing_scoring_weeks": [
         6
       ],
@@ -4920,7 +5270,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4933,7 +5284,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4946,7 +5298,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4959,7 +5312,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4972,7 +5326,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4985,7 +5340,21 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4368003,
+      "name": "Andrei Iosivas",
+      "position": "WR",
+      "recorded_weeks": 16,
+      "missing_scoring_weeks": [
+        6
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -4998,7 +5367,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        9
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5019,7 +5389,8 @@
         6,
         7,
         8,
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5032,7 +5403,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5045,7 +5417,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5058,7 +5431,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5075,7 +5449,8 @@
         2,
         3,
         4,
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5087,6 +5462,20 @@
       "name": "Kaytron Allen",
       "position": "RB",
       "recorded_weeks": 15,
+      "missing_scoring_weeks": [
+        6,
+        17
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 5092508,
+      "name": "Colbie Young",
+      "position": "WR",
+      "recorded_weeks": 16,
       "missing_scoring_weeks": [
         6
       ],
@@ -5111,7 +5500,8 @@
         13,
         14,
         15,
-        16
+        16,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5124,7 +5514,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5146,7 +5537,8 @@
         7,
         8,
         9,
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5159,7 +5551,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5172,7 +5565,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5185,7 +5579,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5204,7 +5599,8 @@
         7,
         8,
         9,
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5217,7 +5613,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5230,7 +5627,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5243,7 +5641,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5256,7 +5655,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        9
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5270,7 +5670,8 @@
       "recorded_weeks": 14,
       "missing_scoring_weeks": [
         1,
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5294,7 +5695,8 @@
         13,
         14,
         15,
-        16
+        16,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5307,7 +5709,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5320,7 +5723,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5333,7 +5737,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5355,7 +5760,8 @@
         7,
         8,
         9,
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5368,20 +5774,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 5092508,
-      "name": "Colbie Young",
-      "position": "WR",
-      "recorded_weeks": 15,
-      "missing_scoring_weeks": [
-        6
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5400,7 +5794,8 @@
         4,
         5,
         6,
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5413,7 +5808,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5426,7 +5822,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5439,7 +5836,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5452,7 +5850,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5465,7 +5864,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        5
+        5,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5487,7 +5887,8 @@
         13,
         14,
         15,
-        16
+        16,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5504,7 +5905,8 @@
         2,
         3,
         4,
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5517,20 +5919,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        5
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4368003,
-      "name": "Andrei Iosivas",
-      "position": "WR",
-      "recorded_weeks": 15,
-      "missing_scoring_weeks": [
-        6
+        5,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5543,7 +5933,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5556,7 +5947,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5569,7 +5961,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5587,7 +5980,8 @@
         3,
         4,
         5,
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5600,7 +5994,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5613,7 +6008,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5626,7 +6022,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5639,7 +6036,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5652,7 +6050,8 @@
       "position": "D/ST",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5665,7 +6064,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5678,7 +6078,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5691,7 +6092,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5706,7 +6108,8 @@
       "missing_scoring_weeks": [
         1,
         2,
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5729,7 +6132,8 @@
         13,
         14,
         15,
-        16
+        16,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5743,7 +6147,8 @@
       "recorded_weeks": 14,
       "missing_scoring_weeks": [
         5,
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5756,7 +6161,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5769,7 +6175,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5782,7 +6189,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5798,7 +6206,8 @@
         1,
         11,
         12,
-        15
+        15,
+        17
       ],
       "scoring_team_conflicts": [
         7
@@ -5816,7 +6225,8 @@
         6,
         14,
         15,
-        16
+        16,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5831,7 +6241,8 @@
       "missing_scoring_weeks": [
         6,
         7,
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5844,7 +6255,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5857,7 +6269,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5870,7 +6283,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5891,7 +6305,8 @@
         6,
         7,
         8,
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5904,7 +6319,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5917,7 +6333,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5934,7 +6351,8 @@
         2,
         3,
         4,
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5951,7 +6369,8 @@
         2,
         3,
         4,
-        5
+        5,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5965,7 +6384,8 @@
       "recorded_weeks": 14,
       "missing_scoring_weeks": [
         5,
-        12
+        12,
+        17
       ],
       "scoring_team_conflicts": [
         10
@@ -5980,7 +6400,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -5999,7 +6420,8 @@
         8,
         11,
         12,
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6012,7 +6434,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6027,7 +6450,8 @@
       "missing_scoring_weeks": [
         1,
         2,
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6040,7 +6464,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6051,7 +6476,7 @@
       "player_id": 3050481,
       "name": "Tanner Hudson",
       "position": "TE",
-      "recorded_weeks": 15,
+      "recorded_weeks": 16,
       "missing_scoring_weeks": [
         6
       ],
@@ -6066,7 +6491,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6079,7 +6505,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6092,7 +6519,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6105,7 +6533,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6118,7 +6547,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6129,7 +6559,7 @@
       "player_id": 2576581,
       "name": "Chris Moore",
       "position": "WR",
-      "recorded_weeks": 11,
+      "recorded_weeks": 12,
       "missing_scoring_weeks": [
         6,
         7,
@@ -6148,7 +6578,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6161,7 +6592,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6174,7 +6606,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6187,7 +6620,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6200,7 +6634,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6213,7 +6648,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6226,7 +6662,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6248,7 +6685,8 @@
         7,
         8,
         9,
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6261,7 +6699,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6274,7 +6713,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6287,7 +6727,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6298,7 +6739,7 @@
       "player_id": 4427834,
       "name": "Erick All Jr.",
       "position": "TE",
-      "recorded_weeks": 15,
+      "recorded_weeks": 16,
       "missing_scoring_weeks": [
         6
       ],
@@ -6313,7 +6754,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6326,7 +6768,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6346,7 +6789,8 @@
         5,
         6,
         7,
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6359,7 +6803,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        9
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6372,7 +6817,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6385,7 +6831,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6398,7 +6845,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6417,7 +6865,8 @@
         13,
         14,
         15,
-        16
+        16,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6430,7 +6879,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6446,7 +6896,8 @@
         1,
         2,
         3,
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6459,7 +6910,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6472,7 +6924,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6485,7 +6938,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6498,7 +6952,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6511,7 +6966,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6533,7 +6989,8 @@
         13,
         14,
         15,
-        16
+        16,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6546,7 +7003,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6559,7 +7017,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6572,7 +7031,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6583,9 +7043,34 @@
       "player_id": 5088338,
       "name": "Elijah Sarratt",
       "position": "WR",
-      "recorded_weeks": 15,
+      "recorded_weeks": 16,
       "missing_scoring_weeks": [
         13
+      ],
+      "scoring_team_conflicts": [],
+      "historical_injury_status": "unverified",
+      "games_played": null,
+      "review_priority": "normal"
+    },
+    {
+      "player_id": 4877203,
+      "name": "Gage Larvadain",
+      "position": "WR",
+      "recorded_weeks": 4,
+      "missing_scoring_weeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        15
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6598,7 +7083,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        5
+        5,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6613,7 +7099,8 @@
       "missing_scoring_weeks": [
         6,
         15,
-        16
+        16,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6626,7 +7113,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6639,7 +7127,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6654,7 +7143,8 @@
       "missing_scoring_weeks": [
         1,
         6,
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6665,7 +7155,7 @@
       "player_id": 4039050,
       "name": "Devin Duvernay",
       "position": "WR",
-      "recorded_weeks": 14,
+      "recorded_weeks": 15,
       "missing_scoring_weeks": [
         13,
         14
@@ -6681,7 +7171,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6694,7 +7185,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6707,7 +7199,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6720,7 +7213,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6733,7 +7227,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6746,7 +7241,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6759,7 +7255,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6772,7 +7269,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6792,7 +7290,8 @@
         5,
         6,
         7,
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6805,7 +7304,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6818,7 +7318,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        5
+        5,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6833,7 +7334,8 @@
       "missing_scoring_weeks": [
         1,
         2,
-        5
+        5,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6846,7 +7348,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6866,7 +7369,8 @@
         5,
         6,
         7,
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6879,7 +7383,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6902,7 +7407,8 @@
         13,
         14,
         15,
-        16
+        16,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6915,7 +7421,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6934,7 +7441,8 @@
         4,
         5,
         6,
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6947,7 +7455,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        5
+        5,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6969,7 +7478,8 @@
         13,
         14,
         15,
-        16
+        16,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6982,7 +7492,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -6995,7 +7506,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7006,7 +7518,7 @@
       "player_id": 4429299,
       "name": "Tahj Brooks",
       "position": "RB",
-      "recorded_weeks": 15,
+      "recorded_weeks": 16,
       "missing_scoring_weeks": [
         6
       ],
@@ -7021,7 +7533,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7034,7 +7547,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7060,7 +7574,8 @@
         11,
         12,
         13,
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7073,7 +7588,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7086,7 +7602,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7099,7 +7616,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7122,7 +7640,8 @@
         8,
         9,
         10,
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7137,7 +7656,8 @@
       "missing_scoring_weeks": [
         1,
         2,
-        9
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7154,7 +7674,8 @@
         13,
         14,
         15,
-        16
+        16,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7167,7 +7688,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        9
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7188,7 +7710,8 @@
         12,
         14,
         15,
-        16
+        16,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7201,7 +7724,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7214,7 +7738,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7227,7 +7752,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7244,7 +7770,8 @@
         2,
         3,
         4,
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7257,7 +7784,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7270,7 +7798,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7283,7 +7812,8 @@
       "position": "K",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7296,7 +7826,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        5
+        5,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7309,7 +7840,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7326,7 +7858,8 @@
         5,
         6,
         7,
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7339,7 +7872,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7354,7 +7888,8 @@
       "missing_scoring_weeks": [
         4,
         10,
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7367,7 +7902,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7387,7 +7923,8 @@
         12,
         13,
         14,
-        15
+        15,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7400,7 +7937,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7413,7 +7951,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7435,7 +7974,8 @@
         13,
         14,
         15,
-        16
+        16,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7448,7 +7988,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7464,7 +8005,8 @@
         1,
         2,
         9,
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7477,7 +8019,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7497,7 +8040,8 @@
         5,
         6,
         7,
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7520,7 +8064,8 @@
         11,
         12,
         14,
-        16
+        16,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7546,7 +8091,8 @@
         11,
         12,
         13,
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7559,7 +8105,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7572,7 +8119,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        9
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7585,7 +8133,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7598,7 +8147,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7613,7 +8163,8 @@
       "missing_scoring_weeks": [
         4,
         5,
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7626,7 +8177,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7646,7 +8198,8 @@
         5,
         6,
         7,
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7669,7 +8222,8 @@
         8,
         9,
         10,
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7690,7 +8244,8 @@
         13,
         14,
         15,
-        16
+        16,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7711,7 +8266,8 @@
         6,
         7,
         8,
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7724,7 +8280,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7737,7 +8294,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7753,7 +8311,8 @@
         1,
         2,
         3,
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7766,7 +8325,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7777,7 +8337,7 @@
       "player_id": 4429012,
       "name": "Kendall Milton",
       "position": "RB",
-      "recorded_weeks": 1,
+      "recorded_weeks": 2,
       "missing_scoring_weeks": [
         1,
         2,
@@ -7806,7 +8366,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        9
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7819,7 +8380,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7832,7 +8394,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7850,7 +8413,8 @@
         3,
         4,
         5,
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7863,7 +8427,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7876,7 +8441,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7896,7 +8462,8 @@
         5,
         6,
         7,
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7909,7 +8476,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7936,7 +8504,8 @@
         12,
         13,
         14,
-        15
+        15,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7949,7 +8518,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7975,7 +8545,8 @@
         11,
         12,
         13,
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7988,7 +8559,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -7999,7 +8571,7 @@
       "player_id": 4690013,
       "name": "Rasheen Ali",
       "position": "RB",
-      "recorded_weeks": 15,
+      "recorded_weeks": 16,
       "missing_scoring_weeks": [
         13
       ],
@@ -8014,7 +8586,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8030,7 +8603,8 @@
         1,
         2,
         3,
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8043,7 +8617,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8056,7 +8631,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8076,7 +8652,8 @@
         5,
         6,
         7,
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8094,7 +8671,8 @@
         3,
         4,
         5,
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8107,7 +8685,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8118,7 +8697,7 @@
       "player_id": 11252,
       "name": "Joe Flacco",
       "position": "QB",
-      "recorded_weeks": 15,
+      "recorded_weeks": 16,
       "missing_scoring_weeks": [
         6
       ],
@@ -8141,7 +8720,8 @@
         7,
         8,
         9,
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8159,7 +8739,8 @@
         3,
         4,
         5,
-        9
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8179,7 +8760,8 @@
         13,
         14,
         15,
-        16
+        16,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8197,7 +8779,8 @@
         3,
         4,
         5,
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8214,7 +8797,8 @@
         2,
         3,
         4,
-        5
+        5,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8234,7 +8818,8 @@
         11,
         12,
         13,
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8247,7 +8832,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8271,7 +8857,8 @@
         13,
         14,
         15,
-        16
+        16,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8284,7 +8871,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8308,7 +8896,8 @@
         9,
         10,
         11,
-        12
+        12,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8332,7 +8921,8 @@
         9,
         10,
         11,
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8345,7 +8935,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8366,7 +8957,8 @@
         6,
         7,
         8,
-        9
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8379,7 +8971,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8394,32 +8987,8 @@
       "missing_scoring_weeks": [
         11,
         15,
-        16
-      ],
-      "scoring_team_conflicts": [],
-      "historical_injury_status": "unverified",
-      "games_played": null,
-      "review_priority": "normal"
-    },
-    {
-      "player_id": 4877203,
-      "name": "Gage Larvadain",
-      "position": "WR",
-      "recorded_weeks": 3,
-      "missing_scoring_weeks": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        13,
-        15
+        16,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8438,7 +9007,8 @@
         4,
         5,
         6,
-        16
+        16,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8452,7 +9022,8 @@
       "recorded_weeks": 14,
       "missing_scoring_weeks": [
         1,
-        9
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8465,7 +9036,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8476,7 +9048,7 @@
       "player_id": 3052897,
       "name": "Durham Smythe",
       "position": "TE",
-      "recorded_weeks": 15,
+      "recorded_weeks": 16,
       "missing_scoring_weeks": [
         13
       ],
@@ -8491,7 +9063,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8504,7 +9077,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        5
+        5,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8529,7 +9103,8 @@
         12,
         13,
         14,
-        15
+        15,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8550,7 +9125,8 @@
         10,
         11,
         12,
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8563,7 +9139,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8577,7 +9154,8 @@
       "recorded_weeks": 14,
       "missing_scoring_weeks": [
         9,
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8594,7 +9172,8 @@
         2,
         3,
         4,
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8615,7 +9194,8 @@
         6,
         7,
         8,
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8636,7 +9216,8 @@
         6,
         7,
         8,
-        9
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8649,7 +9230,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8669,7 +9251,8 @@
         5,
         6,
         7,
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8682,7 +9265,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8702,7 +9286,8 @@
         12,
         13,
         14,
-        15
+        15,
+        17
       ],
       "scoring_team_conflicts": [
         10
@@ -8720,7 +9305,8 @@
         1,
         2,
         3,
-        4
+        4,
+        17
       ],
       "scoring_team_conflicts": [
         7
@@ -8735,7 +9321,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8748,7 +9335,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8765,7 +9353,8 @@
         2,
         3,
         4,
-        9
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8778,7 +9367,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8791,7 +9381,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8802,7 +9393,7 @@
       "player_id": 4700712,
       "name": "Cam Grandy",
       "position": "TE",
-      "recorded_weeks": 9,
+      "recorded_weeks": 10,
       "missing_scoring_weeks": [
         1,
         2,
@@ -8823,7 +9414,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8836,7 +9428,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8854,7 +9447,8 @@
         13,
         14,
         15,
-        16
+        16,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8867,7 +9461,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        9
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8880,7 +9475,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8893,7 +9489,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8906,7 +9503,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8932,7 +9530,8 @@
         13,
         14,
         15,
-        16
+        16,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8948,7 +9547,8 @@
         1,
         2,
         3,
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -8959,7 +9559,7 @@
       "player_id": 2576399,
       "name": "Nick Vannett",
       "position": "TE",
-      "recorded_weeks": 11,
+      "recorded_weeks": 12,
       "missing_scoring_weeks": [
         1,
         2,
@@ -8990,7 +9590,8 @@
         10,
         11,
         12,
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9003,7 +9604,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9016,7 +9618,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        9
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9029,7 +9632,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9042,7 +9646,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9066,7 +9671,8 @@
         13,
         14,
         15,
-        16
+        16,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9082,7 +9688,8 @@
         1,
         2,
         3,
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9095,7 +9702,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9112,7 +9720,8 @@
         2,
         3,
         4,
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9125,7 +9734,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9138,7 +9748,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9165,7 +9776,8 @@
         13,
         14,
         15,
-        16
+        16,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9188,7 +9800,8 @@
         8,
         9,
         10,
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9201,7 +9814,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9220,7 +9834,8 @@
         13,
         14,
         15,
-        16
+        16,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9243,7 +9858,8 @@
         8,
         9,
         10,
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9256,7 +9872,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9281,7 +9898,8 @@
         13,
         14,
         15,
-        16
+        16,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9308,7 +9926,8 @@
         12,
         13,
         14,
-        15
+        15,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9335,7 +9954,8 @@
         13,
         14,
         15,
-        16
+        16,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9354,7 +9974,8 @@
         4,
         5,
         6,
-        9
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9378,7 +9999,8 @@
         12,
         13,
         14,
-        15
+        15,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9401,7 +10023,8 @@
         13,
         14,
         15,
-        16
+        16,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9414,7 +10037,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9432,7 +10056,8 @@
         13,
         14,
         15,
-        16
+        16,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9445,7 +10070,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9458,7 +10084,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9476,7 +10103,8 @@
         3,
         4,
         8,
-        12
+        12,
+        17
       ],
       "scoring_team_conflicts": [
         11
@@ -9491,7 +10119,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        5
+        5,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9504,7 +10133,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9517,7 +10147,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9530,7 +10161,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9541,7 +10173,7 @@
       "player_id": 4036419,
       "name": "Skylar Thompson",
       "position": "QB",
-      "recorded_weeks": 15,
+      "recorded_weeks": 16,
       "missing_scoring_weeks": [
         13
       ],
@@ -9565,7 +10197,8 @@
         7,
         8,
         9,
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9578,7 +10211,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        9
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9603,7 +10237,8 @@
         10,
         11,
         12,
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9623,7 +10258,8 @@
         5,
         6,
         7,
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9650,7 +10286,8 @@
         12,
         13,
         15,
-        16
+        16,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9663,7 +10300,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9676,7 +10314,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9689,7 +10328,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9702,7 +10342,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9715,7 +10356,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9734,7 +10376,8 @@
         9,
         10,
         11,
-        12
+        12,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9747,7 +10390,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9770,7 +10414,8 @@
         8,
         9,
         10,
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9792,7 +10437,8 @@
         13,
         14,
         15,
-        16
+        16,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9805,7 +10451,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9822,7 +10469,8 @@
         2,
         3,
         4,
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9835,7 +10483,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9846,7 +10495,7 @@
       "player_id": 4259592,
       "name": "Sean Clifford",
       "position": "QB",
-      "recorded_weeks": 4,
+      "recorded_weeks": 5,
       "missing_scoring_weeks": [
         1,
         2,
@@ -9872,7 +10521,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9886,7 +10536,8 @@
       "recorded_weeks": 14,
       "missing_scoring_weeks": [
         1,
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9899,7 +10550,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9917,7 +10569,8 @@
         13,
         14,
         15,
-        16
+        16,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9930,7 +10583,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        9
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9943,7 +10597,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [
         11
@@ -9966,7 +10621,8 @@
         6,
         7,
         8,
-        9
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9979,7 +10635,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -9994,7 +10651,8 @@
       "missing_scoring_weeks": [
         1,
         2,
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10019,7 +10677,8 @@
         13,
         14,
         15,
-        16
+        16,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10032,7 +10691,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10058,7 +10718,8 @@
         11,
         12,
         13,
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10071,7 +10732,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        5
+        5,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10084,7 +10746,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10104,7 +10767,8 @@
         5,
         7,
         8,
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10117,7 +10781,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        9
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10130,7 +10795,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10143,7 +10809,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        5
+        5,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10168,7 +10835,8 @@
         10,
         11,
         12,
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10181,7 +10849,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10194,7 +10863,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10220,7 +10890,8 @@
         11,
         12,
         15,
-        16
+        16,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10244,7 +10915,8 @@
         9,
         10,
         11,
-        12
+        12,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10257,7 +10929,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10270,7 +10943,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10283,7 +10957,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10298,7 +10973,8 @@
       "missing_scoring_weeks": [
         1,
         2,
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10311,7 +10987,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10324,7 +11001,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10337,7 +11015,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10350,7 +11029,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        5
+        5,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10363,7 +11043,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10376,7 +11057,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        5
+        5,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10403,7 +11085,8 @@
         12,
         13,
         14,
-        15
+        15,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10416,7 +11099,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10429,7 +11113,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10446,7 +11131,8 @@
         6,
         7,
         8,
-        9
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10467,7 +11153,8 @@
         6,
         7,
         8,
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10482,7 +11169,8 @@
       "missing_scoring_weeks": [
         1,
         2,
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10495,7 +11183,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10508,7 +11197,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10524,7 +11214,8 @@
         8,
         9,
         10,
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10539,7 +11230,8 @@
       "missing_scoring_weeks": [
         2,
         3,
-        5
+        5,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10552,7 +11244,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        5
+        5,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10565,7 +11258,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10587,7 +11281,8 @@
         7,
         8,
         9,
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10600,7 +11295,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        5
+        5,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10613,7 +11309,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10626,7 +11323,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10646,7 +11344,8 @@
         5,
         6,
         7,
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10659,7 +11358,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10672,7 +11372,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10685,7 +11386,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10710,7 +11412,8 @@
         10,
         11,
         12,
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10723,7 +11426,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10743,7 +11447,8 @@
         5,
         6,
         7,
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10758,7 +11463,8 @@
       "missing_scoring_weeks": [
         2,
         3,
-        5
+        5,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10771,7 +11477,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10787,7 +11494,8 @@
         2,
         3,
         4,
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10800,7 +11508,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10813,7 +11522,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10826,7 +11536,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10851,7 +11562,8 @@
         10,
         11,
         12,
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10864,7 +11576,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10879,7 +11592,8 @@
       "missing_scoring_weeks": [
         1,
         2,
-        13
+        13,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10892,7 +11606,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10906,7 +11621,8 @@
       "recorded_weeks": 14,
       "missing_scoring_weeks": [
         1,
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10923,7 +11639,8 @@
         11,
         12,
         13,
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10949,7 +11666,8 @@
         11,
         12,
         13,
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10970,7 +11688,8 @@
         6,
         7,
         8,
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10983,7 +11702,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -10996,7 +11716,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11007,7 +11728,7 @@
       "player_id": 4685526,
       "name": "Adam Randall",
       "position": "RB",
-      "recorded_weeks": 15,
+      "recorded_weeks": 16,
       "missing_scoring_weeks": [
         13
       ],
@@ -11022,7 +11743,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11049,7 +11771,8 @@
         13,
         14,
         15,
-        16
+        16,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11062,7 +11785,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11086,7 +11810,8 @@
         9,
         10,
         11,
-        12
+        12,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11099,7 +11824,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        9
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11126,7 +11852,8 @@
         12,
         13,
         14,
-        15
+        15,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11139,7 +11866,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11158,7 +11886,8 @@
         13,
         14,
         15,
-        16
+        16,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11171,7 +11900,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11185,7 +11915,8 @@
       "recorded_weeks": 14,
       "missing_scoring_weeks": [
         1,
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [
         11
@@ -11200,7 +11931,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11222,7 +11954,8 @@
         7,
         8,
         9,
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11238,7 +11971,8 @@
         1,
         2,
         3,
-        5
+        5,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11251,7 +11985,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        9
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11264,7 +11999,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        8
+        8,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11277,7 +12013,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11301,7 +12038,8 @@
         9,
         10,
         11,
-        12
+        12,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11314,7 +12052,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11340,7 +12079,8 @@
         13,
         14,
         15,
-        16
+        16,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11353,7 +12093,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        6
+        6,
+        17
       ],
       "scoring_team_conflicts": [
         9
@@ -11368,7 +12109,8 @@
       "position": "TE",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11381,7 +12123,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11394,7 +12137,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        9
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11407,7 +12151,8 @@
       "position": "RB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        9
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11422,7 +12167,8 @@
       "missing_scoring_weeks": [
         1,
         2,
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11435,7 +12181,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11448,7 +12195,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        5
+        5,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11475,7 +12223,8 @@
         12,
         13,
         14,
-        15
+        15,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11496,7 +12245,8 @@
         6,
         7,
         8,
-        9
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11510,7 +12260,8 @@
       "recorded_weeks": 14,
       "missing_scoring_weeks": [
         2,
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11525,7 +12276,8 @@
       "missing_scoring_weeks": [
         1,
         2,
-        10
+        10,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11538,7 +12290,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11561,7 +12314,8 @@
         13,
         14,
         15,
-        16
+        16,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11574,7 +12328,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [
         11
@@ -11589,7 +12344,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        11
+        11,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11600,7 +12356,7 @@
       "player_id": 4429582,
       "name": "Joe Fagnano",
       "position": "QB",
-      "recorded_weeks": 15,
+      "recorded_weeks": 16,
       "missing_scoring_weeks": [
         13
       ],
@@ -11620,7 +12376,8 @@
         13,
         14,
         15,
-        16
+        16,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11633,7 +12390,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11646,7 +12404,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        5
+        5,
+        17
       ],
       "scoring_team_conflicts": [
         8
@@ -11661,7 +12420,8 @@
       "position": "WR",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        7
+        7,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11683,7 +12443,8 @@
         10,
         11,
         12,
-        14
+        14,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11706,7 +12467,8 @@
         9,
         10,
         11,
-        12
+        12,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11719,7 +12481,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        5
+        5,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
@@ -11732,7 +12495,8 @@
       "position": "QB",
       "recorded_weeks": 15,
       "missing_scoring_weeks": [
-        9
+        9,
+        17
       ],
       "scoring_team_conflicts": [],
       "historical_injury_status": "unverified",
