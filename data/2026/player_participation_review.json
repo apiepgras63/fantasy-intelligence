@@ -1,6 +1,6 @@
 {
   "season": "2026",
-  "updated_at_utc": "2027-01-01T21:27:58.677422+00:00",
+  "updated_at_utc": "2027-01-02T09:35:44.252799+00:00",
   "status": "requires_independent_verification",
   "note": "Missing fantasy scoring records are not proof of injury, inactivity, or a missed NFL game.",
   "players": [
@@ -5839,10 +5839,12 @@
         6,
         17
       ],
-      "scoring_team_conflicts": [],
+      "scoring_team_conflicts": [
+        8
+      ],
       "historical_injury_status": "unverified",
       "games_played": null,
-      "review_priority": "normal"
+      "review_priority": "high"
     },
     {
       "player_id": 4047646,
@@ -6228,10 +6230,12 @@
         16,
         17
       ],
-      "scoring_team_conflicts": [],
+      "scoring_team_conflicts": [
+        7
+      ],
       "historical_injury_status": "unverified",
       "games_played": null,
-      "review_priority": "normal"
+      "review_priority": "high"
     },
     {
       "player_id": 4369466,
